@@ -1,9 +1,14 @@
 # The Seven Sisters
 
 ## Characters
-#### Basso
-#### Jenivere
+#### Basso & Jenivere
+* Jenivere catches the plague and is locked in the basement
+* Basso meets with Dr. Knox and Malthus and is imprisoned by Mechanists
 #### Judge Fowley
+* Ophelias father, who tries to ruin him
+* _"morbid love your dirty caresses"_
+* Killed her mom and hid her in the cellar
+* Hangs himself
 #### Bridget, The Housekeeper
 * Works for Judge Fowley
 #### Ophelia
