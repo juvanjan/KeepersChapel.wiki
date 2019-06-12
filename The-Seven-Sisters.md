@@ -121,8 +121,11 @@ who buys the beef_
 #### Lucas Meredith, The Publisher
 * East Fording News
 * Blackmailing citizens
-* * Judge Fowley bribed by Lynch, selling spoiled meat
-* * Madam Roxane has new lover, Manfred
+  * Judge Fowley bribed by Lynch, selling spoiled meat
+  * Madam Roxane has new lover, Manfred
+  * Basil, The Carpenter buying drugs from Keef, The Musician
+  * Mechanist guard Archie visited brothel
+  * Doesn't want to mess with Dr. Knox
 #### Brother Martino
 #### Lord Julius Flaherty, The Mayor
 #### Angelica Flaherty
