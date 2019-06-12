@@ -25,6 +25,8 @@
 * Likes to ring in the middle of the night
 * Will be transfered
 #### Priestess Maya, Sister One
+* Takes care of Hammerite Priest Malthus
+* Assisted by Friend Ariel, the messenger
 * Guarded by Brother Clive
 * Lives separated from Mechanists
 #### Priest Rufus
