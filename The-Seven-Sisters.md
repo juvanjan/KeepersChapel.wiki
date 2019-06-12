@@ -12,10 +12,17 @@
 * Dolly wants a doughnut
 * _"Wally and the famous Dolly"_
 #### Abel & Jenvier
-* Thieve
-#### Brother Antrose
+* Thieves with rope arrow looking to rob Judge Fowley
+#### Brother Anton
+* Mechanist guard in Mechanist complex
+#### Antrose
+* Servant in Hammerite Complex
 #### Brother Aginulf
-#### High Priest Murdock 
+* Rat smasher
+#### High Priest Murdock
+* High Mechanist Priest
+* Ringer of Acolyte bell
+* Likes to ring in the middle of the night
 #### Priestess Maya
 #### Priest Rufus
 #### Brother Clive
