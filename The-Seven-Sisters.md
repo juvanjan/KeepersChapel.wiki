@@ -35,9 +35,19 @@
 * Calls for the curfew
 * Calls for the closing of the brothel
 #### Brother Clive
+* Mechanist guard, guarding Priestess Maya
 #### Argan, The Art Merchant
+* Wants Sir Giles Devilles St.Cristobal Cross
+* Wants to move out of the city
 #### Lynch, The Butcher
+* Hates his ugly frigid wife
+* Visits Baby Jane, The Prostitute
+* Forgot his key in Baby Janes room in the brothel
 #### Sir Giles Deville
+* Owns St.Cristobal Cross
+* Beats and misstreats his mother, Theresa
+* Locked up with Ophelia
+* Squandered all the family money
 #### Theresa Deville
 #### Baby Jane
 #### Basil, The Carpenter
