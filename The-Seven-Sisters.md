@@ -1,20 +1,5 @@
-System.NullReferenceException
-  HResult=0x80004003
-  Message=Object reference not set to an instance of an object.
-  Source=nolasoft.AnchorDesign.Calc.Core
-  StackTrace:
-   at nolasoft.AnchorDesign.Calc.Core.OUTPUT_NET(PA3_OBJECTS!TCALCOUTPUT* calcoutput, PA3_OBJECTS!TLOADCASERESULT* loadcaseresults, Int32* calculationmethod, PA3_OBJECTS!TFASTENING* fastening, Object[]* package_)
-   at nolasoft.AnchorDesign.Calc.Core.CALCETAG(TEtagInput* etaginput, TEtagOutput* etagoutput)
-   at nolasoft.AnchorDesign.Calc.Core.CalcEtag(TEtagInput , TEtagOutput )
-   at nolasoft.AnchorDesign.Calc.TEtagMethod.Calculate(Object obj)
-   at System.Threading.ThreadHelper.ThreadStart_Context(Object state)
-   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
-   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
-   at System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
-   at System.Threading.ThreadHelper.ThreadStart(Object obj)
+# The Seven Sisters
 
-   
-   git checkout -b feature/BUDQBP-15005-sustained-loads-are-displayed-on-3d-for-mechanical-ancor# The Seven Sisters
 ## Characters
 #### Basso
 #### Jenivere
