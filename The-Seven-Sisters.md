@@ -15,6 +15,7 @@
 ### Argan, The Art Merchant
 ### Lynch, The Butcher
 ### Sir Giles Deville
+### Theresa Deville
 ### Baby Jane
 ### Basil
 ### Madame Roxane
@@ -28,5 +29,9 @@
 ### Alina
 ### Malvina & Maxim & Isabel
 ### Jeremy, The Baker
-
-
+### Rodrigo
+### Serafina
+### Sonia & Thierry
+### Arlo & Rico
+### Val
+### Nils
