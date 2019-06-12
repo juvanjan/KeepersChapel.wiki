@@ -75,7 +75,7 @@
 * Buys corpses from Burke & Hare
 * Meets with Basso and Malthus and is ambushed by Mechanists
 * Dies from injuries  
-_Up the close  
+* _Up the close  
 and down the stairs  
 in the house  
 with Burke and Hare  
@@ -88,13 +88,18 @@ who buys the beef_
 * Only person that knows about the prophecy
 * Meets with Basso and Dr. Knox
 * Being targeted by Sister Maya
-* Tries to enter the crypt to get the book of prohpecies
+* Tries to enter the crypt to get the book of prophecies
+* Sells viagra or oblivion potion
 #### Burke & Hare
 #### Alina
 * Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
+* Daughter Isabel is missing
+* Maxim wanted to apply for the city watch but Malvina didn't allow
 #### Jeremy, The Baker
+* In love with Baby Jane, The Prostitute, wants to marry her
 #### Rodrigo
+* Leader of Rodrigo Gang
 #### Serafina
 #### Sonia & Thierry
 #### Arlo & Rico
@@ -102,8 +107,13 @@ who buys the beef_
 #### Nils
 #### Sir Allingham
 #### Kevel & Nives
+* Nives is the daughter of Sir Allingham, Kevel a guard
+* Sir Allingham is out of town, so the lovers meet in TODO
 #### Laura
 #### Lawrence & The Librarian
+* Gay couple
+* Lawrence gets infected and is locked on top floor
+* The librarian trying to stay awake to prevent night watchman inspection
 #### Lucas Meredith, The Publisher
 #### Brother Martino
 #### Lord Julius Flaherty, The Mayor
