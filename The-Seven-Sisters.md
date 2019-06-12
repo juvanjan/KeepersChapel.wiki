@@ -60,9 +60,12 @@
 * Part of a Bonus objective
 #### Madame Roxane
 * Owns the brothel
+* Has new lover, young Manfred
+* Charms Mayor to see if she still has "it"
+* Pursuit by Mayor but uninterested
 #### Nicolas
 * Has Sewer Maintenance Station 1 key
-* Cought the plague and has not returned
+* Caught the plague and has not returned
 #### Walter
 * Police torturer
 #### Brother Jacopo
@@ -108,13 +111,18 @@ who buys the beef_
 #### Sir Allingham
 #### Kevel & Nives
 * Nives is the daughter of Sir Allingham, Kevel a guard
-* Sir Allingham is out of town, so the lovers meet in TODO
+* Sir Allingham is out of town, so the lovers meet in Mrs. Peacocks Inn
+* Nives is bribing Lucas, The Publisher with her ring
 #### Laura
 #### Lawrence & The Librarian
 * Gay couple
 * Lawrence gets infected and is locked on top floor
 * The librarian trying to stay awake to prevent night watchman inspection
 #### Lucas Meredith, The Publisher
+* East Fording News
+* Blackmailing citizens
+* * Judge Fowley bribed by Lynch, selling spoiled meat
+* * Madam Roxane has new lover, Manfred
 #### Brother Martino
 #### Lord Julius Flaherty, The Mayor
 #### Angelica Flaherty
