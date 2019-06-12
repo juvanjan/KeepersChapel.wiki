@@ -17,7 +17,7 @@
 ### Sir Giles Deville
 ### Theresa Deville
 ### Baby Jane
-### Basil
+### Basil, The Carpenter
 ### Madame Roxane
 ### Niclas
 ### Walter
@@ -35,3 +35,9 @@
 ### Arlo & Rico
 ### Val
 ### Nils
+#### Sir Allingham
+#### Kevel & Nives
+#### Laura
+#### Lawrence & The Librarian
+#### Lucas, The Publisher
+#### Brother Martino
