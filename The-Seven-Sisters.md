@@ -46,9 +46,12 @@
 #### Sir Giles Deville
 * Owns St.Cristobal Cross
 * Beats and misstreats his mother, Theresa
+* Sadistic bastard
 * Locked up with Ophelia
 * Squandered all the family money
 #### Theresa Deville
+* Mother of Sir Devile
+* Misstreated by her son
 #### Baby Jane
 * Prostitute working for Madam Roxane
 * Has Lynch, The Butchers key
@@ -103,13 +106,21 @@ who buys the beef_
 * Maxim wanted to apply for the city watch but Malvina didn't allow
 #### Jeremy, The Baker
 * In love with Baby Jane, The Prostitute, wants to marry her
+#### Keef, The Musician
+* Selling illegal drugs with Basil, The Carpenter
+* In prison for his crimes
 #### Rodrigo
 * Leader of Rodrigo Gang
 #### Serafina
-#### Keef, The Musician
+* Living with Rodrigos Gang
 #### Sonia & Thierry
+* Joined Rodrigos Gang to escape the city, but regreting it
+* Planing an escape from Rodrigo
 #### Arlo & Rico
+* Rodrigo Gang members
+* Dueling over Serafina
 #### Val
+* Nils friend
 #### Nils
 #### Sir Allingham
 #### Kevel & Nives
@@ -147,6 +158,7 @@ who buys the beef_
 #### Mrs. Peacock, The Innkeeper
 * Owns TODO
 #### Robert
+* Loves Ophelia
 #### Higgins
 * Two missing men working for him, Nils and Forest
 #### Guarding Forest
