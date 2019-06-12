@@ -4,8 +4,13 @@
 #### Basso
 #### Jenivere
 #### Judge Fowley
+#### Bridget, The Housekeeper
+* Works for Judge Fowley
 #### Ophelia
 #### Wally & Dolly
+* Arrested due to curfew
+* Dolly wants a doughnut
+* _"Wally and the famous Dolly"_
 #### Abel & Jenvier
 #### Brother Antrose
 #### Brother Aginulf
