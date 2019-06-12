@@ -50,9 +50,19 @@
 * Squandered all the family money
 #### Theresa Deville
 #### Baby Jane
+* Prostitute working for Madam Roxane
+* Has Lynch, The Butchers key
 #### Basil, The Carpenter
+* Buys illegal drugs from Keef, the musician
+* According to readables, he helps in the bussiness
+* Blackmailed by Lucas, The Publisher
+* Plans to kill wife
+* Part of a Bonus objective
 #### Madame Roxane
-#### Niclas
+* Owns the brothel
+#### Nicolas
+* Has Sewer Maintenance Station 1 key
+* Cought the plague and has not returned
 #### Walter
 #### Brother Jacopo
 #### Brother Lapo
@@ -72,7 +82,7 @@
 #### Kevel & Nives
 #### Laura
 #### Lawrence & The Librarian
-#### Lucas, The Publisher
+#### Lucas Meredith, The Publisher
 #### Brother Martino
 #### Lord Julius Flaherty, The Mayor
 #### Angelica Flaherty
