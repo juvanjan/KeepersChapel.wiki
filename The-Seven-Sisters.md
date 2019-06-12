@@ -23,8 +23,13 @@
 * High Mechanist Priest
 * Ringer of Acolyte bell
 * Likes to ring in the middle of the night
+* Will be transfered
 #### Priestess Maya
 #### Priest Rufus
+* Mechanist priest
+* Wants to become the new High Priest
+* Calls for the curfew
+* Calls for the closing of the brothel
 #### Brother Clive
 #### Argan, The Art Merchant
 #### Lynch, The Butcher
