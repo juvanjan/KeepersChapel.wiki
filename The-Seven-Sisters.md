@@ -50,3 +50,6 @@
 #### Robert
 #### Higgins
 #### Guarding Forest
+* Works for Higgins
+* Has Sewer Maintenance Station 2 Key
+* Missing then found behind gate to crypts next to cathedral
