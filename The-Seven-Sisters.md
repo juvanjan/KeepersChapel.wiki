@@ -94,6 +94,8 @@ who buys the beef_
 * Tries to enter the crypt to get the book of prophecies
 * Sells viagra or oblivion potion
 #### Burke & Hare
+* Selling corpses to Dr. Knox
+* Burke in prison, Hare escaped
 #### Alina
 * Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
@@ -104,6 +106,7 @@ who buys the beef_
 #### Rodrigo
 * Leader of Rodrigo Gang
 #### Serafina
+#### Keef, The Musician
 #### Sonia & Thierry
 #### Arlo & Rico
 #### Val
@@ -127,13 +130,25 @@ who buys the beef_
   * Mechanist guard Archie visited brothel
   * Doesn't want to mess with Dr. Knox
 #### Brother Martino
+* Haunt in the cathedral
+* Died in an accident while guarding the Holy Hammer
 #### Lord Julius Flaherty, The Mayor
+* Inpolite to Zoraide, The Housekeeper
+* Has daughter Angelica
+* Loves Madam Roxane, thinks he can buy her love, angered by his failure
 #### Angelica Flaherty
+* Mayors daughter 
+* Caught the plague
 #### Zoraide
 #### Mrs. Dowson & Little Pinky
+* Lost her burrick pet, Little Pinky, offering reward
+* Pinky locked at butchers
+* Years before, her Melvin died
 #### Mrs. Peacock, The Innkeeper
+* Owns TODO
 #### Robert
 #### Higgins
+* Two missing men working for him, Nils and Forest
 #### Guarding Forest
 * Works for Higgins
 * Has Sewer Maintenance Station 2 Key
