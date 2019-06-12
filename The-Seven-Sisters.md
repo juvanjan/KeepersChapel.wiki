@@ -64,12 +64,34 @@
 * Has Sewer Maintenance Station 1 key
 * Cought the plague and has not returned
 #### Walter
+* Police torturer
 #### Brother Jacopo
+* Has fallen through the cracks
 #### Brother Lapo
++ Found and is hidding a black diamond
 #### Dr. Knox
+* Only doctor in town
+* Sheltering a diseased citizen, Alina
+* Buys corpses from Burke & Hare
+* Meets with Basso and Malthus and is ambushed by Mechanists
+* Dies from injuries
+* _Up the close _
+_and down the stairs _
+_in the house_
+_with Burke and Hare_
+_Burke's the butcher_
+_Hare's the thief_
+_Knox the boy_
+_who buys the beef_
 #### Malthus
-#### Burk & Hare
+* Hammerite priest, now posing as a magician
+* Only person that knows about the prophecy
+* Meets with Basso and Dr. Knox
+* Being targeted by Sister Maya
+* Tries to enter the crypt to get the book of prohpecies
+#### Burke & Hare
 #### Alina
+* Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
 #### Jeremy, The Baker
 #### Rodrigo
