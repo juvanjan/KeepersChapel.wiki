@@ -75,14 +75,14 @@
 * Buys corpses from Burke & Hare
 * Meets with Basso and Malthus and is ambushed by Mechanists
 * Dies from injuries
-* _Up the close _
-_and down the stairs _
-_in the house_
-_with Burke and Hare_
-_Burke's the butcher_
-_Hare's the thief_
-_Knox the boy_
-_who buys the beef_
+_Up the close
+and down the stairs
+in the house
+with Burke and Hare
+Burke's the butcher
+Hare's the thief
+Knox the boy
+who buys the beef_
 #### Malthus
 * Hammerite priest, now posing as a magician
 * Only person that knows about the prophecy
