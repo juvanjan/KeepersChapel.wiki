@@ -24,7 +24,9 @@
 * Ringer of Acolyte bell
 * Likes to ring in the middle of the night
 * Will be transfered
-#### Priestess Maya
+#### Priestess Maya, Sister One
+* Guarded by Brother Clive
+* Lives separated from Mechanists
 #### Priest Rufus
 * Mechanist priest
 * Wants to become the new High Priest
