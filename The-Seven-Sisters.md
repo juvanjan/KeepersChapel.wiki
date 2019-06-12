@@ -12,6 +12,7 @@
 * Dolly wants a doughnut
 * _"Wally and the famous Dolly"_
 #### Abel & Jenvier
+* Thieve
 #### Brother Antrose
 #### Brother Aginulf
 #### High Priest Murdock 
