@@ -74,14 +74,14 @@
 * Sheltering a diseased citizen, Alina
 * Buys corpses from Burke & Hare
 * Meets with Basso and Malthus and is ambushed by Mechanists
-* Dies from injuries
-_Up the close
-and down the stairs
-in the house
-with Burke and Hare
-Burke's the butcher
-Hare's the thief
-Knox the boy
+* Dies from injuries  
+_Up the close  
+and down the stairs  
+in the house  
+with Burke and Hare  
+Burke's the butcher  
+Hare's the thief  
+Knox the boy  
 who buys the beef_
 #### Malthus
 * Hammerite priest, now posing as a magician
