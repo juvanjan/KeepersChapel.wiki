@@ -22,8 +22,9 @@
 * The Little Pinky Rescue
 
 ## Plague
-- Affets only human beings, but not pagans
-- Neutralizing seven sisters would stop it
+* Affets only human beings, but not pagans
+* Neutralizing seven sisters would stop it
+* Thelesius' Prophecies
 
 ## Characters
 #### Basso & Jenivere
