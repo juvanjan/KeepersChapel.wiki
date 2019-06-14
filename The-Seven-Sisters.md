@@ -17,6 +17,7 @@
 
 ## Plague
 - Affets only human beings, but not pagans
+- Neutralizing seven sisters would stop it
 
 ## Characters
 #### Basso & Jenivere
@@ -107,7 +108,7 @@
 #### Brother Lapo
 + Found and is hidding a black diamond
 #### Dr. Knox
-* Only doctor in town
+* Only doctor in town, Older man
 * Sheltering a diseased citizen, Alina
 * Buys corpses from Burke & Hare
 * Meets with Basso and Malthus and is ambushed by Mechanists
