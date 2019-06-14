@@ -19,6 +19,7 @@
 * What will happen after sisters ceremony
 * Judge Folly, Mayor Flirty, Doctor Knocks
 * Are Pagans connected with the sisters? Woodsie lord, message in village.
+* Lady Rowenas incarnation
 
 ## Storylines
 * The thief and the Monks mill
