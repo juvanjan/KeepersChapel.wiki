@@ -28,6 +28,7 @@
 * The thief and the Monks mill
 * Fowley family tragedy
 * Ophelia & Robert
+* Deville family tragedy
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
