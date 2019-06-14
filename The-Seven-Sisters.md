@@ -17,6 +17,7 @@
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
+* Librarian and the Watchman
 
 ## Plague
 - Affets only human beings, but not pagans
