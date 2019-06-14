@@ -22,6 +22,7 @@
 * Lady Rowenas incarnation
 * The Prophecies of Thelesius |, The Trickster's Menace"
 * _"will return balance to the world"_
+* Maya probably got the amulet in the city
 
 ## Storylines
 * The thief and the Monks mill
