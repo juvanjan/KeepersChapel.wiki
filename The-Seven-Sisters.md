@@ -68,10 +68,6 @@
 * Mechanist guard in Mechanist complex
 * Complains about conditions
 * Being moved to a factory
-#### Antrose
-* Servant in Hammerite Complex
-#### Brother Aginulf
-* Rat smasher
 #### High Priest Murdock
 * High Mechanist Priest
 * Ringer of Acolyte bell
@@ -87,8 +83,6 @@
 * Wants to become the new High Priest
 * Calls for the curfew
 * Calls for the closing of the brothel
-#### Brother Clive
-* Mechanist guard, guarding Priestess Maya
 #### Argan, The Art Merchant
 * Wants Sir Giles Devilles St.Cristobal Cross
 * Wants to move out of the city
@@ -124,12 +118,6 @@
 #### Nicolas
 * Has Sewer Maintenance Station 1 key
 * Caught the plague and has not returned
-#### Walter
-* Police torturer
-#### Brother Jacopo
-* Has fallen through the cracks
-#### Brother Lapo
-+ Found and is hidding a black diamond
 #### Dr. Knox
 * Only doctor in town
 * Sheltering a diseased citizen, Alina
@@ -155,8 +143,6 @@ who buys the beef_
 * Selling corpses to Dr. Knox
 * Burke in prison, Hare escaped
 * Hare works with Lucas, The Publisher
-#### Alina
-* Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
 * Daughter Malvina is missing
 * Maxim wanted to apply for the city watch but Isabel didn't allow
@@ -169,21 +155,17 @@ who buys the beef_
 * Leader of Rodrigo Gang
 #### Serafina
 * Living with Rodrigos Gang
+* Sister
 #### Sonia & Thierry
 * Joined Rodrigos Gang to escape the city, but regreting it
 * Planing an escape from Rodrigo
 #### Arlo & Rico
 * Rodrigo Gang members
 * Dueling over Serafina
-#### Val
-* Nils friend
-#### Nils
-#### Sir Allingham
 #### Kevel & Nives
 * Nives is the daughter of Sir Allingham, Kevel a guard
 * Sir Allingham is out of town, so the lovers meet in Mrs. Peacocks Inn
 * Nives is bribing Lucas, The Publisher with her ring
-#### Laura
 #### Lawrence & The Librarian
 * Gay couple
 * Lawrence gets infected and is locked on top floor
@@ -199,6 +181,14 @@ who buys the beef_
 #### Brother Martino
 * Haunt in the cathedral
 * Died in an accident while guarding the Holy Hammer
+#### Sisters
+* Maya (Mechanist complex)
+* Scarlet (Brothel)
+* Violet (Brothel)
+* Zoraide (Mayors)
+* Serafina (Rodrigos gang, Mill)
+* ??? (Pagain village)
+* Black sister (Beyond the chaos portal)
 #### Lord Julius Flaherty, The Mayor
 * Inpolite to Zoraide, The Housekeeper
 * Has daughter Angelica
@@ -206,7 +196,6 @@ who buys the beef_
 #### Angelica Flaherty
 * Mayors daughter 
 * Caught the plague
-#### Zoraide
 #### Mrs. Dowson & Little Pinky
 * Lost her burrick pet, Little Pinky, offering reward
 * Pinky locked at butchers
@@ -225,3 +214,21 @@ who buys the beef_
 * Friend of basso
 ## Brunhilde, The Prostitute
 * Pleasuring the Hammerite guard
+#### Antrose
+* Servant in Hammerite Complex
+#### Brother Aginulf
+* Rat smasher
+#### Brother Clive
+* Mechanist guard, guarding Priestess Maya
+#### Walter
+* Police torturer
+#### Brother Jacopo
+* Has fallen through the cracks
+#### Brother Lapo
+* Found and is hidding a black diamond
+#### Val
+* Nils friend
+#### Nils
+* Got locked near sewers
+#### Alina
+* Plagued and sheltered by Dr. Knox
