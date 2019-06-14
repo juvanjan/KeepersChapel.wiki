@@ -15,6 +15,7 @@
 * Where is Malvina?
 * Kevel still got it
 * Spelling mistakee, Linch by Lucas, The Publisher
+* Knox calls Basso young man, Malthus calls Knox a young man
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
@@ -115,7 +116,7 @@
 #### Brother Lapo
 + Found and is hidding a black diamond
 #### Dr. Knox
-* Only doctor in town, Older man
+* Only doctor in town
 * Sheltering a diseased citizen, Alina
 * Buys corpses from Burke & Hare
 * Meets with Basso and Malthus and is ambushed by Mechanists
