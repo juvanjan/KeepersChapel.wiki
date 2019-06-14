@@ -12,8 +12,11 @@
 * Player progression
 * Lockpicks issue
 
+## Events/Quests
+* The Holy Hammer & Brother Martino
+
 ## Plague
-- Affets only human beings
+- Affets only human beings, but not pagans
 
 ## Characters
 #### Basso & Jenivere
@@ -196,3 +199,4 @@ who buys the beef_
 ### Conor, The Weaponsmith
 * Friend of basso
 ## Brunhilde, The Prostitute
+* Pleasuring the Hammerite guard
