@@ -1,5 +1,8 @@
 # The Seven Sisters
 
+## Questions
+* Who's dead in the sewers; night two
+
 ## Characters
 #### Basso & Jenivere
 * Jenivere catches the plague and is locked in the basement
@@ -64,7 +67,7 @@
 * Buys illegal drugs from Keef, the musician
 * According to readables, he helps in the bussiness
 * Blackmailed by Lucas, The Publisher
-* Plans to kill wife
+* Plans to kill wife, Florence
 * Part of a Bonus objective
 #### Madame Roxane
 * Owns the brothel
