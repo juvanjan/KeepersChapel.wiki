@@ -19,6 +19,9 @@
 * What will happen after sisters ceremony
 * Judge Folly, Mayor Flirty, Doctor Knocks
 
+## Storylines
+* The thief and the Monks mill
+
 ## Events/Quests
 * The Holy Hammer & Brother Martino
 * Librarian and the Watchman
