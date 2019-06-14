@@ -13,6 +13,7 @@
 * Lockpicks issue
 * Dr. Knox reference to Drk?
 * Where is Malvina?
+* Kevel still got it
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
