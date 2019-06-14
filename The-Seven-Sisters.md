@@ -21,7 +21,7 @@
 * Are Pagans connected with the sisters? Woodsie lord, message in village, amulet wearers.
 * Lady Rowenas incarnation
 * The Prophecies of Thelesius |, The Trickster's Menace"
-* _"will return balance to the world"_
+* _"will return balance to the world"_ Why aren't keepers involved?
 * Maya probably got the amulet in the city
 
 ## Storylines
