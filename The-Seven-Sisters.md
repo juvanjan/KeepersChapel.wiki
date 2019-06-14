@@ -193,3 +193,4 @@ who buys the beef_
 * Works for Higgins
 * Has Sewer Maintenance Station 2 Key
 * Missing then found behind gate to crypts next to cathedral
+### Conor, The Blacksmith
