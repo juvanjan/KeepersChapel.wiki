@@ -1,7 +1,13 @@
 # The Seven Sisters
 
-## Questions
+## Questions & Observations
 * Who's dead in the sewers; night two
+* What is in the room behind Art collector
+* Short pick distance for loot
+* Whats the story behind gang in the bar
+* Worm dinner
+* Sexual themes
+* Women being misstreated by men
 
 ## Characters
 #### Basso & Jenivere
@@ -170,7 +176,7 @@ who buys the beef_
 * Pinky locked at butchers
 * Years before, her Melvin died
 #### Mrs. Peacock, The Innkeeper
-* Owns TODO
+* Owns The Dancing Burrick
 #### Robert
 * Loves Ophelia
 #### Higgins
