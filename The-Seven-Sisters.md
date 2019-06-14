@@ -8,6 +8,7 @@
 * Worm dinner
 * Sexual themes
 * Women being misstreated by men
+* Name of brothel owner in T2X
 
 ## Characters
 #### Basso & Jenivere
