@@ -195,3 +195,4 @@ who buys the beef_
 * Missing then found behind gate to crypts next to cathedral
 ### Conor, The Weaponsmith
 * Friend of basso
+## Brunhilde, The Prostitute
