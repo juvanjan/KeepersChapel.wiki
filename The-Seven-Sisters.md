@@ -121,7 +121,7 @@ Hare's the thief
 Knox the boy  
 who buys the beef_
 #### Malthus
-* Hammerite priest, now posing as a magician
+* Hammerite priest, now posing as a magician, charlatan 
 * Only person that knows about the prophecy
 * Meets with Basso and Dr. Knox
 * Being targeted by Sister Maya
