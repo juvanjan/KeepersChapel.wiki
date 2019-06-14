@@ -136,6 +136,7 @@ who buys the beef_
 #### Burke & Hare
 * Selling corpses to Dr. Knox
 * Burke in prison, Hare escaped
+* Hare works with Lucas, The Publisher
 #### Alina
 * Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
