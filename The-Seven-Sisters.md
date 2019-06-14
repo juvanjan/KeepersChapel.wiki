@@ -15,6 +15,10 @@
 #### Bridget, The Housekeeper
 * Works for Judge Fowley
 #### Ophelia
+* Abandoned her murderous father
+* Picked up by Sir Giles Deville from the brothel
+* Ends up catching the plague and kills Sir Giles
+* Loves Robert
 #### Wally & Dolly
 * Arrested due to curfew
 * Dolly wants a doughnut
