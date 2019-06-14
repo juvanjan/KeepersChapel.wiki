@@ -18,6 +18,7 @@
 * Knox calls Basso young man, Malthus calls Knox a young man
 * What will happen after sisters ceremony
 * Judge Folly, Mayor Flirty, Doctor Knocks
+* Are Pagans connected with the sisters? Woodsie lord, message in village.
 
 ## Storylines
 * The thief and the Monks mill
