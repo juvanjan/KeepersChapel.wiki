@@ -18,8 +18,9 @@
 * Knox calls Basso young man, Malthus calls Knox a young man
 * What will happen after sisters ceremony
 * Judge Folly, Mayor Flirty, Doctor Knocks
-* Are Pagans connected with the sisters? Woodsie lord, message in village.
+* Are Pagans connected with the sisters? Woodsie lord, message in village, amulet wearers.
 * Lady Rowenas incarnation
+* The Prophecies of Thelesius |, The Trickster's Menace"
 
 ## Storylines
 * The thief and the Monks mill
@@ -34,6 +35,7 @@
 * Neutralizing seven sisters would stop it
 * Thelesius' Prophecies
 * Sisters ceremony will take place on the third night at full moon
+* Women wearing the amulet become the sisters
 
 ## Characters
 #### Basso & Jenivere
