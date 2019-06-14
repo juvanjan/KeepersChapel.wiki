@@ -12,6 +12,9 @@
 * Player progression
 * Lockpicks issue
 
+## Plague
+- Affets only human beings
+
 ## Characters
 #### Basso & Jenivere
 * Jenivere catches the plague and is locked in the basement
