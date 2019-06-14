@@ -23,17 +23,22 @@
 * The Prophecies of Thelesius |, The Trickster's Menace"
 * _"will return balance to the world"_ Why aren't keepers involved?
 * Maya probably got the amulet in the city
+* East Fording / East Farthing (Lotr reference?)
 
 ## Storylines
-* The thief and the Monks mill
 * Fowley family tragedy
 * Ophelia & Robert
 * Deville family tragedy
+* Mayor & Roxane
+* Kevel & Nives
+* The thief and the Monks mill
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
 * Librarian and the Watchman
 * The Little Pinky Rescue
+* Dolly wants a doughnut
+* Bell ringing
 
 ## Plague & The Prophecy
 * Affets only human beings, but not pagans
