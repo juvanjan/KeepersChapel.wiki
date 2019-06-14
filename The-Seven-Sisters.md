@@ -16,7 +16,7 @@
 * Kevel still got it
 * Spelling mistakee, Linch by Lucas, The Publisher
 * Knox calls Basso young man, Malthus calls Knox a young man
-* What will happen after sisters ceremony
+* What will happen after sisters ceremony? _"Woodsie Lord. He will live again through our Black Sister"_
 * Judge Folly, Mayor Flirty, Doctor Knocks
 * Are Pagans connected with the sisters? Woodsie lord, message in village, amulet wearers.
 * Lady Rowenas incarnation
