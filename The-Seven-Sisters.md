@@ -21,9 +21,12 @@
 * Are Pagans connected with the sisters? Woodsie lord, message in village, amulet wearers.
 * Lady Rowenas incarnation
 * The Prophecies of Thelesius |, The Trickster's Menace"
+* _"will return balance to the world"_
 
 ## Storylines
 * The thief and the Monks mill
+* Fowley family tragedy
+* Ophelia & Robert
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
