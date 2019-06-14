@@ -16,16 +16,18 @@
 * Kevel still got it
 * Spelling mistakee, Linch by Lucas, The Publisher
 * Knox calls Basso young man, Malthus calls Knox a young man
+* What will happen after sisters ceremony
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
 * Librarian and the Watchman
 * The Little Pinky Rescue
 
-## Plague
+## Plague & The Prophecy
 * Affets only human beings, but not pagans
 * Neutralizing seven sisters would stop it
 * Thelesius' Prophecies
+* Sisters ceremony will take place on the third night at full moon
 
 ## Characters
 #### Basso & Jenivere
