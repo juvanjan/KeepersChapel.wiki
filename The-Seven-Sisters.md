@@ -11,6 +11,7 @@
 * Name of brothel owner in T2X
 * Player progression
 * Lockpicks issue
+* Dr. Knox reference to Drk?
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
