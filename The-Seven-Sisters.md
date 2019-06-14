@@ -17,6 +17,7 @@
 * Spelling mistakee, Linch by Lucas, The Publisher
 * Knox calls Basso young man, Malthus calls Knox a young man
 * What will happen after sisters ceremony
+* Judge Folly and Mayor Flirty
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
