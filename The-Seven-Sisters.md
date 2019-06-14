@@ -9,6 +9,8 @@
 * Sexual themes
 * Women being misstreated by men
 * Name of brothel owner in T2X
+* Player progression
+* Lockpicks issue
 
 ## Characters
 #### Basso & Jenivere
