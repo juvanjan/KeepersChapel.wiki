@@ -51,6 +51,8 @@
 #### Argan, The Art Merchant
 * Wants Sir Giles Devilles St.Cristobal Cross
 * Wants to move out of the city
+* Has extra protected house
+* _"Hard soles on boots, what kind of thief is that?"_
 #### Lynch, The Butcher
 * Hates his ugly frigid wife
 * Visits Baby Jane, The Prostitute
