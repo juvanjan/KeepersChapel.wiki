@@ -12,6 +12,7 @@
 * Player progression
 * Lockpicks issue
 * Dr. Knox reference to Drk?
+* Where is Malvina?
 
 ## Events/Quests
 * The Holy Hammer & Brother Martino
@@ -135,8 +136,8 @@ who buys the beef_
 #### Alina
 * Plagued and sheltered by Dr. Knox
 #### Malvina & Maxim & Isabel
-* Daughter Isabel is missing
-* Maxim wanted to apply for the city watch but Malvina didn't allow
+* Daughter Malvina is missing
+* Maxim wanted to apply for the city watch but Isabel didn't allow
 #### Jeremy, The Baker
 * In love with Baby Jane, The Prostitute, wants to marry her
 #### Keef, The Musician
