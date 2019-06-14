@@ -36,6 +36,8 @@
 * Thieves with rope arrow looking to rob Judge Fowley
 #### Brother Anton
 * Mechanist guard in Mechanist complex
+* Complains about conditions
+* Being moved to a factory
 #### Antrose
 * Servant in Hammerite Complex
 #### Brother Aginulf
