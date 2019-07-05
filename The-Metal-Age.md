@@ -18,7 +18,8 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 13. [150 Gold, 0 Gems, 0 Goods, 655 Total] - 1 Gold nugget on floor & 1 Silver nugget in niche on right
 
 ![](https://vignette.wikia.nocookie.net/thief/images/e/e4/KeepersChapel_intmapupstairs.jpg/revision/latest?cb=20140205212938)
-14. [10 Gold, 0 Gems, 0 Goods, 665 Total] -2 Copper coin stacks on table
+
+14. [10 Gold, 0 Gems, 0 Goods, 665 Total] -2 Copper coin stacks on table 
 15. [25 Gold, 0 Gems, 25 Goods, 715 Total] -Silver flute on table on stage
 16. [40 Gold, 0 Gems, 0 Goods, 755 Total] - Purse on patrolling guard's belt
 17. [75 Gold, 0 Gems, 0 Goods, 830 Total] - Gold cup & Gold plate in middle of courtyard
