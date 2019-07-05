@@ -60,7 +60,10 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * His office right above mechanist machine shop
 
 #### T. M. Blackheart
+* Musician
+
 #### Lucky Selentura
+* Entrepreneur
 * Three weeks overdue on his rent
 * Being evicted
 * Hasn't been seen in weeks
@@ -90,6 +93,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Describes the lack of Hammerite requests
 
 #### E. B. Bramrich
+* Accountant
 * Rent paid by D. M. Gilver 
 * Works with Gilvers Exporting company
 * Prints shipping labels
@@ -98,10 +102,14 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Thrown out to let Capezza in
 
 #### Cid Capezza
-* Mechanist, door system inventor
-
+* Mechanist Inventor
+* Invented door system
+* Seems to be main Mechanist
+* Orders Jerm to make lenses
 
 #### Lady Angelica
+* Experimental Apothecary
+
 #### Sven Mynell
 
 #### Noah Jerm
@@ -110,6 +118,8 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 
 #### Lord Porter
 * Lord Porters Fine Art for sale
+* Broken elevator
+* Apparently noises are comming from his office and his office has a bed
 
 #### Norman Druart
 * Visited Lord Porters Fine Art for sale
@@ -147,6 +157,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 ### Interesting points
 * Large metal doors should be opened by Garrett
 * Only one door can be opened at once, inconvenient
+* Apparently noises are coming from Lord Porters office and his office has a bed
 
 ### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Shipping_and_Receiving_Loot_Map_
