@@ -48,13 +48,25 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 
 ## Mission 2: Shipping and receiving
 ### Characters:
+#### Rampone
+* President of dock
+* Brother Jason convinced him to accept Mechanists, lost 12 contracts because of it
+* Mechanists pay well but scare him, very invasive
+* Mechanists threatened with harm if Gonzales is not evicted
+
+#### Jason
+* Rampones brother
+* His office right above mechanist machine shop
+
 #### T. M. Blackheart
 #### Lucky Selentura
 * Three weeks overdue on his rent
 
 #### D. M. Gilver
 * Owns Gilvers exporting company
+* Taking on a lot of losses
 * Took out loan at First City Bank and Trust
+* Overseas exports to Governor Horridge 
 
 #### Venik Kilgor
 * Weaponsmith
