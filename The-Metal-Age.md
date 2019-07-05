@@ -18,14 +18,15 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 13. [150 Gold, 0 Gems, 0 Goods, 655 Total] - 1 Gold nugget on floor & 1 Silver nugget in niche on right
 
 ![](https://vignette.wikia.nocookie.net/thief/images/e/e4/KeepersChapel_intmapupstairs.jpg/revision/latest?cb=20140205212938)
-[10 Gold, 0 Gems, 0 Goods, 665 Total] -2 Copper coin stacks on table
-[25 Gold, 0 Gems, 25 Goods, 715 Total] -Silver flute on table on stage
-[40 Gold, 0 Gems, 0 Goods, 755 Total] - Purse on patrolling guard's belt
-[75 Gold, 0 Gems, 0 Goods, 830 Total] - Gold cup & Gold plate in middle of courtyard
-Second floor position of items in loot location #9.
-[0 Gold, 0 Gems, 50 Goods, 880 Total] -Purple/Gold goblet on bedside table
-[0 Gold, 0 Gems, 50 Goods, 930 Total] -Purple/Gold goblet on shelf above bed
-(BONUS OBJECTIVE - Click Here for Details) 2 wedding rings in a niche in the chimney (above left mantle piece)
+14. [10 Gold, 0 Gems, 0 Goods, 665 Total] -2 Copper coin stacks on table
+15. [25 Gold, 0 Gems, 25 Goods, 715 Total] -Silver flute on table on stage
+16. [40 Gold, 0 Gems, 0 Goods, 755 Total] - Purse on patrolling guard's belt
+17. [75 Gold, 0 Gems, 0 Goods, 830 Total] - Gold cup & Gold plate in middle of courtyard
+18. Second floor position of items in loot location #9.
+19. [0 Gold, 0 Gems, 50 Goods, 880 Total] -Purple/Gold goblet on bedside table
+20. [0 Gold, 0 Gems, 50 Goods, 930 Total] -Purple/Gold goblet on shelf above bed
+21. (BONUS OBJECTIVE - Click Here for Details) 2 wedding rings in a niche in the chimney (above left mantle piece)
+
 ![](https://vignette.wikia.nocookie.net/thief/images/b/b8/KeepersChapel_intmapwings.jpg/revision/latest?cb=20140205212941)
 [75 Gold, 100 Gems, 0 Goods, 1105 Total] - (SECRET #3 - Click Here for Details) Golden tiara in wall safe
 [45 Gold, 75 Gems, 0 Goods, 1225 Total] - Golden necklace on table
