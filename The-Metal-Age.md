@@ -75,6 +75,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Taking on a lot of losses
 * Took out loan at First City Bank and Trust
 * Overseas exports to Governor Horridge 
+* Export to Manny Jabrielle
 * Being pirated by Davidson
 
 #### Davidson
@@ -88,6 +89,9 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Supervisor at Rampone's Dockside Shipping
 * Davidsons accomplice
 * Buying smuggled spice
+
+#### J. Hermann
+* Business Coordinator at Rampone's Dockside Shipping
 
 #### Venik Kilgor
 * Weaponsmith
@@ -156,6 +160,12 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 
 #### Adam Ellis
 * Visited Lord Porters Fine Art for sale
+
+#### Governor Horridge 
+* Gilvers Exporting company customer
+
+#### Manny Jabrielle
+* Gilvers Exporting company customer
 
 ### Interesting points
 * Large metal doors should be opened by Garrett
