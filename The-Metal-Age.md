@@ -29,9 +29,11 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 21. (BONUS OBJECTIVE - Click Here for Details) 2 wedding rings in a niche in the chimney (above left mantle piece)
 
 ![](https://vignette.wikia.nocookie.net/thief/images/b/b8/KeepersChapel_intmapwings.jpg/revision/latest?cb=20140205212941)
+
 22. [75 Gold, 100 Gems, 0 Goods, 1105 Total] - (SECRET #3 - Click Here for Details) Golden tiara in wall safe
 23. [45 Gold, 75 Gems, 0 Goods, 1225 Total] - Golden necklace on table
 24. [15 Gold, 25 Gems, 0 Goods, 1265 Total] - Golden ring on table
+
 ## Mission 2: Shipping and receiving
 ### Characters:
 #### T. M. Blackheart
