@@ -1,3 +1,9 @@
+## Mission 1: Running interference
+### Loot map:
+Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Running_Interference_Loot_Map_
+![](https://vignette.wikia.nocookie.net/thief/images/9/97/KeepersChapel_intmapbasement.jpg/revision/latest?cb=20140205212933)
+![](https://vignette.wikia.nocookie.net/thief/images/e/e4/KeepersChapel_intmapupstairs.jpg/revision/latest?cb=20140205212938)
+![](https://vignette.wikia.nocookie.net/thief/images/b/b8/KeepersChapel_intmapwings.jpg/revision/latest?cb=20140205212941)
 ## Mission 2: Shipping and receiving
 ### Characters:
 #### T. M. Blackheart
@@ -12,7 +18,7 @@
 #### Noah Jerm
 
 ### Loot map:
-_Ref: https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Shipping_and_Receiving_Loot_Map_
+Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Shipping_and_Receiving_Loot_Map_
 ![](https://vignette.wikia.nocookie.net/thief/images/b/be/KeepersChapel_srmapfull.jpg/revision/latest?cb=20140205215105)
 1. [0 Gold, 0 Gems, 15 Goods, 15 Total] - Idol in medium sized crate (open top to access)
 2. [0 Gold, 0 Gems, 15 Goods, 30 Total] - Idol in large, open crate in corner
