@@ -23,6 +23,14 @@
 14. [25 Gold, 0 Gems, 0 Goods, 705 Total] - (SECRET #5 - Click Here for Details) - Golden hammer in crate behind boxes
 
 ![](https://vignette.wikia.nocookie.net/thief/images/0/0a/KeepersChapel_srmapbldatwo.jpg/revision/latest?cb=20140205215054)
+1. [0 Gold, 0 Gems, 50 Goods, 755 Total] - Goblet on table in manager's office
+2. [75 Gold, 0 Gems, 0 Goods, 830 Total] - Purse in small box on top of message boxes
+3. [0 Gold, 0 Gems, 80 Goods, 910 Total] - Various plates on shelves
+4. [25 Gold, 50 Gems, 0 Goods, 985 Total] - Golden ring and golden cup behind crates
+5. Key to safe containing recipe.
+6. [0 Gold, 0 Gems, 50 Goods, 1035 Total] - (SECRET #6 - Click Here for Details) - Recipe in safe
+7. [55 Gold, 0 Gems, 25 Goods, 1115 Total] - Golden coin and purse on table, goblet under table
+
 ![](https://vignette.wikia.nocookie.net/thief/images/6/68/KeepersChapel_srmapbldbone.jpg/revision/latest?cb=20140205215058)
 ![](https://vignette.wikia.nocookie.net/thief/images/5/53/KeepersChapel_srmapbldbtwo.jpg/revision/latest?cb=20140205215102)
 ![](https://vignette.wikia.nocookie.net/thief/images/3/37/KeepersChapel_srmapship.jpg/revision/latest?cb=20140205215107)
