@@ -2,8 +2,34 @@
 ### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Running_Interference_Loot_Map_
 ![](https://vignette.wikia.nocookie.net/thief/images/9/97/KeepersChapel_intmapbasement.jpg/revision/latest?cb=20140205212933)
+1. [34 Gold, 0 Gems, 0 Goods, 34 Total] - 2 Copper & 2 Silver coin stacks on table
+2. [5 Gold, 0 Gems, 0 Goods, 39 Total] - Copper coin stack in crate
+3. [15 Gold, 0 Gems, 0 Goods, 54 Total] - 3 Copper coin stacks in 3 separate crates
+4. [0 Gold, 50 Gems, 0 Goods, 104 Total] - (SECRET #1 - Click Here for Details) Purse behind wall
+5. [25 Gold, 0 Gems, 0 Goods, 129 Total] - Purse on guard's belt
+6. [0 Gold, 0 Gems, 45 Goods, 174 Total] - "Sandbag" on left table
+7. [16 Gold, 0 Gems, 0 Goods, 190 Total] - Purse on servant in kitchen
+8. [0 Gold, 0 Gems, 60 Goods, 250 Total] - 3 golden wine bottles in wine rack
+ (SECRET #2 - Click Here for Details) Speed potion in lower right slot in wine rack
+9. [150 Gold, 0 Gems, 0 Goods, 400 Total] - 2 Gold cups & 2 Gold Plates on table at top of lift
+10. [40 Gold, 0 Gems, 0 Goods, 440 Total] - 2 (or 3) sets of lucky coins on ledge above landing - KNOWN BUG - Click Here for Details
+11. [15 Gold, 0 Gems, 0 Goods, 455 Total] - 3 Copper coin stacks in 3 separate crates
+12. [50 Gold, 0 Gems, 0 Goods, 505 Total] - Purse on table
+13. [150 Gold, 0 Gems, 0 Goods, 655 Total] - 1 Gold nugget on floor & 1 Silver nugget in niche on right
+
 ![](https://vignette.wikia.nocookie.net/thief/images/e/e4/KeepersChapel_intmapupstairs.jpg/revision/latest?cb=20140205212938)
+[10 Gold, 0 Gems, 0 Goods, 665 Total] -2 Copper coin stacks on table
+[25 Gold, 0 Gems, 25 Goods, 715 Total] -Silver flute on table on stage
+[40 Gold, 0 Gems, 0 Goods, 755 Total] - Purse on patrolling guard's belt
+[75 Gold, 0 Gems, 0 Goods, 830 Total] - Gold cup & Gold plate in middle of courtyard
+Second floor position of items in loot location #9.
+[0 Gold, 0 Gems, 50 Goods, 880 Total] -Purple/Gold goblet on bedside table
+[0 Gold, 0 Gems, 50 Goods, 930 Total] -Purple/Gold goblet on shelf above bed
+(BONUS OBJECTIVE - Click Here for Details) 2 wedding rings in a niche in the chimney (above left mantle piece)
 ![](https://vignette.wikia.nocookie.net/thief/images/b/b8/KeepersChapel_intmapwings.jpg/revision/latest?cb=20140205212941)
+[75 Gold, 100 Gems, 0 Goods, 1105 Total] - (SECRET #3 - Click Here for Details) Golden tiara in wall safe
+[45 Gold, 75 Gems, 0 Goods, 1225 Total] - Golden necklace on table
+[15 Gold, 25 Gems, 0 Goods, 1265 Total] - Golden ring on table
 ## Mission 2: Shipping and receiving
 ### Characters:
 #### T. M. Blackheart
