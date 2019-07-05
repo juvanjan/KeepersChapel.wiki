@@ -103,21 +103,46 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 
 #### Lady Angelica
 #### Sven Mynell
+
 #### Noah Jerm
 * Lens cutter hired by Mechanists
 * Received Addonizio Crystal 
 
-#### Jerrett Brunelle
-#### Chris Laskowski
-#### James Geiger
-#### Adam Ellis
-#### Norman Druart
-#### Jon Laliberte
-#### Mistress Carrie
-#### Shawn Dejesus
-#### Mark Ullucci
 #### Lord Porter
-* Lord Porters fine art for sale
+* Lord Porters Fine Art for sale
+
+#### Norman Druart
+* Visited Lord Porters Fine Art for sale
+* Wasn't charged
+* Gorman Truart
+
+#### Jon Laliberte
+* Visited Lord Porters Fine Art for sale
+* Wierd guy
+
+#### Mistress Carrie
+* Visited Lord Porters Fine Art for sale
+* There for instruction
+
+#### Shawn Dejesus
+* Visited Lord Porters Fine Art for sale
+* Tips 
+
+#### Mark Ullucci
+* Visited Lord Porters Fine Art for sale
+* Suspected of being undercover bluecoat
+
+#### Jerrett Brunelle
+* Visited Lord Porters Fine Art for sale
+
+#### Chris Laskowski
+* Visited Lord Porters Fine Art for sale
+
+#### James Geiger
+* Visited Lord Porters Fine Art for sale
+
+#### Adam Ellis
+* Visited Lord Porters Fine Art for sale
 
 ### Interesting points
 * Large metal doors should be opened by Garrett
