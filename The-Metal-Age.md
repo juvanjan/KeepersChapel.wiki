@@ -54,3 +54,5 @@
 6. [0 Gold, 0 Gems, 45 Goods, 1515 Total] - Bag of spice and Golden bottle in crate in Davidson's quarters
 7. [100 Gold, 0 Gems, 0 Goods, 1615 Total] - (SECRET #13 - Click Here for Details) - Gold nugget in chest behind banner
 8. [50 Gold, 0 Gems, 0 Goods, 1665 Total] - Golden wine bottle under right bench in ship's cargo hold.
+
+**Grand Totals = 735 Gold, 225 Gems, 705 Goods = 1665 Total Loot**
