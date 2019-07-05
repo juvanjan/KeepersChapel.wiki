@@ -49,24 +49,41 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 ## Mission 2: Shipping and receiving
 ### Characters:
 #### Rampone
-* President of dock
+* President of Rampone's Dockside Shipping
 * Brother Jason convinced him to accept Mechanists, lost 12 contracts because of it
 * Mechanists pay well but scare him, very invasive
 * Mechanists threatened with harm if Gonzales is not evicted
 
-#### Jason
-* Rampones brother
+#### Jason Rapone
+* Rampones brother 
+* Vice president of Rampone's Dockside Shipping
 * His office right above mechanist machine shop
 
 #### T. M. Blackheart
 #### Lucky Selentura
 * Three weeks overdue on his rent
+* Being evicted
+* Hasn't been seen in weeks
+* Bluecoats are looking for him
+* Running gambling ring
 
 #### D. M. Gilver
 * Owns Gilvers exporting company
 * Taking on a lot of losses
 * Took out loan at First City Bank and Trust
 * Overseas exports to Governor Horridge 
+* Being pirated by Davidson
+
+#### Davidson
+* Smuggler and Pirate
+* Having issues due to Mechanists presence
+
+#### Captain Carr
+* Pirate
+
+#### Osterlind
+* Davidsons accomplice
+* Buying smuggled spice
 
 #### Venik Kilgor
 * Weaponsmith
@@ -77,15 +94,30 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Works with Gilvers Exporting company
 * Prints shipping labels
 
+#### Gonzales
+* Thrown out to let Capezza in
+
 #### Cid Capezza
 * Mechanist, door system inventor
 
-#### Lord Porter
+
 #### Lady Angelica
 #### Sven Mynell
 #### Noah Jerm
 * Lens cutter hired by Mechanists
 * Received Addonizio Crystal 
+
+#### Jerrett Brunelle
+#### Chris Laskowski
+#### James Geiger
+#### Adam Ellis
+#### Norman Druart
+#### Jon Laliberte
+#### Mistress Carrie
+#### Shawn Dejesus
+#### Mark Ullucci
+#### Lord Porter
+* Lord Porters fine art for sale
 
 ### Interesting points
 * Large metal doors should be opened by Garrett
