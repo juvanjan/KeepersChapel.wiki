@@ -8,19 +8,19 @@
 
 ![](https://vignette.wikia.nocookie.net/thief/images/4/48/KeepersChapel_srmapbldaone.jpg/revision/latest?cb=20140205215050)
 1. [50 Gold, 25 Gems, 0 Goods, 105 Total] - Blue crystal & silver nugget on shelves
-Shipping label on desk (next to lamp)
-2. [50 Gold, 0 Gems, 60 Goods, 215 Total] - 4 idols on shelf, 1 idol under counter, lucky coins in box under counter
-3. [0 Gold, 0 Gems, 15 Goods, 230 Total] - Idol behind painting (hit the crystal ball with an arrow)
-4. (SECRET #2 - Click Here for Details) - Hit elevator button with an arrow to lower the lift
-5. [50 Gold, 50 Gems, 0 Goods, 330 Total] - 2 blue crystals on shelves, golden spectacles on office desk
-6. [10 Gold, 0 Gems, 0 Goods, 340 Total] - 2 Copper coin stacks on card table
-7. [50 Gold, 0 Gems, 0 Goods, 390 Total] - Golden candlestick by bed
-8. [50 Gold, 0 Gems, 0 Goods, 440 Total] - (SECRET #3 - Click Here for Details) - Key on top shelf opens safe with golden dice
-9. [0 Gold, 100 Gems, 0 Goods, 540 Total] - (SECRET #4 - Click Here for Details) - Slash banner in office to reveal a diamond
-10. [0 Gold, 0 Gems, 75 Goods, 615 Total] - Flute and recording on tables in sound booth
-11. [0 Gold, 0 Gems, 15 Goods, 630 Total] - Idol on floor near boxes
-12. [50 Gold, 0 Gems, 0 Goods, 680 Total] - Silver nugget in back corner of spider cage
-13. [25 Gold, 0 Gems, 0 Goods, 705 Total] - (SECRET #5 - Click Here for Details) - Golden hammer in crate behind boxes
+2. Shipping label on desk (next to lamp)
+3. [50 Gold, 0 Gems, 60 Goods, 215 Total] - 4 idols on shelf, 1 idol under counter, lucky coins in box under counter
+4. [0 Gold, 0 Gems, 15 Goods, 230 Total] - Idol behind painting (hit the crystal ball with an arrow)
+5. (SECRET #2 - Click Here for Details) - Hit elevator button with an arrow to lower the lift
+6. [50 Gold, 50 Gems, 0 Goods, 330 Total] - 2 blue crystals on shelves, golden spectacles on office desk
+7. [10 Gold, 0 Gems, 0 Goods, 340 Total] - 2 Copper coin stacks on card table
+8. [50 Gold, 0 Gems, 0 Goods, 390 Total] - Golden candlestick by bed
+9. [50 Gold, 0 Gems, 0 Goods, 440 Total] - (SECRET #3 - Click Here for Details) - Key on top shelf opens safe with golden dice
+10. [0 Gold, 100 Gems, 0 Goods, 540 Total] - (SECRET #4 - Click Here for Details) - Slash banner in office to reveal a diamond
+11. [0 Gold, 0 Gems, 75 Goods, 615 Total] - Flute and recording on tables in sound booth
+12. [0 Gold, 0 Gems, 15 Goods, 630 Total] - Idol on floor near boxes
+13. [50 Gold, 0 Gems, 0 Goods, 680 Total] - Silver nugget in back corner of spider cage
+14. [25 Gold, 0 Gems, 0 Goods, 705 Total] - (SECRET #5 - Click Here for Details) - Golden hammer in crate behind boxes
 
 ![](https://vignette.wikia.nocookie.net/thief/images/0/0a/KeepersChapel_srmapbldatwo.jpg/revision/latest?cb=20140205215054)
 ![](https://vignette.wikia.nocookie.net/thief/images/6/68/KeepersChapel_srmapbldbone.jpg/revision/latest?cb=20140205215058)
