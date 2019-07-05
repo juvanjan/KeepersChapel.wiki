@@ -32,5 +32,25 @@
 7. [55 Gold, 0 Gems, 25 Goods, 1115 Total] - Golden coin and purse on table, goblet under table
 
 ![](https://vignette.wikia.nocookie.net/thief/images/6/68/KeepersChapel_srmapbldbone.jpg/revision/latest?cb=20140205215058)
+1. [0 Gold, 0 Gems, 20 Goods, 1135 Total] - Spice bag in locked box behind crates (access through skylight)
+2. [0 Gold, 0 Gems, 20 Goods, 1155 Total] - Spice bag in locked box behind crates (access through skylight)
+3. (SECRET #7 - Click Here for Details) - Rope arrow in crate
+4. [0 Gold, 0 Gems, 20 Goods, 1175 Total] - Spice bag in locked box behind crates (access through skylight)
+5. (SECRET #8 - Click Here for Details) - Use a rope arrow to gain access to the upper level for a scouting orb and an invisibility potion.
+
 ![](https://vignette.wikia.nocookie.net/thief/images/5/53/KeepersChapel_srmapbldbtwo.jpg/revision/latest?cb=20140205215102)
+1. [0 Gold, 0 Gems, 20 Goods, 1195 Total] - Spice bag in crate in Osterlind's office
+2. [0 Gold, 0 Gems, 85 Goods, 1280 Total] - Lost City jar (on floor), urn (shelf), 2 Lost City rugs (shelves)
+3. [0 Gold, 0 Gems, 20 Goods, 1300 Total] - Lost City shard on table
+4. [20 Gold, 0 Gems, 10 Goods, 1330 Total] - Lucky coin and ornate plate on table
+5. [50 Gold, 0 Gems, 0 Goods, 1380 Total] - (SECRET #9 - Click Here for Details) - Hidden book-switch (second shelf from the left) opens secret door. Golden candlestick inside on desk.
+
 ![](https://vignette.wikia.nocookie.net/thief/images/3/37/KeepersChapel_srmapship.jpg/revision/latest?cb=20140205215107)
+1. [0 Gold, 0 Gems, 20 Goods, 1400 Total] - Spice bag on Davidson's belt
+2. [0 Gold, 0 Gems, 20 Goods, 1420 Total] - (SECRET #10 - Click Here for Details) - Storage area on upper deck contains a spice bag (along with some spiders and fruit).
+3. (SECRET #11 - Click Here for Details) - Turn steering wheel and toggle telescope to open crate in Davidson's quarters
+4. [0 Gold, 0 Gems, 25 Goods, 1445 Total] - (SECRET #12 - Click Here for Details) - Gold wine bottle in chest behind banner in Davidson's quarters
+5. [25 Gold, 0 Gems, 0 Goods, 1470 Total] - Golden candlestick by bed
+6. [0 Gold, 0 Gems, 45 Goods, 1515 Total] - Bag of spice and Golden bottle in crate in Davidson's quarters
+7. [100 Gold, 0 Gems, 0 Goods, 1615 Total] - (SECRET #13 - Click Here for Details) - Gold nugget in chest behind banner
+8. [50 Gold, 0 Gems, 0 Goods, 1665 Total] - Golden wine bottle under right bench in ship's cargo hold.
