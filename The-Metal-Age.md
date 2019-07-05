@@ -1,5 +1,6 @@
 ## Missions
 ### Mission 2: Shipping and receiving
+## Maps:
 ![](https://vignette.wikia.nocookie.net/thief/images/b/be/KeepersChapel_srmapfull.jpg/revision/latest?cb=20140205215105)
 ![](https://vignette.wikia.nocookie.net/thief/images/4/48/KeepersChapel_srmapbldaone.jpg/revision/latest?cb=20140205215050)
 ![](https://vignette.wikia.nocookie.net/thief/images/0/0a/KeepersChapel_srmapbldatwo.jpg/revision/latest?cb=20140205215054)
