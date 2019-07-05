@@ -48,7 +48,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 
 ## Mission 2: Shipping and receiving
 ### Characters:
-#### Rampone
+#### N. Rampone
 * President of Rampone's Dockside Shipping
 * Brother Jason convinced him to accept Mechanists, lost 12 contracts because of it
 * Mechanists pay well but scare him, very invasive
@@ -84,7 +84,8 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 #### Captain Carr
 * Pirate
 
-#### Osterlind
+#### J. Osterlind, 
+* Supervisor at Rampone's Dockside Shipping
 * Davidsons accomplice
 * Buying smuggled spice
 
@@ -111,9 +112,11 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Experimental Apothecary
 
 #### Sven Mynell
+* Mynell Steaks
 
 #### Noah Jerm
-* Lens cutter hired by Mechanists
+* Lensgrinder 
+* Hired by Mechanists
 * Received Addonizio Crystal 
 
 #### Lord Porter
