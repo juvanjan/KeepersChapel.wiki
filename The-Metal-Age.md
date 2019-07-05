@@ -1,4 +1,16 @@
 ## Mission 1: Running interference
+
+### Characters
+#### Basso
+- On a mission to rescue Jenivere
+
+#### Jenivere
+- Lady Rumford's chamber maid
+- Being held by Lady Rumford
+
+#### Lady Rumford
+- Holding Jenivere "captive"
+
 ### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Running_Interference_Loot_Map_
 ![](https://vignette.wikia.nocookie.net/thief/images/9/97/KeepersChapel_intmapbasement.jpg/revision/latest?cb=20140205212933)
