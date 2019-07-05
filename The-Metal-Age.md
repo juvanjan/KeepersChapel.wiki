@@ -1,15 +1,15 @@
 ## Mission 2: Shipping and receiving
 ### Characters:
-# T. M. Blackheart
-# Lucky Selentura
-# D. M. Gilver
-# Venik Kilgor
-# E. B. Bramrich
-# Cid Capezza
-# Lord Porter
-# Lady Angelica
-# Sven Mynell
-# Noah Jerm
+#### T. M. Blackheart
+#### Lucky Selentura
+#### D. M. Gilver
+#### Venik Kilgor
+#### E. B. Bramrich
+#### Cid Capezza
+#### Lord Porter
+#### Lady Angelica
+#### Sven Mynell
+#### Noah Jerm
 
 ### Loot map:
 ![](https://vignette.wikia.nocookie.net/thief/images/b/be/KeepersChapel_srmapfull.jpg/revision/latest?cb=20140205215105)
