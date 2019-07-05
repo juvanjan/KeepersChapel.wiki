@@ -53,17 +53,31 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 * Three weeks overdue on his rent
 
 #### D. M. Gilver
+* Owns Gilvers exporting company
+* Took out loan at First City Bank and Trust
+
 #### Venik Kilgor
+* Weaponsmith
+* Describes the lack of Hammerite requests
+
 #### E. B. Bramrich
 * Rent paid by D. M. Gilver 
+* Works with Gilvers Exporting company
+* Prints shipping labels
 
 #### Cid Capezza
-* Mechanist's own lens cutter
+* Mechanist, door system inventor
 
 #### Lord Porter
 #### Lady Angelica
 #### Sven Mynell
 #### Noah Jerm
+* Lens cutter hired by Mechanists
+* Received Addonizio Crystal 
+
+### Interesting points
+* Large metal doors should be opened by Garrett
+* Only one door can be opened at once, inconvenient
 
 ### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Shipping_and_Receiving_Loot_Map_
