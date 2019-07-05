@@ -2,14 +2,14 @@
 
 ### Characters
 #### Basso
-- On a mission to rescue Jenivere
+* On a mission to rescue Jenivere
 
 #### Jenivere
-- Lady Rumford's chamber maid
-- Being held by Lady Rumford
+* Lady Rumford's chamber maid
+* Being held by Lady Rumford
 
 #### Lady Rumford
-- Holding Jenivere "captive"
+* Holding Jenivere "captive"
 
 ### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Running_Interference_Loot_Map_
@@ -50,10 +50,16 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 ### Characters:
 #### T. M. Blackheart
 #### Lucky Selentura
+* Three weeks overdue on his rent
+
 #### D. M. Gilver
 #### Venik Kilgor
 #### E. B. Bramrich
+* Rent paid by D. M. Gilver 
+
 #### Cid Capezza
+* Mechanist's own lens cutter
+
 #### Lord Porter
 #### Lady Angelica
 #### Sven Mynell
