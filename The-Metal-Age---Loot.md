@@ -1,17 +1,5 @@
 ## Mission 1: Running interference
 
-### Characters
-#### Basso
-* On a mission to rescue Jenivere
-
-#### Jenivere
-* Lady Rumford's chamber maid
-* Being held by Lady Rumford
-
-#### Lady Rumford
-* Holding Jenivere "captive"
-
-### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Running_Interference_Loot_Map_
 ![](https://vignette.wikia.nocookie.net/thief/images/9/97/KeepersChapel_intmapbasement.jpg/revision/latest?cb=20140205212933)
 1. [34 Gold, 0 Gems, 0 Goods, 34 Total] - 2 Copper & 2 Silver coin stacks on table
@@ -47,132 +35,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/R
 24. [15 Gold, 25 Gems, 0 Goods, 1265 Total] - Golden ring on table
 
 ## Mission 2: Shipping and receiving
-### Characters:
-#### N. Rampone
-* President of Rampone's Dockside Shipping
-* Brother Jason convinced him to accept Mechanists, lost 12 contracts because of it
-* Mechanists pay well but scare him, very invasive
-* Mechanists threatened with harm if Gonzales is not evicted
 
-#### Jason Rapone
-* Rampones brother 
-* Vice president of Rampone's Dockside Shipping
-* His office right above mechanist machine shop
-
-#### T. M. Blackheart
-* Musician
-
-#### Lucky Selentura
-* Entrepreneur
-* Three weeks overdue on his rent
-* Being evicted
-* Hasn't been seen in weeks
-* Bluecoats are looking for him
-* Running gambling ring
-
-#### D. M. Gilver
-* Owns Gilvers exporting company
-* Taking on a lot of losses
-* Took out loan at First City Bank and Trust
-* Overseas exports to Governor Horridge 
-* Export to Manny Jabrielle
-* Being pirated by Davidson
-
-#### Davidson
-* Smuggler and Pirate
-* Having issues due to Mechanists presence
-
-#### Captain Carr
-* Pirate
-
-#### J. Osterlind, 
-* Supervisor at Rampone's Dockside Shipping
-* Davidsons accomplice
-* Buying smuggled spice
-
-#### J. Hermann
-* Business Coordinator at Rampone's Dockside Shipping
-
-#### Venik Kilgor
-* Weaponsmith
-* Describes the lack of Hammerite requests
-
-#### E. B. Bramrich
-* Accountant
-* Rent paid by D. M. Gilver 
-* Works with Gilvers Exporting company
-* Prints shipping labels
-
-#### Gonzales
-* Thrown out to let Capezza in
-
-#### Cid Capezza
-* Mechanist Inventor
-* Invented door system
-* Seems to be main Mechanist
-* Orders Jerm to make lenses
-
-#### Lady Angelica
-* Experimental Apothecary
-
-#### Sven Mynell
-* Mynell Steaks
-
-#### Noah Jerm
-* Lensgrinder 
-* Hired by Mechanists
-* Received Addonizio Crystal 
-
-#### Lord Porter
-* Lord Porters Fine Art for sale
-* Broken elevator
-* Apparently noises are comming from his office and his office has a bed
-
-#### Norman Druart
-* Visited Lord Porters Fine Art for sale
-* Wasn't charged
-* Gorman Truart
-
-#### Jon Laliberte
-* Visited Lord Porters Fine Art for sale
-* Wierd guy
-
-#### Mistress Carrie
-* Visited Lord Porters Fine Art for sale
-* There for instruction
-
-#### Shawn Dejesus
-* Visited Lord Porters Fine Art for sale
-* Tips 
-
-#### Mark Ullucci
-* Visited Lord Porters Fine Art for sale
-* Suspected of being undercover bluecoat
-
-#### Jerrett Brunelle
-* Visited Lord Porters Fine Art for sale
-
-#### Chris Laskowski
-* Visited Lord Porters Fine Art for sale
-
-#### James Geiger
-* Visited Lord Porters Fine Art for sale
-
-#### Adam Ellis
-* Visited Lord Porters Fine Art for sale
-
-#### Governor Horridge 
-* Gilvers Exporting company customer
-
-#### Manny Jabrielle
-* Gilvers Exporting company customer
-
-### Interesting points
-* Large metal doors should be opened by Garrett
-* Only one door can be opened at once, inconvenient
-* Apparently noises are coming from Lord Porters office and his office has a bed
-
-### Loot map:
 Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Shipping_and_Receiving_Loot_Map_
 ![](https://vignette.wikia.nocookie.net/thief/images/b/be/KeepersChapel_srmapfull.jpg/revision/latest?cb=20140205215105)
 1. [0 Gold, 0 Gems, 15 Goods, 15 Total] - Idol in medium sized crate (open top to access)
@@ -232,10 +95,6 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/S
 
 ## Mission 1: Running interference
 
-### Characters
-#### Basso
-
-### Loot map:
 Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Framed_Loot_Map_
 
 ![](https://vignette.wikia.nocookie.net/thief/images/d/d4/KeepersChapel_frmapoutside.jpg/revision/latest?cb=20140205212402)
