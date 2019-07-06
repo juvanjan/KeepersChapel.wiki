@@ -141,11 +141,12 @@
 
 ### Characters
 #### Sheriff Gorman Truart
+* Sherif of Shoalsgate station
 * Cleaned the city of criminal element
 * Outlawed Paganism
 * Invited all City Watch to The City Watch Ball at Truart Estate
 * Investigated Warden Affairs Division but found nothing
-* Is Truart protecting the wardens
+* Truart is protecting the wardens
 * Orders Hagen to stay away from Warden Affairs Division
 * Meets the following people:  L.K. L.Z. L.R.
 
@@ -180,16 +181,46 @@
 * Truart has appointment with her
 * Appeares in T2X
 
+#### Lady van Vernon
+* Police record: Frequent adultery
+* Her husband is rich, very jealous and easily outsmarted
+
+#### Lord Mani Rammstein
+* Police record: Embezzling money from his business partner overseas
+
+## Places
+* Greevs St. (Paganism)
+* Courtyard Trail (Paganism)
+* Balma Drive (Pagan sympathy)
+* Pearson Mano (Harboring a Pagan)
+* Danno block (Paganism)
+* Kimmel Avenue (Paganism) 
+* Fort Street
+* Arlen Avenue
+* N. Bisbee Drive
+* Glenover Drive
+* Gapoda Oak
+* E. Park Boulevard (burglary of carriage)
+* Hawkings Drive (burglary of manor)
+* Gorn Avenue (criminal mischief)
+* Crippled Burrick Pub (criminal mischief)
+* Shoalsgate Tavern (Truart has lunch there)
+* Northcrest Road (criminal mischief to collector tower) 
+* Millans Drive (criminal mischief)
+
 ## General Lore
 * Half the people in City Watch are people Mosley arrested before (Mosleys diary)
 * Plants are dying more and more (Mosleys diary)
 * Hopefully the war will be over soon and the Baron will return (Mosleys diary)
 * Truart's 'New Age' (Mosleys diary)
-* Shoalsgate Tavern
+* Truart is arresting the bookkeepers and fences rather than the thieves
 
 ## Interesting points
 * Who are Wardens?
+* Truart is protecting the wardens, he orders Hagen to stay away from them
 * Having to backtrack a lot is tedious
 * Can secure records hall door be exploited?
-* Is Truart protecting the wardens, he orders Hagen to stay away from them
 * Hopefully the war will be over soon and the Baron will return (Mosleys diary)
+* Kick me note
+* The Taffer Boys who will perform all your steam punk favorites.
+* Secret text: Remember always be nice to your game testers
