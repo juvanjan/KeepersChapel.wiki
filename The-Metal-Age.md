@@ -46,6 +46,7 @@
 #### Davidson
 * Smuggler and Pirate
 * Having issues due to Mechanists presence
+* Quickly becoming a rich man
 
 #### Captain Carr
 * Pirate
@@ -132,10 +133,26 @@
 #### Manny Jabrielle
 * Gilvers Exporting company customer
 
+#### Dante
+* Worker at Rampone's Dockside Shipping
+* Talking with the guard about Mechanists
+
+## General Lore
+* Spice is rarer and rarer
+* All plants are dying
+* All trees in Eastport are wilted and dead
+* Commoners and guards don't like Mechanists
+* Nobility and middle class like Mechanists
+* Dayport is shadowed by Metal Monstrocity (Mechanist tower)
+* Many new chimnies in dayport, no birds
+
 ### Interesting points
+* Lots of secrets (13 expert)
 * Large metal doors should be opened by Garrett
 * Only one door can be opened at once, inconvenient
 * Apparently noises are coming from Lord Porters office and his office has a bed
+* Dayport is shadowed by Metal Monstrocity (Mechanist tower)
+* Mechanical faces are watching me
 
 ## Mission 3: Framed
 
