@@ -243,6 +243,7 @@ Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Fr
 2. Sewer entrance (leads to Shoalsgate station basement)
 3. Water arrows in dumpster
 4. [25 Gold, 0 Gems, 50 Goods, 75 Total] - Golden wine bottle on top shelf behind bar and Gold coin stack in box
+
 ![](https://vignette.wikia.nocookie.net/thief/images/5/54/KeepersChapel_frmapbasement.jpg/revision/latest?cb=20140205212352)
 
 1. Flares
