@@ -141,16 +141,19 @@
 
 ### Characters
 #### Sheriff Gorman Truart
-- Cleaned the city of criminal element
-- Outlawed Paganism
-- Invited all City Watch to The City Watch Ball at Truart Estate
+* Cleaned the city of criminal element
+* Outlawed Paganism
+* Invited all City Watch to The City Watch Ball at Truart Estate
+* Investigated Warden Affairs Division but found nothing
+* Is Truart protecting the wardens
+* Orders Hagen to stay away from Warden Affairs Division
 
 #### Brother Artus
 * Mechanist
 * In charge of security measures
 * In had Vault and Secure records key and passed it to Mosley
 
-#### Liutenant Hagen
+#### Lieutenant Hagen
 * Ordered that murderer Schmidt be left in solitary 
 * Loyal to Sheriff Gorman Truart
 * Suspects Warden Affairs Division of illegal activity
@@ -161,7 +164,11 @@
 #### Warden Affairs Division
 * Have been avoiding certain Wardens
 
-#### Sheriff Gorman Truart
+#### Lieutenant Mosley
+* Excellent past record
+* Questions Sheriff Gorman Truarts orders
+* Protecting Pagans (hinted)
+
 #### Sheriff Gorman Truart
 
 ## Interesting points
