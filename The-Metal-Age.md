@@ -137,7 +137,34 @@
 * Only one door can be opened at once, inconvenient
 * Apparently noises are coming from Lord Porters office and his office has a bed
 
-## Mission 1: Running interference
+## Mission 3: Framed
 
 ### Characters
-#### Basso
+#### Sheriff Gorman Truart
+- Cleaned the city of criminal element
+- Outlawed Paganism
+- Invited all City Watch to The City Watch Ball at Truart Estate
+
+#### Brother Artus
+* Mechanist
+* In charge of security measures
+* In had Vault and Secure records key and passed it to Mosley
+
+#### Liutenant Hagen
+* Ordered that murderer Schmidt be left in solitary 
+* Loyal to Sheriff Gorman Truart
+* Suspects Warden Affairs Division of illegal activity
+
+#### Murderer Schmidt 
+* Locked in solitary
+
+#### Warden Affairs Division
+* Have been avoiding certain Wardens
+
+#### Sheriff Gorman Truart
+#### Sheriff Gorman Truart
+
+## Interesting points
+* Who are Wardens?
+* Having to backtrack a lot is tedious
+* Can secure records hall door be exploited?
