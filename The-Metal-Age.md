@@ -237,6 +237,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/S
 
 ### Loot map:
 Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Framed_Loot_Map_
+
 ![](https://vignette.wikia.nocookie.net/thief/images/d/d4/KeepersChapel_frmapoutside.jpg/revision/latest?cb=20140205212402)
 
 1. (EASTER EGG - Click Here for Details - Throw a scouting orb over the fence to see some dancing zombies.
@@ -252,6 +253,7 @@ Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Fr
 4. (SECRET #1 - Click Here for Details - Toggle the last torch mount to open a hidden door
 5. (SECRET #2 - Click Here for Details - Toggle the last torch mount on the right to open a hidden door
 6. [100 Gold, 0 Gems, 0 Goods, 190 Total] - Purse on dead body's belt in morgue
+
 ![](https://vignette.wikia.nocookie.net/thief/images/7/7b/KeepersChapel_frmapfirstfloor.jpg/revision/latest?cb=20140205212359)
 
 1. [50 Gold, 0 Gems, 0 Goods, 240 Total] - Golden spectacles on desk
@@ -268,6 +270,7 @@ Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Fr
 12. Key to Records Hall on guard's belt
 13. Armory - Several moss arrows, water arrows, a scouting orb, and a noisemaker arrow
 14. (SECRET #8 - Click Here for Details - Shoot farthest target on right with broad head arrow to open a secret door to the armory. Make sure you hit the exact center of the target. You can optionally just walk up to the target and use the hidden switch (but that would take the fun out of things).
+
 ![](https://vignette.wikia.nocookie.net/thief/images/a/a5/KeepersChapel_frmapsecondfloor.jpg/revision/latest?cb=20140205212406)
 
 1. [0 Gold, 0 Gems, 110 Goods, 465 Total] - Ornate vase and plate on fireplace mantle.
@@ -284,6 +287,7 @@ Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Fr
 12. (SECRET #9 - Click Here for Details - Use secret book switch to the right of the wall banner to open a secret passage to Evidence Storage
 13. Location of security vault code. See walkthrough for the code itself.
 14. (SECRET #7 - Click Here for Details - Secret passage to main office
+
 ![](https://vignette.wikia.nocookie.net/thief/images/3/38/KeepersChapel_frmapevidence.jpg/revision/latest?cb=20140205212354)
 
 1. [309 Gold, 50 Gems, 30 Goods, 1378 Total] - 2 Golden rings (100 gold each), 2 Copper coin stacks (5 gold each), 2 Silver coin stacks (12 gold each), Golden Tiara (75 gold, 50 gems), 2 Idols (15 goods each) and the vault strong box. Take a look at the level walkthrough for the vault combination.
