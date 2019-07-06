@@ -229,3 +229,62 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/S
 8. [50 Gold, 0 Gems, 0 Goods, 1665 Total] - Golden wine bottle under right bench in ship's cargo hold.
 
 **Grand Totals = 735 Gold, 225 Gems, 705 Goods = 1665 Total Loot**
+
+## Mission 1: Running interference
+
+### Characters
+#### Basso
+
+### Loot map:
+Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Framed_Loot_Map_
+![](https://vignette.wikia.nocookie.net/thief/images/d/d4/KeepersChapel_frmapoutside.jpg/revision/latest?cb=20140205212402)
+
+1. (EASTER EGG - Click Here for Details - Throw a scouting orb over the fence to see some dancing zombies.
+2. Sewer entrance (leads to Shoalsgate station basement)
+3. Water arrows in dumpster
+4. [25 Gold, 0 Gems, 50 Goods, 75 Total] - Golden wine bottle on top shelf behind bar and Gold coin stack in box
+![](https://vignette.wikia.nocookie.net/thief/images/5/54/KeepersChapel_frmapbasement.jpg/revision/latest?cb=20140205212352)
+
+1. Flares
+2. Water arrows in the water
+3. [0 Gold, 0 Gems, 15 Goods, 90 Total] - Idol in the water
+4. (SECRET #1 - Click Here for Details - Toggle the last torch mount to open a hidden door
+5. (SECRET #2 - Click Here for Details - Toggle the last torch mount on the right to open a hidden door
+6. [100 Gold, 0 Gems, 0 Goods, 190 Total] - Purse on dead body's belt in morgue
+![](https://vignette.wikia.nocookie.net/thief/images/7/7b/KeepersChapel_frmapfirstfloor.jpg/revision/latest?cb=20140205212359)
+
+1. [50 Gold, 0 Gems, 0 Goods, 240 Total] - Golden spectacles on desk
+2. Water arrows on water cooler (in room corner)
+3. [100 Gold, 0 Gems, 0 Goods, 340 Total] - (SECRET #3 - Click Here for Details - Small button under desk opens floor panel with 4 Gold coin stacks
+4. (SECRET #4 - Click Here for Details - Torch in back room opens a secret door above the ledge. A rope arrow is on the floor of the back room.
+5. Water arrows
+6. Flash-bomb and water arrows
+7. Lockers contain 2 Healing potions, 1 flash-bomb and 1 noisemaker arrow
+8. Flash-bomb behind small wooden boxes in the corner
+9. (SECRET #5 - Click Here for Details - Secret door to south hall (use switch on southeast column)
+10. (SECRET #6 - Click Here for Details - Secret passage to Records Hall through middle vent (use switch near ceiling)
+11. [0 Gold, 0 Gems, 15 Goods, 355 Total] - Idol on next to last desk in northeast. Water arrow on next to last desk in northwest
+12. Key to Records Hall on guard's belt
+13. Armory - Several moss arrows, water arrows, a scouting orb, and a noisemaker arrow
+14. (SECRET #8 - Click Here for Details - Shoot farthest target on right with broad head arrow to open a secret door to the armory. Make sure you hit the exact center of the target. You can optionally just walk up to the target and use the hidden switch (but that would take the fun out of things).
+![](https://vignette.wikia.nocookie.net/thief/images/a/a5/KeepersChapel_frmapsecondfloor.jpg/revision/latest?cb=20140205212406)
+
+1. [0 Gold, 0 Gems, 110 Goods, 465 Total] - Ornate vase and plate on fireplace mantle.
+2. [75 Gold, 0 Gems, 0 Goods, 540 Total] - 3 Gold coin stacks on desk
+3. [50 Gold, 0 Gems, 0 Goods, 590 Total] - Purse under the last desk on the left
+4. Vault and Records Hall Key, Water and Moss arrows
+5. [49 Gold, 0 Gems, 0 Goods, 639 Total] - 2 Silver coin stacks and 1 Gold coin stack on last desk
+6. Evidence Storage key on patrolling guard's belt
+7. [100 Gold, 0 Gems, 0 Goods, 739 Total] - Golden vase under table in southeastern corner
+8. [100 Gold, 0 Gems, 0 Goods, 839 Total] - Golden ring on back left desk under the lamp
+9. [100 Gold, 0 Gems, 0 Goods, 939 Total] - 2 Golden candlesticks on tables
+10. Hagan's handkerchief on desk
+11. [0 Gold, 0 Gems, 50 Goods, 989 Total] - Golden wine bottle on table behind door
+12. (SECRET #9 - Click Here for Details - Use secret book switch to the right of the wall banner to open a secret passage to Evidence Storage
+13. Location of security vault code. See walkthrough for the code itself.
+14. (SECRET #7 - Click Here for Details - Secret passage to main office
+![](https://vignette.wikia.nocookie.net/thief/images/3/38/KeepersChapel_frmapevidence.jpg/revision/latest?cb=20140205212354)
+
+1. [309 Gold, 50 Gems, 30 Goods, 1378 Total] - 2 Golden rings (100 gold each), 2 Copper coin stacks (5 gold each), 2 Silver coin stacks (12 gold each), Golden Tiara (75 gold, 50 gems), 2 Idols (15 goods each) and the vault strong box. Take a look at the level walkthrough for the vault combination.
+
+**Grand Totals = 1058 Gold, 50 Gems, 270 Goods = 1378 Total Loot**
