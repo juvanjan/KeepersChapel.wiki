@@ -147,16 +147,23 @@
 * Investigated Warden Affairs Division but found nothing
 * Is Truart protecting the wardens
 * Orders Hagen to stay away from Warden Affairs Division
+* Meets the following people:  L.K. L.Z. L.R.
 
-#### Brother Artus
-* Mechanist
-* In charge of security measures
-* In had Vault and Secure records key and passed it to Mosley
+#### Lieutenant Mosley
+* Second in command
+* Excellent past record
+* Questions Sheriff Gorman Truarts orders
+* Protecting Pagans (hinted) 
 
 #### Lieutenant Hagen
 * Ordered that murderer Schmidt be left in solitary 
 * Loyal to Sheriff Gorman Truart
 * Suspects Warden Affairs Division of illegal activity
+
+#### Brother Artus
+* Mechanist
+* In charge of security measures
+* In had Vault and Secure records key and passed it to Mosley
 
 #### Murderer Schmidt 
 * Locked in solitary
@@ -164,14 +171,25 @@
 #### Warden Affairs Division
 * Have been avoiding certain Wardens
 
-#### Lieutenant Mosley
-* Excellent past record
-* Questions Sheriff Gorman Truarts orders
-* Protecting Pagans (hinted)
+#### The Police Vault
+* Code: 4026
+* Thefts have occured recently
 
-#### Sheriff Gorman Truart
+#### Madame Volari's
+* Brothel owner
+* Truart has appointment with her
+* Appeares in T2X
+
+## General Lore
+* Half the people in City Watch are people Mosley arrested before (Mosleys diary)
+* Plants are dying more and more (Mosleys diary)
+* Hopefully the war will be over soon and the Baron will return (Mosleys diary)
+* Truart's 'New Age' (Mosleys diary)
+* Shoalsgate Tavern
 
 ## Interesting points
 * Who are Wardens?
 * Having to backtrack a lot is tedious
 * Can secure records hall door be exploited?
+* Is Truart protecting the wardens, he orders Hagen to stay away from them
+* Hopefully the war will be over soon and the Baron will return (Mosleys diary)
