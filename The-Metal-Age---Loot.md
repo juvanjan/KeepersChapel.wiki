@@ -93,7 +93,7 @@ Ref: _https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/S
 
 **Grand Totals = 735 Gold, 225 Gems, 705 Goods = 1665 Total Loot**
 
-## Mission 1: Running interference
+## Mission 3: Framed
 
 Ref:_https://thief.fandom.com/wiki/Guide:Keepers_Chapel/Thief_-_The_Metal_Age/Framed_Loot_Map_
 
