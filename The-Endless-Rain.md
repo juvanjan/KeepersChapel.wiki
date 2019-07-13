@@ -14,6 +14,7 @@
 * Wardens; They're just a bunch of low-lives but they are powerful and dangerous. 
 * Raputo's tough-boys, Raputo's legbreakers 
 * Keeper medalions and the spider Lolth (Is the spider able to communicate; "we have entrusted Lolth")
+* Thieves highway seems to be overcrowded
 
 ## Storylines
 * Keeper medalions and the spider
