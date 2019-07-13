@@ -15,6 +15,8 @@
 * Raputo's tough-boys, Raputo's legbreakers 
 * Keeper medalions and the spider Lolth (Is the spider able to communicate; "we have entrusted Lolth")
 * Thieves highway seems to be overcrowded
+* Thiefs-pawn named Viktoria
+* So many names, so many connections
 
 ## Storylines
 * Keeper medalions and the spider
@@ -88,3 +90,25 @@
 #### Ginny
 * Runs hidden gambling den
 * Answers only to Bafford
+
+#### Burrows 
+* Lord Monsegurs Liutentant
+* Ties to Paganism and 'Larloch Society'
+
+#### Kelvin Hart 
+* Burgomaster of Stonemarket
+* To be replaced
+
+#### Felton 
+* Old spice merchant family
+* His wife is sleeping with Lord Monsegur?
+* Died (Assasinated by Eleanor)
+
+#### Messer Beric
+* Lord Monsegurs enemy
+
+#### Dorian 
+* Pennyless merchant
+
+#### Weldon, McAlliser and Usher
+* Lord Monsegurs associates
