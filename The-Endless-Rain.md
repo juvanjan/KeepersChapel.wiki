@@ -11,8 +11,13 @@
 * What is Burgomaster?
 * Quite standard, curfew, pagan idol, etc.
 * Baron's Police 
+* Wardens; They're just a bunch of low-lives but they are powerful and dangerous. 
+* Raputo's tough-boys, Raputo's legbreakers 
+* Keeper medalions and the spider Lolth (Is the spider able to communicate; "we have entrusted Lolth")
 
 ## Storylines
+* Keeper medalions and the spider
+* Larloch Society, pagans?
 
 ## Events/Quests
 
@@ -24,6 +29,9 @@
 
 #### Lord Monsegur
 * Protector of the noble quarter
+
+#### Dewall
+
 #### Butcher
 * Meatballs out of human meat
 
@@ -37,7 +45,11 @@
 * Kevels friend
 
 #### Simon
-* Some illegal bussiness
+* Involved in some illegal bussiness
+
+#### Old Nate 
+* Involved in some illegal bussiness
+* Questioned by Hammerites
 
 #### Burgomaster Hart
 
@@ -59,5 +71,19 @@
 #### A. S. Broderick
 * Diamond Cutter
 
+#### Ethan
+* Guard
+* Hates his commanding officer
 
+#### Keeper Selwyn
+* Watching over Stonemarket
 
+#### Keeper Artemu
+* Sending orders to Keeper Selwyn
+
+#### Lolth, the spider
+* Protecting the medalion
+
+#### Ginny
+* Runs hidden gambling den
+* Answers only to Bafford
