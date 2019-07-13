@@ -21,6 +21,11 @@
 * Feltons death, his wife and the Lord
 * The Chalice of Souls mentioned
 
+## Depth
+* Keepers quest
+* Pagan message
+* Warning message 
+
 ## Storylines
 * Keeper medalions and the spider
 * Larloch Society, pagans?
@@ -33,6 +38,7 @@
 * Lord Feltons Ruby
 * Pagan relic
 * Info on Lord Monsegurs associates and enemies
+
 ## Places
 * Stonemarket (Where we are)
 * Blackbrook 
