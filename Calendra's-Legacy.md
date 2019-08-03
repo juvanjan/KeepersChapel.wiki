@@ -13,7 +13,7 @@
 * Museum vault and the eye
 * Circle of Stone and Shadow & Master Nightfall mentioned
 * The Prophecy in glyphs
-
+* A bit oversaturated with names and myths
 ## Storylines
 * Arkhyn Hiel story
 * Seville and the Hunter
