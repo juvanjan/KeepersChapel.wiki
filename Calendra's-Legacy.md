@@ -2,6 +2,7 @@
 
 ## Questions & Observations
 * Cardinal Arcandor is a freakshow
+* Quite sexual
 
 ## Storylines
 
@@ -12,10 +13,29 @@
 
 ## Places & Names
 * Black Die Inn
+* Saint Trinett's Cathedral
 
 ## Plague & The Prophecy
 
 ## Characters
+#### Basso
+* Gets equipment for us
+
+#### Cardinal Alcandor
+* Joined the dark by use of some potion
+* 
+
+#### Jortul
+* Necromancer
+* Wicthdoctor
+* His head and bones in the museum
+
 #### Mercedis
 
-#### Dutchess Sudomsa
+#### Dutchess Glasya Suedomsa
+
+
+#### Arkhyn Hiel 
+
+
+#### Cardinal Wulzey
