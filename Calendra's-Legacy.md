@@ -3,11 +3,13 @@
 ## Questions & Observations
 * Cardinal Arcandor is a freakshow
 * Quite sexual
+* _"Bonsies Dancies rounds an' rounds.  Bonsies risies outs the grounds.  Prays the woodsies horn hoofed lord, the Zjilich Goldsie is no more."_
 
 ## Storylines
 
 ## The Past
 * Garrett stole Cylix of Jortul from Larloch society
+* Setting fell into the canal
 
 ## Events/Quests
 
@@ -37,5 +39,8 @@
 
 #### Arkhyn Hiel 
 
+#### Captain Barton
+* Police captain
 
 #### Cardinal Wulzey
+* Powerful wizard/warlock
