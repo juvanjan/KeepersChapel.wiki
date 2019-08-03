@@ -24,6 +24,10 @@
 ## Places & Names
 * Black Die Inn
 * Saint Trinett's Cathedral
+* Grindle & Boggs smithing
+* Loren's Santuary
+* Deepshine Thieves Guild
+* Old Widow Inn
 
 ## The Eyes
 * Far more dangerous than beautiful
@@ -61,6 +65,17 @@
 * His head and bones in the museum
 
 #### Mercedis
+* Keeper Lexus
+* Working with Keeper Orland
+* Infiltrating Lorlach society
+* Got Garrett to steal Cylix of Jortul but then he took it
+
+#### Keeper Orland
+* Searching for Cylix of Jortul
+
+#### Lady Calendra
+* Was in possestion of Cylix of Jortul
+* Lives on Creedleton Way
 
 #### Dutchess Glasya Suedomsa
 * Meets with Garrett at Black Die Inn
@@ -89,6 +104,9 @@
 #### Cardinal Wulzey
 * Powerful wizard/warlock
 
+#### Gaston the Red
+* Took over as guildmaster of the Deepshine Thieves Guild
+
 #### Mr. Dupree
 * Gem shop "The Gleaming Facet" owner
 * In posession of The Ghoul
@@ -106,3 +124,6 @@
 #### Pete
 * Had fish shoved in his butt, leaped into canal and drowned
 * Fish Monger
+
+#### Bob Grenadine
+* Lost his cat
