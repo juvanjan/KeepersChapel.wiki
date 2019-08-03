@@ -11,6 +11,7 @@
 * Would the hunter harm the psychic
 * Niblung, Davis and the Vampyre of Chillington Moor
 * Museum vault and the eye
+* Circle of Stone and Shadow & Master Nightfall mentioned
 
 ## Storylines
 * Arkhyn Hiel story
@@ -21,7 +22,7 @@
 * Setting fell into the canal
 
 ## Events/Quests
-* Assembling of Zjilich Amulet
+* Assembling of Zjilich Amulet and Necropotence Tome
 * The Baerulian Diamond, The Red Arrow and the Museum Vault
 * Kharras Drahg, the Vampyre Blade
 
@@ -78,6 +79,11 @@
 * Chased out of Murkbell by Cardinal Alcandor's 'Black Guards.'
 * Looking to rob Vilhrath's Garden
 
+#### Felstaff wizards
+* Have Kharras Drahg, the Vampyre Blade
+* Wear silver masks
+* Have a magic circle
+
 #### Jortul
 * Necromancer
 * Wicthdoctor
@@ -99,7 +105,7 @@
 #### Seville the Psychic
 * Helps Garrett find the setting for the amulet
 
-#### Dutchess Glasya Suedomsa
+#### Duchess Glasya Suedomsa
 * Meets with Garrett at Black Die Inn
 * Works for Alcandor
 
@@ -109,6 +115,8 @@
 * Her findings on display at museum
 
 #### Arkhyn Hiel 
+* 
+* Wrote Necropotence tome for assemly of Zjilich Amulet
 
 #### Captain Barton
 * Police captain
