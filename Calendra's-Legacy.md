@@ -84,3 +84,6 @@
 
 #### Cardinal Wulzey
 * Powerful wizard/warlock
+
+#### Pete
+* Had fish shoved in his butt, leaped into canal and drowned
