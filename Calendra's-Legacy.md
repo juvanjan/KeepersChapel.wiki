@@ -6,6 +6,7 @@
 * Quite sexual
 * _"Bonsies Dancies rounds an' rounds.  Bonsies risies outs the grounds.  Prays the woodsies horn hoofed lord, the Zjilich Goldsie is no more."_
 * Lots of hints
+* Fish-butt
 
 ## Storylines
 
