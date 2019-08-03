@@ -15,6 +15,8 @@
 * The Prophecy in glyphs
 * A bit oversaturated with names and myths
 * Mercedes Porche Lexus
+* Stealing gold swords from hands of patrolers
+* Keepers becoming invisible, "Where is everybody, HEEELP!"
 
 ## Storylines
 * Arkhyn Hiel story
