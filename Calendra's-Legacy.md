@@ -9,6 +9,7 @@
 * Fish-butt
 * Thief's blade
 * Would the hunter harm the psychic
+* Niblung, Davis and the Vampyre of Chillington Moor
 
 ## Storylines
 * Arkhyn Hiel story
@@ -67,8 +68,13 @@
 
 #### Cardinal Alcandor
 * Joined the dark by use of some potion
-* In line withj Felstaff wizards
+* In line with Felstaff wizards
 * The Deepshine Thieves Guild was just chased out of Murkbell by Cardinal Alcandor's 'Black Guards.'
+
+#### Deepshine Thieves Guild
+* Lead by Gaston the Red
+* Chased out of Murkbell by Cardinal Alcandor's 'Black Guards.'
+* Looking to rob Vilhrath's Garden
 
 #### Jortul
 * Necromancer
@@ -138,6 +144,11 @@
 #### Pete
 * Had fish shoved in his butt, leaped into canal and drowned
 * Fish Monger
+
+#### Niblung
+* Architect
+* Witnised Vampyre of Chillington Moor
+* Sent his lackey Davis into the fray
 
 #### Bob Grenadine
 * Lost his cat
