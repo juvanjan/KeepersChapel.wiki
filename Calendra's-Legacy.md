@@ -37,6 +37,7 @@
 * Alharzad Antiquities
 * Cafe de L'eau
 * Vilhrath's Garden
+* Peacock club
 
 ## The Eyes
 * Far more dangerous than beautiful
@@ -138,6 +139,10 @@
 
 #### Jed
 * Stole the Vampire
+* Loves Bobbie Sue 
+
+#### Bobbie Sue
+* Dancer at Peacock club
 
 #### Lt. Grindle
 * Police liutenant
