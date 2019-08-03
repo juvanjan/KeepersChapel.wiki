@@ -8,9 +8,11 @@
 * Lots of hints
 * Fish-butt
 * Thief's blade
+* Would the hunter harm the psychic
 
 ## Storylines
 * Arkhyn Hiel story
+* Seville and the Hunter
 
 ## The Past
 * Garrett stole Cylix of Jortul from Larloch society
@@ -32,6 +34,7 @@
 * The Watercrest Museum
 * Alharzad Antiquities
 * Cafe de L'eau
+* Vilhrath's Garden
 
 ## The Eyes
 * Far more dangerous than beautiful
@@ -42,11 +45,13 @@
 ### The Ghoul
 * Will summon the dead to its owner, but not as the willing servants
 * _'The damned crave and know when it is nigh'_
+* In safe in "The Gleaming Facet"
 
 ### The Vampire
 * Cut and bathed in fresh blood every day for years
 * Summon a rude pile of flesh as willing slave
 * _'A rose from grave, this blossom bleeds red, cut for the vampyre, its slave: the dead'_
+* At Jed's place in windmill
 
 ### The Lich
 * Drains the life of its owner
@@ -54,6 +59,7 @@
 * _'To own it is to succumb, until it meets the other two in a setting of gold.' _
 * _'Silently it off the soul, until its beauty alone adorns the husk of the wearer.'_
 * Might have been owned by Arkhyn
+* At Vilhrath's Garden
 
 ## Characters
 #### Basso
@@ -62,6 +68,7 @@
 #### Cardinal Alcandor
 * Joined the dark by use of some potion
 * In line withj Felstaff wizards
+* The Deepshine Thieves Guild was just chased out of Murkbell by Cardinal Alcandor's 'Black Guards.'
 
 #### Jortul
 * Necromancer
@@ -80,6 +87,9 @@
 #### Lady Calendra
 * Was in possestion of Cylix of Jortul
 * Lives on Creedleton Way
+
+#### Seville the Psychic
+* Helps Garrett find the setting for the amulet
 
 #### Dutchess Glasya Suedomsa
 * Meets with Garrett at Black Die Inn
