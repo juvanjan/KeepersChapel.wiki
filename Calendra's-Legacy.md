@@ -4,6 +4,7 @@
 * Cardinal Arcandor is a freakshow
 * Quite sexual
 * _"Bonsies Dancies rounds an' rounds.  Bonsies risies outs the grounds.  Prays the woodsies horn hoofed lord, the Zjilich Goldsie is no more."_
+* Lots of hints
 
 ## Storylines
 
@@ -12,6 +13,7 @@
 * Setting fell into the canal
 
 ## Events/Quests
+* Assembling of Zjilich Amulet
 
 ## Places & Names
 * Black Die Inn
@@ -36,6 +38,9 @@
 
 #### Dutchess Glasya Suedomsa
 
+#### L. Croft
+* Observing Alcandor
+* Doesn't want Alcandor to assemble Zjilich Amulet
 
 #### Arkhyn Hiel 
 
