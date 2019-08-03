@@ -14,6 +14,8 @@
 * Circle of Stone and Shadow & Master Nightfall mentioned
 * The Prophecy in glyphs
 * A bit oversaturated with names and myths
+* Mercedes Porche Lexus
+
 ## Storylines
 * Arkhyn Hiel story
 * Seville and the Hunter
@@ -104,7 +106,7 @@ in the winter as a strange black flower filled with the nectar of a just and bit
 * Wicthdoctor
 * His head and bones in the museum
 
-#### Mercedis
+#### Mercedes Porche Lexus
 * Keeper Lexus
 * Working with Keeper Orland
 * Infiltrating Lorlach society
