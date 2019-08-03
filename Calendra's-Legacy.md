@@ -5,10 +5,17 @@
 
 ## Storylines
 
+## The Past
+* Garrett stole Cylix of Jortul from Larloch society
+
 ## Events/Quests
 
+## Places & Names
+* Black Die Inn
 
 ## Plague & The Prophecy
 
 ## Characters
-#### Basso
+#### Mercedis
+
+#### Dutchess Sudomsa
