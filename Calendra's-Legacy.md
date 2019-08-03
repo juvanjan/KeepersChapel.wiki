@@ -26,8 +26,22 @@
 * Cut for the King of Ebendizgral
 * Literally cut from their owners heads
 * Took their place at the head of the black table in the Halls of Gillian-Shith
+
 ### The Ghoul
 * Will summon the dead to its owner, but not as the willing servants
+* _'The damned crave and know when it is nigh'_
+
+### The Vampire
+* Cut and bathed in fresh blood every day for years
+* Summon a rude pile of flesh as willing slave
+* _'A rose from grave, this blossom bleeds red, cut for the vampyre, its slave: the dead'_
+
+### The Lich
+* Drains the life of its owner
+* _'Like a starving wretch it knows only hunger and feeds on the souls of men' _
+* _'To own it is to succumb, until it meets the other two in a setting of gold.' _
+* _'Silently it off the soul, until its beauty alone adorns the husk of the wearer.'_
+* Might have been owned by Arkhyn
 
 ## Characters
 #### Basso
@@ -64,6 +78,9 @@
 #### Dr. Provost
 * In posession of Museum ticked
 * Got drunk and did not visit the museum
+
+#### Professor Atley T. Benjamin
+* Researching the eyes
 
 #### Cardinal Wulzey
 * Powerful wizard/warlock
