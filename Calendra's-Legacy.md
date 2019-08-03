@@ -10,6 +10,7 @@
 * Thief's blade
 * Would the hunter harm the psychic
 * Niblung, Davis and the Vampyre of Chillington Moor
+* Museum vault and the eye
 
 ## Storylines
 * Arkhyn Hiel story
@@ -21,7 +22,7 @@
 
 ## Events/Quests
 * Assembling of Zjilich Amulet
-* The Baerulian Diamond
+* The Baerulian Diamond, The Red Arrow and the Museum Vault
 * Kharras Drahg, the Vampyre Blade
 
 ## Places & Names
