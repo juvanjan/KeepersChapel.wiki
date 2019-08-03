@@ -21,7 +21,13 @@
 * Black Die Inn
 * Saint Trinett's Cathedral
 
-## Plague & The Prophecy
+## The Eyes
+* Far more dangerous than beautiful
+* Cut for the King of Ebendizgral
+* Literally cut from their owners heads
+* Took their place at the head of the black table in the Halls of Gillian-Shith
+### The Ghoul
+* Will summon the dead to its owner, but not as the willing servants
 
 ## Characters
 #### Basso
