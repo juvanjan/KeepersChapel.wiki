@@ -7,6 +7,7 @@
 * _"Bonsies Dancies rounds an' rounds.  Bonsies risies outs the grounds.  Prays the woodsies horn hoofed lord, the Zjilich Goldsie is no more."_
 * Lots of hints
 * Fish-butt
+* Thief's blade
 
 ## Storylines
 * Arkhyn Hiel story
@@ -18,6 +19,7 @@
 ## Events/Quests
 * Assembling of Zjilich Amulet
 * The Baerulian Diamond
+* Kharras Drahg, the Vampyre Blade
 
 ## Places & Names
 * Black Die Inn
@@ -88,7 +90,7 @@
 * Powerful wizard/warlock
 
 #### Mr. Dupree
-* Gem shop owner
+* Gem shop "The Gleaming Facet" owner
 * In posession of The Ghoul
 * Had The Vampire until Jed stole it
 
@@ -96,6 +98,10 @@
 * Works with Mr. Dupree
 
 #### Jed
+* Stole the Vampire
+
+#### Lt. Grindle
+* Police liutenant
 
 #### Pete
 * Had fish shoved in his butt, leaped into canal and drowned
