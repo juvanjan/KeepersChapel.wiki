@@ -9,6 +9,7 @@
 * Fish-butt
 
 ## Storylines
+* Arkhyn Hiel story
 
 ## The Past
 * Garrett stole Cylix of Jortul from Larloch society
@@ -86,5 +87,16 @@
 #### Cardinal Wulzey
 * Powerful wizard/warlock
 
+#### Mr. Dupree
+* Gem shop owner
+* In posession of The Ghoul
+* Had The Vampire until Jed stole it
+
+#### Delores
+* Works with Mr. Dupree
+
+#### Jed
+
 #### Pete
 * Had fish shoved in his butt, leaped into canal and drowned
+* Fish Monger
