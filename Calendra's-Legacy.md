@@ -28,6 +28,10 @@
 * Loren's Santuary
 * Deepshine Thieves Guild
 * Old Widow Inn
+* Falstaff Wizards
+* The Watercrest Museum
+* Alharzad Antiquities
+* Cafe de L'eau
 
 ## The Eyes
 * Far more dangerous than beautiful
@@ -57,7 +61,7 @@
 
 #### Cardinal Alcandor
 * Joined the dark by use of some potion
-* 
+* In line withj Felstaff wizards
 
 #### Jortul
 * Necromancer
@@ -92,7 +96,7 @@
 * Police captain
 
 #### Mr. Smelt 
-* Head Currator at museum
+* Head Currator at The Watercrest Museum
 
 #### Dr. Provost
 * In posession of Museum ticked
