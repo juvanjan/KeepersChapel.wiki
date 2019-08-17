@@ -252,7 +252,7 @@
 * Guards Garretts appartment
 
 #### Bribes and Morgan
-1) 
+
 Officer Morgan
 _Cease these bribes immediately!  There is more than
 _enough street garbage we can simply scrape off the
@@ -262,7 +262,7 @@ _might consider it, but look at your recent list.  Festil,
 _Blackrat, Hops - these are the worst you can find, and
 _none of them other than poor street filth._
 Watch Sergeant Harwin
-2)
+
 Watch Sergeant Harwin
 _I must protest that the technique of paying informants
 _has been in place for only a week, and I think it has
