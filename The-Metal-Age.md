@@ -253,26 +253,27 @@
 
 #### Bribes and Morgan
 1) 
-"Officer Morgan -
-_Cease these bribes immediately!  There is more than \_
-_enough street garbage we can simply scrape off the \_
-_pavement that we do not need to *pay* for more!  If \_
-_your snitches could ever turn up the serious ones, I \_
-_might consider it, but look at your recent list.  Festil, \_
-_Blackrat, Hops - these are the worst you can find, and \_
+Officer Morgan
+_Cease these bribes immediately!  There is more than
+_enough street garbage we can simply scrape off the
+_pavement that we do not need to *pay* for more!  If
+_your snitches could ever turn up the serious ones, I
+_might consider it, but look at your recent list.  Festil,
+_Blackrat, Hops - these are the worst you can find, and
 _none of them other than poor street filth._
--Watch Sergeant Harwin"
+Watch Sergeant Harwin
 2)
-"Watch Sergeant Harwin -
-_I must protest that the technique of paying informants \_
-_has been in place for only a week, and I think it has \_
-_shown far more promise than expected.  While the first \_
-_round netted us only a few small fish, the fools have begun to \_
-_compete to turn each other in.  A good fraction of the gold we \_
-_pay out, we reap back again when we arrest the informers \_
-_themselves.  Ceasing the project now would be, in my opinion, \_
-_shortsighted._
--Morgan"
+Watch Sergeant Harwin
+_I must protest that the technique of paying informants
+_has been in place for only a week, and I think it has
+_shown far more promise than expected.  While the first
+_round netted us only a few small fish, the fools have begun to
+_compete to turn each other in.  A good fraction of the gold we
+_pay out, we reap back again when we arrest the informers
+_themselves.  Ceasing the project now would be, in my opinion, 
+_shortsighted.
+-Morgan
+
 ## Interesting points
 * "Sings We A Dances Of Wolfs, Who Smells Fear And Slays The Coward. 
 Sings We A Dances Of Mans, Who Smells Gold And Slays His Brother." -Pagan Saying
@@ -339,14 +340,14 @@ Sings We A Dances Of Mans, Who Smells Gold And Slays His Brother." -Pagan Saying
 * Truart and Karras don't trust eachother
 
 ## The wierd note
-"Master Gaspar:
-Thy name was mentioned to our lord Karras as one who might be welcoming
-to the future.  Perhaps thou hast heard of the Mechanists, but thou
-may be confusing us with our hoary forebears, the Hammers.  Where they
-spurned thou and thy kind, the Mechanists embrace those with a voice
-in the city's future.  Perhaps thou might attend a sermon at Angelwatch?
-There be many wonders we would be happy to show thee in our workshops.
-Friend Tickspring"
+Master Gaspar:
+_Thy name was mentioned to our lord Karras as one who might be welcoming_
+_to the future.  Perhaps thou hast heard of the Mechanists, but thou_
+_may be confusing us with our hoary forebears, the Hammers.  Where they_
+_spurned thou and thy kind, the Mechanists embrace those with a voice_
+_in the city's future.  Perhaps thou might attend a sermon at Angelwatch?_
+_There be many wonders we would be happy to show thee in our workshops._
+Friend Tickspring
 
 ## Interesting points
 * We get to know Truart and Karras more intimatelly
