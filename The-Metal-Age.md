@@ -330,6 +330,7 @@ Friend Tickspring"
 * How do corpses always have loot on them?
 * Different key locations (best ones?) key in the crypts
 * Seems like mechanists just took over
+* Mechanists at the seduction phase
 * Many converstations in this one
 * Loot goal is a bit high
 * The wierd note
