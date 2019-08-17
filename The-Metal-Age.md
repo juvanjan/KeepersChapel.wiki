@@ -272,7 +272,7 @@ _compete to turn each other in.  A good fraction of the gold we_
 _pay out, we reap back again when we arrest the informers_
 _themselves.  Ceasing the project now would be, in my opinion, _
 _shortsighted._
--Morgan
+Morgan
 
 ## Interesting points
 * "Sings We A Dances Of Wolfs, Who Smells Fear And Slays The Coward. 
@@ -287,6 +287,7 @@ Sings We A Dances Of Mans, Who Smells Gold And Slays His Brother." -Pagan Saying
 * Entry to the appartment a bit sketchy, 3 ways in
 * The bribes, whats going on
 * People find street cleaning amusing?
+* Ceasing the project?
 
 ## Mission 5: Evesdropping
 
