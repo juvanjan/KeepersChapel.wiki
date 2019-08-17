@@ -241,3 +241,96 @@
 * Kick me note
 * The Taffer Boys who will perform all your steam punk favorites.
 * Secret text: Remember always be nice to your game testers
+
+## Mission 4: Ambush
+
+### Characters
+#### Sammy
+* Sells out Garrett
+
+#### Mosley
+* Guards Garretts appartment
+
+## Places
+
+## General Lore
+
+## Interesting points
+* "Sings We A Dances Of Wolfs, Who Smells Fear And Slays The Coward. 
+Sings We A Dances Of Mans, Who Smells Gold And Slays His Brother." -Pagan Saying
+* Good atmosphere, two women chatting at the start, Mosley's speech
+* Very open, many paths, optimisers dream
+
+## Mission 5: Evesdropping
+
+### Characters
+#### Karras
+* Meeting with Truart
+* Tricking him into loyalty
+
+#### Sheriff Gorman Truart
+* Meeting with Karras
+* Doesn't trust truart
+* Was denied access at some points to meet Karras, powerplay between the two?
+
+#### Lady Einhorn
+* Loved the sermon
+* Trying to get in favor with the 
+
+#### Jerome, of the house Thorburn
+* Writting to Karras
+* Trying to get in favor with the 
+
+#### Lord Bassel
+* Listed in mechanist trade documentation 
+
+#### Lord Wilkerson
+* Listed in mechanist trade documentation 
+
+#### Lord Toby
+* Listed in mechanist trade documentation 
+
+#### Brian Masterson
+* Listed in mechanist trade documentation 
+
+#### Gorman Truart
+* Listed in mechanist trade documentation 
+
+#### Lord Winhill
+* Listed in mechanist trade documentation 
+
+#### Lady Waterdike
+* Listed in mechanist trade documentation 
+
+#### Lady Thomson
+* Listed in mechanist trade documentation 
+
+#### Arthur Whitcomb
+* Listed in mechanist trade documentation 
+
+## General Lore
+* Mechanists semmenary used to be hammerite cathedral
+* Truart and Karras don't trust eachother
+
+## The wierd note
+"Master Gaspar:
+Thy name was mentioned to our lord Karras as one who might be welcoming
+to the future.  Perhaps thou hast heard of the Mechanists, but thou
+may be confusing us with our hoary forebears, the Hammers.  Where they
+spurned thou and thy kind, the Mechanists embrace those with a voice
+in the city's future.  Perhaps thou might attend a sermon at Angelwatch?
+There be many wonders we would be happy to show thee in our workshops.
+Friend Tickspring"
+
+## Interesting points
+* We get to know Truart and Karras more intimatelly
+* Powerplay between the two?
+* Karras reveals to Truart servants are a weapon. Yet for Garret and Victoria this is a surprise later on, somehow?
+* Servant laboratory, creepy
+* How do corpses always have loot on them?
+* Different key locations (best ones?) key in the crypts
+* Seems like mechanists just took over
+* Many converstations in this one
+* Loot goal is a bit high
+* The wierd note
+* The builders children water issue revealed, what if missed
