@@ -251,15 +251,41 @@
 #### Mosley
 * Guards Garretts appartment
 
-## Places
-
-## General Lore
-
+#### Bribes and Morgan
+1) 
+"Officer Morgan -
+_Cease these bribes immediately!  There is more than \_
+_enough street garbage we can simply scrape off the \_
+_pavement that we do not need to *pay* for more!  If \_
+_your snitches could ever turn up the serious ones, I \_
+_might consider it, but look at your recent list.  Festil, \_
+_Blackrat, Hops - these are the worst you can find, and \_
+_none of them other than poor street filth._
+-Watch Sergeant Harwin"
+2)
+"Watch Sergeant Harwin -
+_I must protest that the technique of paying informants \_
+_has been in place for only a week, and I think it has \_
+_shown far more promise than expected.  While the first \_
+_round netted us only a few small fish, the fools have begun to \_
+_compete to turn each other in.  A good fraction of the gold we \_
+_pay out, we reap back again when we arrest the informers \_
+_themselves.  Ceasing the project now would be, in my opinion, \_
+_shortsighted._
+-Morgan"
 ## Interesting points
 * "Sings We A Dances Of Wolfs, Who Smells Fear And Slays The Coward. 
 Sings We A Dances Of Mans, Who Smells Gold And Slays His Brother." -Pagan Saying
 * Good atmosphere, two women chatting at the start, Mosley's speech
 * Very open, many paths, optimisers dream
+* Un-connected sewers
+* Waterway is very useful
+* Many very good sections like the last stretch
+* Reused but OK, since its hard to map two paths relatively
+* Little bit empty
+* Entry to the appartment a bit sketchy, 3 ways in
+* The bribes, whats going on
+* People find street cleaning amusing?
 
 ## Mission 5: Evesdropping
 
