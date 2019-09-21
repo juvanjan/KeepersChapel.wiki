@@ -18,13 +18,31 @@
 * Stealing gold swords from hands of patrolers
 * Keepers becoming invisible, "Where is everybody, HEEELP!"
 * Heaven for path optimization, all missions
+* Sneaking into original thief universe
+
+## Mission 1
+* Very cosy
+* Horrable sewers
+* Best side mission (crypt) ever
+* Very good intro
+
+## Mission 2
+* Incredible non-linearity
+* Unique machanics (sword, gems)
+* Hard transition (zombie event)
+* Amulet assembly
+* Betrayal
 
 ## Mission 2 paths
-- Zombie normal path
-- Zombie watercanal path
-- Nex watercanal path
-- Nex dry path
-- Nex amulet path?
+* Zombie normal path
+* Zombie watercanal path
+* Nex watercanal path
+* Nex dry path
+* Nex amulet path?
+
+## Mission 3
+* Very cosy snow mission, keeper house
+* Bit too much guards everywhere, especially Deepshine Thieves Guild
 
 ## Storylines
 * Arkhyn Hiel story
