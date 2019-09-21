@@ -17,6 +17,14 @@
 * Mercedes Porche Lexus
 * Stealing gold swords from hands of patrolers
 * Keepers becoming invisible, "Where is everybody, HEEELP!"
+* Heaven for path optimization, all missions
+
+## Mission 2 paths
+- Zombie normal path
+- Zombie watercanal path
+- Nex watercanal path
+- Nex dry path
+- Nex amulet path?
 
 ## Storylines
 * Arkhyn Hiel story
