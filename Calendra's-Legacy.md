@@ -1,5 +1,11 @@
 # Calendra's Legacy
 
+## Timeline
+* (1999.09.07) The Shadow of Lord Rothchest
+* (1999.11.09) Autumn in Lampfire Hills
+* (2000.08.10) Calendra's Cistern
+* (2002.04.01) Calendra's Legacy
+
 ## Questions & Observations
 * Child in prison in first mission
 * Cardinal Arcandor is a freakshow
