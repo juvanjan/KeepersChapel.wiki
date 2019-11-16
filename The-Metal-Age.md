@@ -439,7 +439,7 @@ Friend Tickspring
 * Not seeing full bank anymore
 * Lobby cameras?
 * Little robots dont look until alerted
-
+* Selentura, the gambling ring guy has a box, also Gilver
 * Who is mr. Marron the scared office worker
 
 
