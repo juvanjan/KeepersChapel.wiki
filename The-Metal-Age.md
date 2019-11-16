@@ -456,50 +456,50 @@ I hope this warning does not reach you too late.
 
 ## Conversations
 #### Two guards near Vault
-sg10701A - Heh. Night shift again, eh Mart? You piss off the Master Banker or what?
-sg50701B - Nah, I'd rather the night watch. It's quiet, and I don't have to bow and scrape to the customers. (mocking) "Let me carry your heavy, heavy gold for you, Lady Fatbottom."
-sg10701C - Heh. (mocking) "Here, let me take some of that nasty, heavy stuff off your hands, Lord Dunswick."
-sg50701D - Yeah, and see the bosses aren't around to listen to us talk at night, either.
+* sg10701A - Heh. Night shift again, eh Mart? You piss off the Master Banker or what?
+* sg50701B - Nah, I'd rather the night watch. It's quiet, and I don't have to bow and scrape to the customers. (mocking) "Let me carry your heavy, heavy gold for you, Lady Fatbottom."
+* sg10701C - Heh. (mocking) "Here, let me take some of that nasty, heavy stuff off your hands, Lord Dunswick."
+* sg50701D - Yeah, and see the bosses aren't around to listen to us talk at night, either.
 
 #### Two guards 
-sg30702A - You ever wonder, looking at all this...
-sg50702B - Wonder what?
-sg30702C - Well, where all the money for the fancy marble and...and the carvings and the art comes from.
-sg50702D - From all the people who give the bank their money.
-sg30702E - No, n...no, if the banks spends it on fancy stuff, what if they want it back?
-sg50702F - W-well, maybe some of them die first, and never ask for it back.
-sg30702G - Well...could be. I keep my gold home - locked up, myself. Safer that way.
+* sg30702A - You ever wonder, looking at all this...
+* sg50702B - Wonder what?
+* sg30702C - Well, where all the money for the fancy marble and...and the carvings and the art comes from.
+* sg50702D - From all the people who give the bank their money.
+* sg30702E - No, n...no, if the banks spends it on fancy stuff, what if they want it back?
+* sg50702F - W-well, maybe some of them die first, and never ask for it back.
+* sg30702G - Well...could be. I keep my gold home - locked up, myself. Safer that way.
 
 #### Two guards
-sg40703A - You know, I've been wondering.
-sg60703B - Hmm, what?
-sg40703C - What's the big deal with having to wear fancy uniforms? You'd think you don't want any of the thieves knowing which one's the Serge, or even that you're a sword-minder set to watch for 'em.
-sg60703D - It's for the bosses you clot-head. Otherwise they'll never remember which of us is the guards and which is the servants. You can't expect them to remember names and faces.
+* sg40703A - You know, I've been wondering.
+* sg60703B - Hmm, what?
+* sg40703C - What's the big deal with having to wear fancy uniforms? You'd think you don't want any of the thieves knowing which one's the Serge, or even that you're a sword-minder set to watch for 'em.
+* sg60703D - It's for the bosses you clot-head. Otherwise they'll never remember which of us is the guards and which is the servants. You can't expect them to remember names and faces.
 
 #### ?
-sg20704A - Arrgh! Mud and blast and bother.
-sg10704B - What is it?
-sg20704C - New boots. It's gonna take me a week to break in the cursed things. And until then, I'll be walking like someone's Grandmum.
-sg10704D - Ahh, wouldn't want to stub your little tosies.
-sg20704E - Argh! Taff off!
+* sg20704A - Arrgh! Mud and blast and bother.
+* sg10704B - What is it?
+* sg20704C - New boots. It's gonna take me a week to break in the cursed things. And until then, I'll be walking like someone's Grandmum.
+* sg10704D - Ahh, wouldn't want to stub your little tosies.
+* sg20704E - Argh! Taff off!
 
 #### Guard scares Marron
-no10705A - Ahhh!
-sg30705B - Is anyone there?
-no10705C - You oaf! You scared my nearly half to death!
-sg30705D - Oh, sorry Mr. Marron. I didn't know you were working late tonight.
-no10705E - Of course I am, you..... you imbecile! How else are the Rothchild papers to be finished? Magic spells?
-sg30705F - Well sir, they don't tell us the hours of the bankers who pay for the spare offices...
-no10705G - (sarcastically): Oh, really? That's very fasinating. Please, tell me more specifics about guard duties....
-sg30705H - Well, uh.... do you know about guard changing procedure?
-no10705I - Gah! Just get out of my office!
+* no10705A - Ahhh!
+* sg30705B - Is anyone there?
+* no10705C - You oaf! You scared my nearly half to death!
+* sg30705D - Oh, sorry Mr. Marron. I didn't know you were working late tonight.
+* no10705E - Of course I am, you..... you imbecile! How else are the Rothchild papers to be finished? Magic spells?
+* sg30705F - Well sir, they don't tell us the hours of the bankers who pay for the spare offices...
+* no10705G - (sarcastically): Oh, really? That's very fasinating. Please, tell me more specifics about guard duties....
+* sg30705H - Well, uh.... do you know about guard changing procedure?
+* no10705I - Gah! Just get out of my office!
 
 #### Two robots talking
-rb10706A - I do not know... Be true that thou dost travel from this place....
-rb10706B - Yes Friend, I have task at hand.
-rb10706C - 'Tis my assignment to give to thee a waring... Please be warned, before thou dost travel...
-rb10706D - I have heard... How can I help you, you...
-rb10706E - Know'est thou, I have found, dangerous conditions... A malfunction.
-rb10706F - 'Tis my assignment to attend to repairs needed... I do not now... There is a malfunction...
-rb10706G - Down below this place...
-rb10706H - Task at hand... I shall reap not as much... Dangerous conditions... Praise Karras, farewell.
+* rb10706A - I do not know... Be true that thou dost travel from this place....
+* rb10706B - Yes Friend, I have task at hand.
+* rb10706C - 'Tis my assignment to give to thee a waring... Please be warned, before thou dost travel...
+* rb10706D - I have heard... How can I help you, you...
+* rb10706E - Know'est thou, I have found, dangerous conditions... A malfunction.
+* rb10706F - 'Tis my assignment to attend to repairs needed... I do not now... There is a malfunction...
+* rb10706G - Down below this place...
+* rb10706H - Task at hand... I shall reap not as much... Dangerous conditions... Praise Karras, farewell.
