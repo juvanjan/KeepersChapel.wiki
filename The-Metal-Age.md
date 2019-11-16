@@ -437,6 +437,7 @@ Friend Tickspring
 * Out of bounds glitch
 * Loot objectives yay or nay?
 * Not seeing full bank anymore
+* Masterkey
 * Lobby cameras?
 * Little robots dont look until alerted
 * Selentura, the gambling ring guy has a box, also Gilver
