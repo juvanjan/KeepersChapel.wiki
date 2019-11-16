@@ -363,3 +363,69 @@ Friend Tickspring
 * Loot goal is a bit high
 * The wierd note
 * The builders children water issue revealed, what if missed
+
+## Mission 6: First City Bank & Trust
+
+### Characters
+#### Master Banker Tyler 
+* Sick and dying
+
+#### Nephew Morrow
+* Tylers nephew
+* Probable next Master Banker 
+
+#### Flemion
+* Trying to rise to position of Master Banker
+* Scheming with Davell
+* Proposing to eliminate Nephew Morrow "slander his good name in some way"
+
+#### Davell
+* Trying to rise to position of Master Banker
+* Scheming with Flemion
+
+#### Brother Ortham
+* Mechanist in charge of securty upgrades
+* Proposing plan of getting rid of human guards replaced by watchers
+
+#### Captain Blouf
+* In charge of bank securty
+* Suffers Brother Ortham
+
+#### Zhan
+* Garretts tip giver
+
+#### Parcel & Will
+* Gonna go to the store for some lucky charms
+
+#### Lord Signoli
+* Owns a Vault box
+
+#### D.M. Gilver Exporting
+* Owns a Vault box
+
+#### The Widow's Hospice
+* Owns a Vault box
+
+#### Mechanist Secondary Finance Box
+* Owns a Vault box
+
+#### Mechanist Storage Box
+* Owns a Vault box
+
+#### Sergeant Bander
+* Owns a Vault box
+
+#### Lady Shemonov
+* Owns a Vault box
+
+#### Selentura
+* Owns a Vault box
+
+
+
+## General Lore
+
+
+
+
+## Interesting points
