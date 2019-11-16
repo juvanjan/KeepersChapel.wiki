@@ -426,14 +426,22 @@ Friend Tickspring
 #### Selentura
 * Owns a Vault box
 
-## General Lore
-
 ## Interesting points
-* Master Banker race
+* Second big "mansion like" mission, now bigger and better
+* Narative problem, why bank, why shitty vault
+* Master Banker race, such devilish names
 * Body in the main office
-* Lots of conversations
-* Large mission with very Interesting layout
+* Lots of conversations, lady fatbottom
+* Large mission with very Interesting layout, many enterances
+* Strange progression
+* Out of bounds glitch
 * Loot objectives yay or nay?
+* Not seeing full bank anymore
+* Lobby cameras?
+* Little robots dont look until alerted
+
+* Who is mr. Marron the scared office worker
+
 
 ## Addition:
 "My co-conspirator:
