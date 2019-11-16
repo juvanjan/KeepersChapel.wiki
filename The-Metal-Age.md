@@ -373,15 +373,20 @@ Friend Tickspring
 #### Nephew Morrow
 * Tylers nephew
 * Probable next Master Banker 
+* Mocked by clerks
+* Gets selected as the Master Banker
 
 #### Flemion
 * Trying to rise to position of Master Banker
 * Scheming with Davell
 * Proposing to eliminate Nephew Morrow "slander his good name in some way"
+* Proposing to split the income
 
 #### Davell
 * Trying to rise to position of Master Banker
 * Scheming with Flemion
+* Proposing to let Morrow fail first and then suggest eachother with even better pay
+* Does not agree to the split "may the best banker be selected"
 
 #### Brother Ortham
 * Mechanist in charge of securty upgrades
@@ -421,11 +426,30 @@ Friend Tickspring
 #### Selentura
 * Owns a Vault box
 
-
-
 ## General Lore
 
-
-
-
 ## Interesting points
+* Master Banker race
+* Body in the main office
+* Lots of conversations
+* Large mission with very Interesting layout
+* Loot objectives yay or nay?
+
+## Addition:
+"My co-conspirator:
+
+Our plan seems to have had no unfortunate consequences.  You were concerned \
+that some incriminating evidence was dropped by your assassin at the scene. \
+If so it was not found, still, it was foolish to place the key on a \
+key-ring with my emblem on it.  I am a novice at such conspiracies, I \
+confess, but no one has implicated me in the murder.  With both Hagen and \
+Truart out of the picture, you can expect little trouble from the City \
+Watch from now on.  However, we both know that there are far more sinister \
+forces at work in the city.  On that note, you mentioned once that you had \
+one last place to retreat to where the Mechanists could never find you.  If \
+that is true,"
+page_1: "I urge you to go there now, since in light of recent events \
+they will waste no time or effort trying to discover your current location. \
+I hope this warning does not reach you too late.
+
+                        Steadfastly yours, Lt M."
