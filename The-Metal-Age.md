@@ -462,6 +462,19 @@ I hope this warning does not reach you too late.
 
                         Steadfastly yours, Lt M."
 
+## Intro transcript
+BRICKY ROADS THEY TRAPPERS GRASS, 
+STONEY WALLS THEY TRAPPERS WIND, 
+IRON STOVE IT TRAPPERS FIRE. 
+TRAPPERS IS WE BY THE WORKS OF HANDS, AND FORGETS US WE WERE EVER FREE... 
+- INKED GRASS SCROLL 
+
+I'm not surprised that the Mechanists are not the saints they claim to be, no one in this city is. But at least they've done me the favor of recording the incriminating meeting they had with Sheriff Truart. That recording should let me exert a little pressure on Truart to find out who hired me to kill him. But I'll have to acquire it first. The Mechanists put the recording in a safety deposit box earlier today but since I have a copy of the key, I should be able to open it.
+
+It didn't take much to learn that the Mechanists do all their banking with First City Bank and Trust, one of the wealthiest establishments in town, catering to the needs of the city's upper crust. The bank vault is a huge tower and I'm sure the safety deposit boxes are inside. Once inside the bank, I'll visit the Hall of Records and do a little snooping to find out which box belongs to the Mechanists.
+
+Then I'll need to find a way to get inside the vault itself, grab the recording, and get out. No doubt the bank is well-protected by Mechanist security machines, in addition to the usual guard contingent. Risky, but you know...I've always wanted a good enough excuse to break into First City Bank and Trust. And I always thought I'd be taking the risk, just for the money.
+
 ## Conversations
 #### Two guards near Vault
 * sg10701A - Heh. Night shift again, eh Mart? You piss off the Master Banker or what?
