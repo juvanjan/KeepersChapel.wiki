@@ -35,3 +35,5 @@
 1. The entire mission must be ghosted to claim success.
 
 Perfect Thief Mode is defined as completing all of the above requirements and also obtaining the maximum loot available for the particular mission.
+
+1. sad
