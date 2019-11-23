@@ -36,10 +36,10 @@
 
 ## Ghost Mode
 
-1. Highest difficulty level available and playable, usually Expert, although it might be renamed by the author.
-2. No combat damage may be dealt or taken and no knockouts or kills of any kind are allowed, whether or not they show up in the final stats, with the exception of rule 11.
+1. **Highest difficulty level** available and playable, usually Expert, although it might be renamed by the author.
+2. **No combat damage may be dealt or taken and no knockouts or kills** of any kind are allowed, whether or not they show up in the final stats, with the exception of rule 11.
 3. Damage taken from falls, machinery, lava, etc. is allowed as a last resort, but such damage is frowned upon and must be reported.
-4. No second level alerts, that is recognition or hunting alerts, of human or non-humans AI are allowed. This includes undead, fire elementals, spiders, bots etc. Rats are excluded.
+4. **No second level alerts**, that is recognition or hunting alerts, of human or non-humans AI are allowed. This includes undead, fire elementals, spiders, bots etc. Rats are excluded.
 5. Garrett must not cause suicides of AI or melees that intentionally cause AI to attack each other, with the exception of rule 12.
 6. No property damage is allowed. No banners cut, no doors bashed in, no things burnt or destroyed, and no broken glass.
 7. The use of potions, such as speed, breath, and invisibility, is allowed but frowned upon. Such use must be reported, and a ghost success so aided must be listed as "chemical success".
