@@ -17,6 +17,7 @@
 
 ## Biggest examples of insanity
 * Black Frog crate stack
+* Calendras Legacy Arkyn's skull
 * Golden boy
 
 # Rule sets
@@ -43,6 +44,7 @@ Perfect Thief Mode is defined as completing all of the above requirements and al
 _2. Including spiders included is just anoying_  
 _4. Schocked that 1st alert is allowed here_  
 _6. Hate that banners cannot be moved aside. Thank god you can pick up loot behind them. Would that not technically be keyholing?_  
+_7. Not allowing potions puzzles me, whats the reasoning?_  
 _8. The use of quirks. When to quirks become glithces?_  
 
 
@@ -78,19 +80,13 @@ Edited Oct 26, 2014 by Peter Smith and Klatremus. Clarified rule 2 to account fo
 2. Complete the mission without leaving any incomplete (unchecked) objectives, including optional objectives. Objectives declared irrelevant (a red circle) do not matter. Also, it is acceptable to bypass objectives by not triggering them as long as the mission completes.
 3. No Damage given or taken: No falls or incidental damage from lava, loss of health from being underwater too long, etc.
 4. No Alerts of any kind from any AI or Device: No first alerts, no comments at all from AI. A single chirp from a Watcher, “Musta Been Rats…”, zombies groaning, etc are a bust. All AI and devices must remain in their normal state and not react to anything you do or initiate in the game. AI walking around and muttering to themselves or having a conversation with another AI are fine.
-
 5. Inventory and Weapons: You can not purchase weapons and inventory items from the store at loadout. This thief doesn’t even go to the store to chance being seen and identified purchasing said items. Use nothing that would leave a trace or remnant of evidence. No Potions can be used at all. Rope Arrows and Scouting Orbs can be used but they must be retrieved. Holy water vials are not considered potions and are allowed.
-
 6a. No dousing of torches. Turning off electric lights, snuffing candles, or removing any light source including Mushrooms is also Not Allowed. Removing light sources directly created by the player, for example in order to complete a puzzle, is allowed.
 6b. No use of moss arrows to deaden noise.
 6c. The use of moss, water, and other arrows is allowed for other purposes, such as to hit a switch or to complete a puzzle element.
-
 7. Put Everything back that can be put back: doors closed and re-locked if they are re-lockable, chests and gates closed if closable; keys returned, books/scrolls/letters returned to their original place. If items are picked off a patrolling AI, drop them back on the original patrol route or at their feet if they are a stationary AI. If the item was acquired from a niche or other similar place you can’t get it back into, drop the item on the floor below it or the nearest logical place. You cannot stack boxes to gain access to an area when your stack is on the patrol path of an AI. If it can be done in a shadowed area off a patrol path or even in direct light where no one is patrolling, that is fine. But all boxes used must be put back in their original location.
-
 Some items stay permanently in inventory or disappear from inventory so they cannot be put back. These are excused.
-
 8. No turning off of watchers, or other security systems.
-
 9. No triggering of traps is allowed if the trigger is caused directly by Garrett, such as stepping on a pressure plate or crossing an invisible trip wire. If a trap is already running when Garrett arrives (e.g., the fireballs in Bonehoard), it is not a bust.
 
 10. No property damage of any kind: No door bashing, banner slashing, crate/barrel breaking, blowing up mechs or watchers. Lock picking that creates infinitesimal degradation of the lock mechanism is OK.
@@ -111,3 +107,5 @@ Have fun, and don’t take your frustrations out on this Mode’s creators. You 
 2. Not triggering optional objective is ok but not completeing one is not. Strange.
 3. Landing correctly on a slanted surface or edge can prevent fall damage and can be abused heavily. Is that a bust or considered a quirk?
 4. The only way to play!
+7. How do you check if boxes can be seen? Almost seems your hiding boxes more than yourself. Dont you just hate undroppable keys. Get flypaper'd!
+8. Gate protecting the painting is not a security system
