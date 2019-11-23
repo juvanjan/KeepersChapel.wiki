@@ -64,8 +64,8 @@ _8. The use of quirks. When to quirks become glithces?_
 
 Strict Ghost Mode is the original concept of clayman. It is still preferred by some because it eliminates all arguments and discussion about exceptions. There is very little difference in actual game play between Strict Ghost and Ghost. The main difference is how often you report a bust vs. a success, or report "ghosted except for (blank)."
 
-1. All the basic Ghost rules apply, except that there are no exceptions of any kind allowed.
-2. There can be no second-level alerts, period. No BJ’s, period. No kills, period. Mission objectives have no relevance. You must finish the mission without violating any of the rules. If you must violate a rule to finish, to complete an objective, to continue….then you are busted. No exceptions.
+1. **All the basic Ghost rules apply**, except that there are no exceptions of any kind allowed.
+2. There can be no second-level alerts, period. No BJ’s, period. No kills, period. **Mission objectives have no relevance**. You must finish the mission without violating any of the rules. If you must violate a rule to finish, to complete an objective, to continue….then you are busted. No exceptions.
 3. That means no killing AI if the mission objectives demand it, no knocking out of AI and carting them to other places, nothing.
 4. A Ghost is not seen, not heard. He / she doesn’t kill, doesn’t alert, doesn’t BJ, doesn’t gas arrow, doesn’t initiate any action that directly results in another AI’s death, injury or alert.
 
