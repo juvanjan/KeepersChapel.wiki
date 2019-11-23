@@ -12,6 +12,7 @@
 * Who inspired/introduced to ghosting?
 * When have you started ghosting/supreme ghosting?
 * Which ghoster do you hold in highest regard?
+* Thief 1 vs Thief 2?
 * Favorite missions? T1/T2/FM
 * Do you play T3 or Darkmod?
 
@@ -115,3 +116,19 @@ Have fun, and don’t take your frustrations out on this Mode’s creators. You 
 8. Gate protecting the painting is not a security system
 9. But used in Calendras Legacy crypt!
 11. What is hooking of AI with boxes and barrel polka dancing?
+
+## Nex's unnamed Ghost mode
+* Going from binary to point based system
+* I think that would give more optimisation options, more complexity given point system would be on point
+** Black Frog crate stack vs something else
+* Immersion driven, Paranoia driven
+
+* Minimize getting in sight of AI, no matter the distance
+* Minimize time being exposed to risks
+* Excluding technically difficult tasks runs should be much closer to Ironman Ghost
+* Mode should minimize quick save/quick load
+
+#### Example
+Running interference 
+Going inside from Buttlers room:
+* Run up the stairs and find a 
