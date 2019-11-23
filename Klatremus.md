@@ -1,5 +1,10 @@
 # Klatremus
 
+## Notes for Supremce
+* Questions general (Probably should start with that, might take more that 30 mins)
+* Going over ghost rules (I think this is neccessary and will take about 30 mins)
+* Questions technical (Probably under 30mins) 
+
 ## Questions: General
 * What drew you to thief games?
 * How long have you been playing thief?
@@ -9,6 +14,10 @@
 * Which ghoster do you hold in highest regard?
 * Favorite missions? T1/T2/FM
 * Do you play T3 or Darkmod?
+
+## Questions: Forums
+* marbleman: oh yeah, ask him what he uses to record and edit and his mic
+* marbleman: oh, you could also ask him if he ever tried Iron Ghost, adhering to ghost rules and not reloading cause reloading seems to be such a point of contention and if he thinks it's viable/enjoyable
 
 ## Questions: Technical
 * When were supreme ghosting rules put together?
