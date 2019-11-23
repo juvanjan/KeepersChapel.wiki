@@ -1,16 +1,19 @@
 # Klatremus
 
-## Questions
+## Questions: General
 * What drew you to thief games?
 * How long have you been playing thief?
 * How did your play style develop through time?
-* When have you started ghosting/supreme ghosting?
 * Who inspired/introduced to ghosting?
+* When have you started ghosting/supreme ghosting?
 * Which ghoster do you hold in highest regard?
-* When were supreme ghosting rules put together?
-* Who are clayman and Sneak? Who are Peter Smith, Vanguard and Dafydd? 
 * Favorite missions? T1/T2/FM
 * Do you play T3 or Darkmod?
+
+## Questions: Technical
+* When were supreme ghosting rules put together?
+* Who are clayman and Sneak? Who are Peter Smith, Vanguard and Dafydd? 
+* What is settling down of AIs?
 
 ## Biggest examples of insanity
 * Black Frog crate stack
@@ -54,3 +57,57 @@ Strict Ghost Mode is the original concept of clayman. It is still preferred by s
 
 #### Comments
 _1. Hate that BJ is used in place of blackjack. Ghosts certainly dont BJ._
+
+## Supreme Ghost Mode
+
+Supreme Ghost was invented by Sneak and clayman as an additional challenge. It is similar to Ghost except that the player must be completely unseen and unheard without any assistance. No first level alerts are allowed, and things need to be put back as you found them.
+
+### Premise
+This Thief is the absolute best there is. He is faceless, he could be anyone. No one has ever gotten a fingerprint, a footprint, not even a whiff of him. Even the Keepers are oblivious to him. He carries out his work with meticulous detail, leaves no evidence at all that he was there. He has quite a large self image but cares nothing about gaining a reputation. In fact, he wants to remain anonymous. But at the same time, he enters a mission with a heightened sense of paranoia. Nothing can go wrong, he will settle for no error or slip ups in his execution of the job. He is a Paranoid Perfectionist while working, nothing out of place or amiss when he is finished. Not even the Allusion of a Thought in anyone's mind that he was there. He is also discriminating. Some missions he might not take because he might leave a trail, clue or hint of something. People are wondering how these things happen or get stolen and who is doing it and how. But no one knows anything or has a clue.
+
+#### Comment
+* Not even a whiff of him? I doubt that.
+* Heightened sense of paranoia? I doubt that.
+
+### Supreme Ghost Rules
+
+Edited Dec 21, 2017 by the TTLG ghosting community. Clarified rules 5 and 6a to reflect the use of holy water vials and the removal of lights created by the player.
+Edited Oct 26, 2014 by Peter Smith and Klatremus. Clarified rule 2 to account for objectives that are not necessary. Clarified rule 6, now 6a, 6b, and 6c, to allow for use of arrows to solve puzzles, as opposed to dousing torches and deadening sound, which are still not allowed.
+
+1. Highest difficulty level available and playable, usually Expert, although it might be renamed by author.
+2. Complete the mission without leaving any incomplete (unchecked) objectives, including optional objectives. Objectives declared irrelevant (a red circle) do not matter. Also, it is acceptable to bypass objectives by not triggering them as long as the mission completes.
+3. No Damage given or taken: No falls or incidental damage from lava, loss of health from being underwater too long, etc.
+4. No Alerts of any kind from any AI or Device: No first alerts, no comments at all from AI. A single chirp from a Watcher, “Musta Been Rats…”, zombies groaning, etc are a bust. All AI and devices must remain in their normal state and not react to anything you do or initiate in the game. AI walking around and muttering to themselves or having a conversation with another AI are fine.
+
+5. Inventory and Weapons: You can not purchase weapons and inventory items from the store at loadout. This thief doesn’t even go to the store to chance being seen and identified purchasing said items. Use nothing that would leave a trace or remnant of evidence. No Potions can be used at all. Rope Arrows and Scouting Orbs can be used but they must be retrieved. Holy water vials are not considered potions and are allowed.
+
+6a. No dousing of torches. Turning off electric lights, snuffing candles, or removing any light source including Mushrooms is also Not Allowed. Removing light sources directly created by the player, for example in order to complete a puzzle, is allowed.
+6b. No use of moss arrows to deaden noise.
+6c. The use of moss, water, and other arrows is allowed for other purposes, such as to hit a switch or to complete a puzzle element.
+
+7. Put Everything back that can be put back: doors closed and re-locked if they are re-lockable, chests and gates closed if closable; keys returned, books/scrolls/letters returned to their original place. If items are picked off a patrolling AI, drop them back on the original patrol route or at their feet if they are a stationary AI. If the item was acquired from a niche or other similar place you can’t get it back into, drop the item on the floor below it or the nearest logical place. You cannot stack boxes to gain access to an area when your stack is on the patrol path of an AI. If it can be done in a shadowed area off a patrol path or even in direct light where no one is patrolling, that is fine. But all boxes used must be put back in their original location.
+
+Some items stay permanently in inventory or disappear from inventory so they cannot be put back. These are excused.
+
+8. No turning off of watchers, or other security systems.
+
+9. No triggering of traps is allowed if the trigger is caused directly by Garrett, such as stepping on a pressure plate or crossing an invisible trip wire. If a trap is already running when Garrett arrives (e.g., the fireballs in Bonehoard), it is not a bust.
+
+10. No property damage of any kind: No door bashing, banner slashing, crate/barrel breaking, blowing up mechs or watchers. Lock picking that creates infinitesimal degradation of the lock mechanism is OK.
+
+11. No exploitation of the Dark engine: No nudging, banner transmigration, hooking of AI with boxes, barrel polka dancing or anything that takes advantage of quirks in the Dark engine for game play advantage.
+
+12. No knockouts or killings of any kind allowed: whether by blackjack, gas arrows, hammers, maces, or any weapons or items at all, whether they show up in the stats or not. No induced melees.
+
+13. Keep a clean inventory: don’t pick up what you don’t need and return what is not usable.
+
+14. As with normal Ghost, Explicit Objectives to break a rule (such as to kill someone) prevail over the rules, but it is not permitted to break a secondary rule that seems necessary to meet an objective.
+
+Perfect Supreme Ghost is defined as completion of the mission by the above rules and also getting all available loot in the mission.
+
+Have fun, and don’t take your frustrations out on this Mode’s creators. You aren’t going to win every time! In fact, we bet you will win less.
+
+#### Comments
+2. Not triggering optional objective is ok but not completeing one is not. Strange.
+3. Landing correctly on a slanted surface or edge can prevent fall damage and can be abused heavily. Is that a bust or considered a quirk?
+4. The only way to play!
