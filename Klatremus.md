@@ -88,15 +88,10 @@ Edited Oct 26, 2014 by Peter Smith and Klatremus. Clarified rule 2 to account fo
 Some items stay permanently in inventory or disappear from inventory so they cannot be put back. These are excused.
 8. No turning off of watchers, or other security systems.
 9. No triggering of traps is allowed if the trigger is caused directly by Garrett, such as stepping on a pressure plate or crossing an invisible trip wire. If a trap is already running when Garrett arrives (e.g., the fireballs in Bonehoard), it is not a bust.
-
 10. No property damage of any kind: No door bashing, banner slashing, crate/barrel breaking, blowing up mechs or watchers. Lock picking that creates infinitesimal degradation of the lock mechanism is OK.
-
 11. No exploitation of the Dark engine: No nudging, banner transmigration, hooking of AI with boxes, barrel polka dancing or anything that takes advantage of quirks in the Dark engine for game play advantage.
-
 12. No knockouts or killings of any kind allowed: whether by blackjack, gas arrows, hammers, maces, or any weapons or items at all, whether they show up in the stats or not. No induced melees.
-
 13. Keep a clean inventory: don’t pick up what you don’t need and return what is not usable.
-
 14. As with normal Ghost, Explicit Objectives to break a rule (such as to kill someone) prevail over the rules, but it is not permitted to break a secondary rule that seems necessary to meet an objective.
 
 Perfect Supreme Ghost is defined as completion of the mission by the above rules and also getting all available loot in the mission.
@@ -109,3 +104,5 @@ Have fun, and don’t take your frustrations out on this Mode’s creators. You 
 4. The only way to play!
 7. How do you check if boxes can be seen? Almost seems your hiding boxes more than yourself. Dont you just hate undroppable keys. Get flypaper'd!
 8. Gate protecting the painting is not a security system
+9. But used in Calendras Legacy crypt!
+11. What is hooking of AI with boxes and barrel polka dancing?
