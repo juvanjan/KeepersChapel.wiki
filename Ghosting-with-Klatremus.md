@@ -2,8 +2,10 @@
 
 ## Notes for Supremce
 * Questions general (Probably should start with that, might take more that 30 mins)
+* Questions forums (Under 30 mins)
 * Going over ghost rules (I think this is neccessary and will take about 30 mins)
 * Questions technical (Probably under 30mins) 
+* Nex's time, problems with current ghost rule set (Under 30 mins)
 
 ## Questions: General
 * What drew you to thief games?
