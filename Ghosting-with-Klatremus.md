@@ -14,6 +14,7 @@
 * Who inspired/introduced to ghosting?
 * When have you started ghosting/supreme ghosting?
 * Which ghoster do you hold in highest regard?
+* Quick Save/load, Thrill, Achievement....(comparison speedrun)
 * Thief 1 vs Thief 2?
 * Favorite missions? T1/T2/FM
 * Do you play T3 or Darkmod?
