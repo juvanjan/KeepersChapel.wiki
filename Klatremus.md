@@ -36,7 +36,7 @@
 
 Perfect Thief Mode is defined as completing all of the above requirements and also obtaining the maximum loot available for the particular mission.
 
-_2. Including spiders included is just anoying_
-_4. Schocked that 1st alert is allowed here_
-_6. Hate that banners cannot be moved aside. Thank god you can pick up loot behind them. Would that not technically be keyholing?_
-_8. The use of quirks. When to quirks become glithces?_
+_2. Including spiders included is just anoying_  
+_4. Schocked that 1st alert is allowed here_  
+_6. Hate that banners cannot be moved aside. Thank god you can pick up loot behind them. Would that not technically be keyholing?_  
+_8. The use of quirks. When to quirks become glithces?_  
