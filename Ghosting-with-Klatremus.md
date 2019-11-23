@@ -118,17 +118,21 @@ Have fun, and don’t take your frustrations out on this Mode’s creators. You 
 11. What is hooking of AI with boxes and barrel polka dancing?
 
 ## Nex's unnamed Ghost mode
+
+#### Issues with curent supreme mode
+* Very strict on the player yet player can stand or even touch the enemy in "perfect" darkness
+* "Quirks of the dark engine that are not repeatable must be considered blind luck" in the rule set yet players are alowed hard sprints from darkness to darkness with low success rates in a crowded area for example.
+* Players are allowed strategies that require them to stay in the mission to do some crazy strategy.
+** Golden boy, Black Frog crate stack
+
+#### Proposal
 * Going from binary to point based system
 * I think that would give more optimisation options, more complexity given point system would be on point
-** Black Frog crate stack vs something else
 * Immersion driven, Paranoia driven
 
+#### Guidelines
 * Minimize getting in sight of AI, no matter the distance
 * Minimize time being exposed to risks
 * Excluding technically difficult tasks runs should be much closer to Ironman Ghost
 * Mode should minimize quick save/quick load
-
-#### Example
-Running interference 
-Going inside from Buttlers room:
-* Run up the stairs and find a 
+* Loot in path or eye sight of AI should not be taken or be penalized
