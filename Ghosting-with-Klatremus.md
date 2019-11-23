@@ -1,4 +1,4 @@
-# Klatremus
+# Ghosting with Klatremus
 
 ## Notes for Supremce
 * Questions general (Probably should start with that, might take more that 30 mins)
