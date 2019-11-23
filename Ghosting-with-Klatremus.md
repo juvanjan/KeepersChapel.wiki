@@ -43,10 +43,10 @@
 5. Garrett must not cause suicides of AI or melees that intentionally cause AI to attack each other, with the exception of rule 12.
 6. **No property damage is allowed**. No banners cut, no doors bashed in, no things burnt or destroyed, and no broken glass.
 7. **The use of potions**, such as speed, breath, and invisibility, is allowed but **frowned upon**. Such use must be reported, and a ghost success so aided must be listed as "chemical success".
-8. The use of q**uirks of the Dark engine is allowed**, but only as a last resort, and must be reported. Examples include techniques such as "banner transmigration" and "nudging," as explained in part B.
+8. The use of **quirks of the Dark engine is allowed**, but only as a last resort, and must be reported. Examples include techniques such as "banner transmigration" and "nudging," as explained in part B.
 9. No loot cheats or walkthroughs are allowed -- a point of honor that cannot be enforced.
 10. It is not necessary to re-shut doors, re-light torches, return keys, etc.. There is no time requirement, no Ironman type requirement, etc.. Just finish the mission clean, damage free, and alert free.
-11. Any mission objective that explicitly requires that one of the above rules be broken, such as "Kill the Haunts," is OK to complete and does not bust the ghost so long as no AI are alerted in the process.
+11. **Any mission objective that explicitly requires that one of the above rules be broken**, such as "Kill the Haunts," **is OK** to complete and does not bust the ghost so long as no AI are alerted in the process.
 12. AI behaviors that are programmed into the game (scripts) and that are not caused by Garrett's being seen or heard, are allowed if agreed by the consensus of the ghosting community. An example is the archer fight in Life of the Party.
 13. The entire mission must be ghosted to claim success.
 
