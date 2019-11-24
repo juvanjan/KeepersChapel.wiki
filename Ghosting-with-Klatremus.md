@@ -17,8 +17,11 @@
 * Quick Save/load, Thrill, Achievement....(comparison speedrun)
 * Thief 1 vs Thief 2?
 * klatremus likes the T1 more surreal missions...why?
-* Favorite missions? T1/T2/FM
+* Favorite missions? T1/T2/FM 
+* What makes goes into choosing missions for youtube chanel
 * Do you play T3 or Darkmod?
+* KEYBOARDMAPPING, maybe we can compare klatremus and @Psych0sis keybindings SG/speedrun
+* Door locking...realism? a locked door doesn't shut, so how does it work in SG "reality"?
 
 ## Questions: Forums
 * marbleman: oh yeah, ask him what he uses to record and edit and his mic
