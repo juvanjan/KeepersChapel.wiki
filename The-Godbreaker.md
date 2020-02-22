@@ -25,13 +25,12 @@
 * Veil of Illuz, Scroll of Dispersal, reference to Kharras Drahg sword?
 * Illiterate guards mesage about diamonds
 * Connection between the witch in the forest and Inner Guidence shop
-
+* Singers from church
 * Lucinda & Roland Lovestory
 * Mages tried to assasinate Garrett, but failed
 
-
 * Upcomming missions, new anniversary contest
-* Singers from church
+
 
 ## Mission 2 "On its head"
 * Friendly enemies now unfreindly
