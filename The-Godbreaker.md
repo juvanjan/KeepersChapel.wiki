@@ -8,6 +8,9 @@
 * Good hints for Mereks 
 * References to Drymian codex?
 * Veil of Illuz, Scroll of Dispersal, reference to Da'rang sword?
+* Illiterate guards mesage about diamonds
+* Connection between the witch in the forest and Inner Guidence shop
+* Whitches message to Facechanger
 
 ## Storylines
 * Forging of Eldin's Armor
@@ -45,3 +48,29 @@
 * Ran from Blackbrook 
 * Wanted to become a hammerite priestess
 * Was to be married to Kevel
+
+#### Brother Embry
+* Quest for Rosary
+
+#### Brother Abel
+* Part of Hammerite expedition
+* Had the Rosary
+
+#### Facechanger
+* Cray mask
+
+
+### Quotes
+"He who walks between the worlds
+Whose shape is all shapes
+Whose face is all faces
+
+Once I've glimpsed you
+Twice I've heard you
+Thrice I've felt your presence in the night when all is black and hidden from sight
+
+Like a half-remembered dream
+
+Terrible and beautiful
+
+I am yours"
