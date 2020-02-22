@@ -7,8 +7,7 @@
 * Vagabond
 * Nostalgia
 * Ashes and Dust	
-* Godbreaker	
-* Fortress Valth
+* Godbreaker (8 year gap)
 
 ## Questions & Observations
 * Influenced by Calendra
