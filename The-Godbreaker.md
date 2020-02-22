@@ -3,6 +3,11 @@
 ## Map
 
 ## Questions & Observations
+* Influenced by Calendra
+* Influenced by Zelda
+* Vientam like, Appocalypse now
+* Many new models
+* Aesthetics remind me of Blackfrog
 * Bug catching
 * Good hints for Mereks 
 * References to Drymian codex?
@@ -13,6 +18,11 @@
 * Lucinda & Roland Lovestory
 * Mages tried to assasinate Garrett, but failed
 * Facechanger, thief knows how to call him, I never seen him
+
+## Mission 2 "On its head"
+* Friendly enemies now unfreindly
+* James bond running through the much
+* Happy to see hammers
 
 ## Funny
 * Edward the burrick!
