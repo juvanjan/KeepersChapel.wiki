@@ -23,7 +23,6 @@
 * Good hints for Mereks 
 * References to Drymian codex?
 * Veil of Illuz, Scroll of Dispersal, reference to Kharras Drahg sword?
-* Illiterate guards mesage about diamonds
 * Connection between the witch in the forest and Inner Guidence shop
 * Singers from church
 * Lucinda & Roland Lovestory
@@ -41,6 +40,7 @@
 * Edward the burrick!
 * 50 shades of Cray
 * The Lusty Argonian Maid v1
+* Illiterate guards mesage about diamonds
 
 ## Storylines
 * Forging of Eldin's Armor
