@@ -26,6 +26,7 @@
 * Mages tried to assasinate Garrett, but failed
 * Facechanger, thief knows how to call him, I never seen him
 * Upcomming missions, new anniversary contest
+* Singers from church
 
 ## Mission 2 "On its head"
 * Friendly enemies now unfreindly
