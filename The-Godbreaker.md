@@ -12,19 +12,24 @@
 ## Questions & Observations
 * Influenced by Calendra
 * Influenced by Zelda
+
 * Vientam like, Appocalypse now
 * Many new models
 * Aesthetics remind me of Blackfrog
 * Bug catching
+* Facechanger, thief knows how to call him, I never seen him
+* Whitches message to Facechanger
+
 * Good hints for Mereks 
 * References to Drymian codex?
 * Veil of Illuz, Scroll of Dispersal, reference to Kharras Drahg sword?
 * Illiterate guards mesage about diamonds
 * Connection between the witch in the forest and Inner Guidence shop
-* Whitches message to Facechanger
+
 * Lucinda & Roland Lovestory
 * Mages tried to assasinate Garrett, but failed
-* Facechanger, thief knows how to call him, I never seen him
+
+
 * Upcomming missions, new anniversary contest
 * Singers from church
 
