@@ -1,6 +1,14 @@
 # The Godbreaker
 
-## Map
+## Random Taffer mission:
+* Fever, The	
+* Captain of the Guard
+* Evendale
+* Vagabond
+* Nostalgia
+* Ashes and Dust	
+* Godbreaker	
+* Fortress Valth
 
 ## Questions & Observations
 * Influenced by Calendra
