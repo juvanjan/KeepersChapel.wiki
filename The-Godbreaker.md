@@ -5,7 +5,9 @@
 ## Questions & Observations
 * Bug catching
 * I am a Burrick mesage
-* Good hints for Mereks appartment
+* Good hints for Mereks 
+* References to Drymian codex?
+* Veil of Illuz, Scroll of Dispersal, reference to Da'rang sword?
 
 ## Storylines
 * Forging of Eldin's Armor
