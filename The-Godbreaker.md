@@ -4,13 +4,20 @@
 
 ## Questions & Observations
 * Bug catching
-* I am a Burrick mesage
 * Good hints for Mereks 
 * References to Drymian codex?
 * Veil of Illuz, Scroll of Dispersal, reference to Da'rang sword?
 * Illiterate guards mesage about diamonds
 * Connection between the witch in the forest and Inner Guidence shop
 * Whitches message to Facechanger
+* Lucinda & Roland Lovestory
+* Mages tried to assasinate Garrett, but failed
+* Facechanger, thief knows how to call him, I never seen him
+
+## Funny
+* Edward the burrick!
+* 50 shades of Cray
+* The Lusty Argonian Maid v1
 
 ## Storylines
 * Forging of Eldin's Armor
@@ -19,8 +26,18 @@
 * Woodsie folk spread the bones to make his lords wander after death as a punishment
 * "Nobodies comes now to weep for Eldin the butcher."
 
-## Events/Quests
+## Forging of Godbreaker
+* Forged from the falleen star
+* Forged in the forges of the earth in the distant chasm
+* Eldin and his angelic dreams
+* Eldin and his 4 knights
 
+## Events/Quests
+* Retrieve the rosary
+* Destroy the Hive 
+* Rescue Grimroots little girl
+* Bug catching
+* Ritual of summoning in the temple
 
 ## Places
 * Nilbog
@@ -59,6 +76,16 @@
 #### Facechanger
 * Cray mask
 
+#### Eldin's Lords
+* Sir Marcas the Swift of the Riverlands
+* Sir Laird the Just from the hill country to the West
+* Sir Boyd the Wise of Eldin's own house
+* Sir Fergus the Learned, Eldin's own scribe from the Eastern mountains
+
+#### Kevel
+* Was to marry Cypress
+* Currently in jail
+* Struck a watch officer
 
 ### Quotes
 "He who walks between the worlds
@@ -74,3 +101,21 @@ Like a half-remembered dream
 Terrible and beautiful
 
 I am yours"
+
+
+"Dear Esther,
+
+I'm leaving. I cannot keep living a lie. I know this marriage was very important 
+to you and your family and I'm sorry. I have left enough so that you should be 
+able to live comfortably until you find another husband. Where I'm going, I won't need gold.
+36 years ago I was born into the wrong body. 
+Esther, I am not a man. I know I look it, but I'm not.
+I am a burrick. 
+Madam Rose helped me understand my true form through past life regressions. 
+My third eye was opened and now, with the help of Brian, my spectral frogbeast spirit guide, I see much further.
+than I could before. I know you won't understand, but I need to seek my destiny. I will journey into the 
+wilderness and begin living my life as a burrick. 
+
+Best wishes and farewell,
+
+Edward"
