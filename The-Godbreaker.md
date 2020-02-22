@@ -25,6 +25,7 @@
 * Lucinda & Roland Lovestory
 * Mages tried to assasinate Garrett, but failed
 * Facechanger, thief knows how to call him, I never seen him
+* Upcomming missions, new anniversary contest
 
 ## Mission 2 "On its head"
 * Friendly enemies now unfreindly
