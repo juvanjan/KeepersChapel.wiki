@@ -18,7 +18,7 @@
 * Bug catching
 * Good hints for Mereks 
 * References to Drymian codex?
-* Veil of Illuz, Scroll of Dispersal, reference to Da'rang sword?
+* Veil of Illuz, Scroll of Dispersal, reference to Kharras Drahg sword?
 * Illiterate guards mesage about diamonds
 * Connection between the witch in the forest and Inner Guidence shop
 * Whitches message to Facechanger
