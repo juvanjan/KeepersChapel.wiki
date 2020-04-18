@@ -5,12 +5,14 @@
 * Influenced by Gaetane  
 * Influenced by Harry Potter  
 * Hints nicely spread out across the town  
+* Insanely good atmosphere, visually and audibly a masterpiece
+* One of the best looking missions out there
 * The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
 * Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
 * Not one part of the mission is not covered with details
-* One of the best looking missions out there
-* Are there multiple ways to get the sword
+* Are there multiple ways to get the sword?
 * Played the mission many times, still discovering things
+* What is the story behind Key to the south and flee covered invisible guy
 
 ## Atmosphere
 * The Fest
@@ -25,6 +27,7 @@
 * Swinging Taffer Inn
 * How leader of the thugs has not the courage to talk to Peyton
 * The guy puking in the inn area
+* Frustrated captain
 
 ## Amuzing elements
 * The chant to enter the crypts is amazing
@@ -33,6 +36,7 @@
 * Question about the number of Bracers in emperors 
 * Dropping of books in Master keepers maze
 * The Unrequited Hand and the painter
+* How you enter and leave gallery
 
 ## The scares
 * The entry itself, the chant when we enter waters
@@ -47,6 +51,12 @@
 * The Builders rattle
 * Gallery tour
 * Dewdrop possesed doll
+
+## The keys
+* Pawnshop - Key to the East
+* Gallery - Key to the West
+* Sewers - Key to the South
+* Hammerites - Key to the North
 
 ## Events/Quests
 * The Water maidens and keys
