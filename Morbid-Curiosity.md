@@ -56,6 +56,7 @@
 ## Puzzles
 * "Find us where the time meets the sky"
 * Collecting all statues, quizes
+* Cleansing of the rattle in pagan pool
 
 ## Amuzing elements
 * Gallery Quiz
@@ -109,3 +110,24 @@ Do not become the greed
 Which you cleanse of this world;
 Walk in shadow, 
 But keep your heart in the light."
+
+## The cleansing pool
+"Winters Wind
+My limbsies curls and crisps,
+I knows only the homesie
+Of roots my earths."
+
+"Autumns Wind
+Dancies the dying suns, 
+Who plucksies my greens
+In thems blowing winds."
+
+"Springs Wind
+I thaws to lifes and greensie, 
+My hardened roots drinks deep
+Thems softening rains."
+
+"Summers Wind
+I heaves with fruits and honies, 
+My supple greens withers
+In thems burnsing suns."
