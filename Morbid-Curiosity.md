@@ -19,6 +19,9 @@
 
 ## Atmosphere
 * The Fest
+* The music, the visuals
+* The scares
+* The gallery
 * The books droping in master keepers maze
 
 ## Funny
