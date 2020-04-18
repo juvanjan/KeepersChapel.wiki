@@ -4,6 +4,7 @@
 * Influenced by Calendra  
 * Influenced by Gaetane  
 * Influenced by Harry Potter  
+* German influences
 * Are you an architect or a designer?
 * Hints nicely spread out across the town  
 * Short readables
