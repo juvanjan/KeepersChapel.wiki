@@ -6,9 +6,15 @@
 
 * Hints nicely spread out across the town
 
+## Atmosphere
+* The Fest
+* The books droping in master keepers maze
 
 ## Funny
 * "bunch of filthy delivery men hauling crates around"
+* Guard arrests singers for some peace and quiet but drunks replace them
+* poppy tonic addict in the Inn
+* Ofcoarse Kevil is on the tour with a gal
 
 ## Storylines
 * Bad event happening, the guard is on high alert
@@ -19,20 +25,37 @@
 ## Events/Quests
 * The Water maidens and keys
 * The Captain's sword
-* The Builders rattle
+* The Builders rattle, cursed Hammerite Hammer
 * Strange occurances in the Gallery
 
 ## Gallery
-* Hades - god of the Underworld
+* Hades - god of the Underworld (Death)
+* Smith-In-Exile (Hammerite)
+* Minerva - the goddess of Wisdom (Keepers)
+* Maya - goddess of destruction and rebirth (Lost city)
 
 ## Places
 * We are in Southgate District
 * Cures & Removals - Perciville Carthwright
 * Miss Christine's Bakery
 * Clockworks & Machinery
+* Vance Shipping
+* Fishmonger
+* Garden Shoppe
+* Psychic
+* Bookseller
+* Chappel/Abbey
+* Gallery
 
 ## Puzzles
 * "Find us where the time meets the sky"
+* Collecting all statues, quizes
+
+## Amuzing elements
+* Gallery Quiz
+* Emperor (mummy) now in Keepers Grille, trail of cloth
+* Question about the number of Bracers in emperors 
+* Dropping of books in Master keepers maze
 
 ## Characters
 
