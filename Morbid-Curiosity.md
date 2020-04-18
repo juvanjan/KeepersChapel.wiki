@@ -8,6 +8,8 @@
 * Hints nicely spread out across the town
 * The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
 * Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
+* Not one part of the mission is not covered with details
+* One of the best looking missions out there
 
 ## Atmosphere
 * The Fest
@@ -22,6 +24,7 @@
 * Swinging Taffer Inn
 
 ## Amuzing elements
+* The chant to enter the crypts is amazing
 * Gallery Quiz
 * Emperor (mummy) now in Keepers Grille, trail of cloth
 * Question about the number of Bracers in emperors 
@@ -29,7 +32,7 @@
 * The Unrequited Hand and the painter
 
 ## The scares
-* The entry itself
+* The entry itself, the chant when we enter waters
 * "Lets play"
 * The doll appearances
 * The unknowns of the tour
@@ -71,6 +74,7 @@
 * Chappel/Abbey
 * Gallery
 * Swinging Taffer Inn
+* Coppernicker Pawn
 
 ## Puzzles
 * "Find us where the time meets the sky"
@@ -123,6 +127,10 @@
 
 #### The Pawnbroker
 * Tasks us with delivery of his packages due to lockdown
+
+#### Brockwyn the Smuggler
+* Has men tailing Payton
+* Has a crush on her
 
 ## Fortune
 "Destroy the serpent 
