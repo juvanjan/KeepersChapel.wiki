@@ -1,11 +1,11 @@
 # Morbid Curiosity
 
 ## Questions & Observations
-* Influenced by Calendra
-* Influenced by Gaetane
-* Influenced by Harry Potter
+* Influenced by Calendra  
+* Influenced by Gaetane  
+* Influenced by Harry Potter  
 
-* Hints nicely spread out across the town
+* Hints nicely spread out across the town  
 * The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
 * Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
 * Not one part of the mission is not covered with details
