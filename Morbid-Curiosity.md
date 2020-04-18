@@ -19,6 +19,7 @@
 * poppy tonic addict in the Inn
 * Ofcoarse Kevil is on the tour with a gal
 * Pagans - "You can usually spot one by their dirty clothes and unusually bad grammar."
+* Swinging Taffer Inn
 
 ## Amuzing elements
 * Gallery Quiz
@@ -46,6 +47,7 @@
 * The Captain's sword
 * The Builders rattle, cursed Hammerite Hammer
 * Strange occurances in the Gallery
+* Package delviery for The Pawnbroker
 
 ## Gallery
 * Grimaldi
@@ -68,6 +70,7 @@
 * Bookseller
 * Chappel/Abbey
 * Gallery
+* Swinging Taffer Inn
 
 ## Puzzles
 * "Find us where the time meets the sky"
@@ -111,6 +114,15 @@
 * Being held prisoner
 * Takes his own life
 * Is he the one who hid one of maiden keys from Grimaldi, was he imprisoned by him?
+
+#### Payton
+* Our friend here in Southgate district
+* Gives us quest
+* Followed by local thug lord
+* Fence
+
+#### The Pawnbroker
+* Tasks us with delivery of his packages due to lockdown
 
 ## Fortune
 "Destroy the serpent 
