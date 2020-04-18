@@ -10,6 +10,8 @@
 * Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
 * Not one part of the mission is not covered with details
 * One of the best looking missions out there
+* Are there multiple ways to get the sword
+* Played the mission many times, still discovering things
 
 ## Atmosphere
 * The Fest
@@ -22,6 +24,8 @@
 * Ofcoarse Kevil is on the tour with a gal
 * Pagans - "You can usually spot one by their dirty clothes and unusually bad grammar."
 * Swinging Taffer Inn
+* How leader of the thugs has not the courage to talk to Peyton
+* The guy puking in the inn area
 
 ## Amuzing elements
 * The chant to enter the crypts is amazing
