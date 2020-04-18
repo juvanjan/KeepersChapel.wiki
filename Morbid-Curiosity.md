@@ -7,6 +7,7 @@
 
 * Hints nicely spread out across the town
 * The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
+* Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
 
 ## Atmosphere
 * The Fest
@@ -18,6 +19,21 @@
 * poppy tonic addict in the Inn
 * Ofcoarse Kevil is on the tour with a gal
 * Pagans - "You can usually spot one by their dirty clothes and unusually bad grammar."
+
+## Amuzing elements
+* Gallery Quiz
+* Emperor (mummy) now in Keepers Grille, trail of cloth
+* Question about the number of Bracers in emperors 
+* Dropping of books in Master keepers maze
+* The Unrequited Hand and the painter
+
+## The scares
+* The entry itself
+* "Lets play"
+* The doll appearances
+* The unknowns of the tour
+* Dropping of books in Master keepers maze
+* The painter scare
 
 ## Storylines
 * Bad event happening, the guard is on high alert
@@ -58,11 +74,6 @@
 * Collecting all statues, quizes
 * Cleansing of the rattle in pagan pool
 
-## Amuzing elements
-* Gallery Quiz
-* Emperor (mummy) now in Keepers Grille, trail of cloth
-* Question about the number of Bracers in emperors 
-* Dropping of books in Master keepers maze
 
 ## Characters
 
@@ -90,6 +101,16 @@
 #### Fortune teller
 * Prophecy
 
+#### Curator
+* Bought the Builders rattle for the museum
+
+#### Grimaldi
+* Previous owner of the estate where gallery now sits
+
+#### The painter
+* Being held prisoner
+* Takes his own life
+* Is he the one who hid one of maiden keys from Grimaldi, was he imprisoned by him?
 
 ## Fortune
 "Destroy the serpent 
