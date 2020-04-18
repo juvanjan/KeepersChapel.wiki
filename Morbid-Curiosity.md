@@ -37,6 +37,8 @@
 * Dropping of books in Master keepers maze
 * The Unrequited Hand and the painter
 * How you enter and leave gallery
+* Helping out the starving mother and child
+* Giving aspirin to the apothecary owner
 
 ## The scares
 * The entry itself, the chant when we enter waters
