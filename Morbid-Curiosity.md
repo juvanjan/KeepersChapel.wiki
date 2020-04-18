@@ -67,6 +67,14 @@
 * Sewers - Key to the South
 * Hammerites - Key to the North
 
+## The pawnshop packages
+* The pottery shop
+* The spell shop
+* The dairy
+* The machinist
+* The dressmaker
+* The news editor
+
 ## Events/Quests
 * The Water maidens and keys
 * The Captain's sword
@@ -97,6 +105,13 @@
 * Gallery
 * Swinging Taffer Inn
 * Coppernicker Pawn
+* Pottery shop
+* Spell shop
+* Dairy
+* The machinist
+* The dressmaker
+* The news editor
+* The butcher
 
 ## Puzzles
 * "Find us where the time meets the sky"
