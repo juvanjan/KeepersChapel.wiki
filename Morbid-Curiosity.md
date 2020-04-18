@@ -6,6 +6,7 @@
 
 * Hints nicely spread out across the town
 
+
 ## Funny
 * "bunch of filthy delivery men hauling crates around"
 
@@ -55,3 +56,27 @@
 
 #### News editor
 * Hints to the water maidens
+
+#### Fortune teller
+* Prophecy
+
+
+## Fortune
+"Destroy the serpent 
+That hunts near the shores,
+Bring about its demise
+And earn your pilfered sword."
+
+"I see a proud tower
+Full of curse and treasure.
+Its foundations are hubris,
+Its monuments, a plague.
+You may escape its borders,
+But mayn't its bane."
+
+"A warning 
+If you should survive this night:
+Do not become the greed
+Which you cleanse of this world;
+Walk in shadow, 
+But keep your heart in the light."
