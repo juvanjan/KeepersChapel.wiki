@@ -4,7 +4,9 @@
 * Influenced by Calendra  
 * Influenced by Gaetane  
 * Influenced by Harry Potter  
+* Are you an architect or a designer?
 * Hints nicely spread out across the town  
+* Short readables
 * Insanely good atmosphere, visually and audibly a masterpiece
 * One of the best looking missions out there
 * Timeconsuming, replay value
