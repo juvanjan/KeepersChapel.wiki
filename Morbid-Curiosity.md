@@ -3,8 +3,10 @@
 ## Questions & Observations
 * Influenced by Calendra
 * Influenced by Gaetane
+* Influenced by Harry Potter
 
 * Hints nicely spread out across the town
+* The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
 
 ## Atmosphere
 * The Fest
@@ -15,6 +17,7 @@
 * Guard arrests singers for some peace and quiet but drunks replace them
 * poppy tonic addict in the Inn
 * Ofcoarse Kevil is on the tour with a gal
+* Pagans - "You can usually spot one by their dirty clothes and unusually bad grammar."
 
 ## Storylines
 * Bad event happening, the guard is on high alert
@@ -29,10 +32,13 @@
 * Strange occurances in the Gallery
 
 ## Gallery
+* Grimaldi
 * Hades - god of the Underworld (Death)
-* Smith-In-Exile (Hammerite)
-* Minerva - the goddess of Wisdom (Keepers)
 * Maya - goddess of destruction and rebirth (Lost city)
+* Minerva - the goddess of Wisdom (Keepers)
+* Smith-In-Exile (Old Quartter)
+* Crispin - god of the Four Winds (Pagan)
+* Mordekai - Servant of the Woodsie Lord (Maw of chaos)
 
 ## Places
 * We are in Southgate District
