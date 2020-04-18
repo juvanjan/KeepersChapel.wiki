@@ -7,6 +7,7 @@
 * Hints nicely spread out across the town  
 * Insanely good atmosphere, visually and audibly a masterpiece
 * One of the best looking missions out there
+* Timeconsuming, replay value
 * The festivities along with the curses are disturbing the salvation of the Gallery (Story telling makes sense, logical)
 * Is painter the one who hid one of maiden keys from Grimaldi? was he imprisoned by him?
 * Not one part of the mission is not covered with details
