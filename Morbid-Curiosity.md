@@ -187,3 +187,4 @@ My supple greens withers
 In thems burnsing suns."
 
 ## The Map
+![](https://github.com/juvanjan/KeepersChapel/blob/master/MorbidCuriosity.jpg?raw=true)
