@@ -18,6 +18,7 @@
 * Some kid named Karras; mechanical eye
 * Brethren, coincidence?
 * Precursor Cults of Cyric & Bohn
+* The Tale of Sir Eldin
 
 ## Storylines
 * Lunatic on the loose
@@ -107,3 +108,4 @@
 * Do not feed me ale (ale)
 * Cooking for one text (cooking)
 * Precursor Cults of Cyric & Bohn text (cults)
+* For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
