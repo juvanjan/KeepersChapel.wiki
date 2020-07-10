@@ -11,7 +11,7 @@
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
 * The wood chipper incident
 * Brother Devan shits into a bucket
-* To all employees, need I remind you that you only work 60 hours a week?
+* To all employees, need I remind you that you only work 60 hours a week? Or that most of our employees retain their limbs?
 
 ## References
 * Butcher Bill's Farm in Lampfire Hills
