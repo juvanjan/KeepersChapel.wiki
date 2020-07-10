@@ -5,7 +5,7 @@
 * Before T2:TMA
 * Cell count
 * Jan, Hal
-* Streets are very empty, you dont die if you go down there
+* Streets are very empty and you dont die if you go down there
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
