@@ -1,23 +1,53 @@
 # Feast of Pilgrims
 
 ## Questions & Observations
+* Before T2:TMA
+* Is the town Silversmoke
+* Cell count
+* Jan, Hal
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
+* Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
+* The wood chipper incident
+
+## References
+* Butcher Bill's Farm in Lampfire Hills
+* Davidson; secret stash; in contract
+* Some kid named Karras; mechanical eye
+* Brethren, coincidence?
 
 ## Storylines
+* Lunatic on the loose
+* Hammers are avoiding crypt and graveyard due to damage done 
+
+## Criticisms
+* First AI encounter
+* West and East parts of the city
+
+## Lunatic on the loose story
+* Women warn eachother about this guy in letters
 
 ## Events/Quests
+* Contracts (grape seeds from a local gardener, secret stash in warehouse, mechanical eye for Karras)
 
 ## Places
+* St. Ives Cathedral
+* Silversmoke
 
 ## Characters
 
+#### Father Ira
+* Leader of the Hammers in St. Ives Cathedral
+
 #### Captain Koomly
 * Doesnt want his men to be drinking
+* Heavy masturbator 
+* Has Armory code
 
 #### Tuttleshank
 * Had an one night stand with Miss Balle who he now shuns
+* Owns the wood chipper
 
 #### Brother Kevel 
 * Afraid of the Brother Burus supposed haunt
@@ -26,8 +56,48 @@
 * Apparently haunts his grave
 * former graveyard keeper from the time of the great Catastrophe
 
-### Quotes
+#### Butcher Bill
+* Lives in Lampfire Hills
 
+#### Lunatic on the loose
+* Heard all around the city
+* Peeping into windows late at night
+* Broke into Lady Valerius's estate
+
+#### Lord Romero
+* Connected with Armory
+
+#### Jan
+* Received a message from Hal
+
+#### Hal
+* Received the delivery of freshly-laid cray eggs
+* Hint for opening the egg
+
+#### Kokubu
+* Might know about diamond drill
+
+#### Conall
+* Ratteson aquaintance
+
+#### Ratteson
+* Approached by misterious woman with 3 jobs
+
+#### Sylvia
+* Beign warned about lunatic
+* Lives with Byron 
+
+#### Ana
+* Warning Sylvia about lunatic
+
+### Quotes
+* Disturbing smears...
+* Unpleasantly Moist...
+* A faint loamy scent wafts up from the page...
+* The Hammerites would not approve of this paper...
+* A tree died for this...
 
 ## TODO:
-* Do not feed me ale
+* Do not feed me ale (ale)
+* Cooking for one text (cooking)
+* Precursor Cults of Cyric & Bohn text (cults)
