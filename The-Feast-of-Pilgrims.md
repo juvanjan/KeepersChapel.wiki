@@ -7,6 +7,7 @@
 * Jan, Hal
 * Streets are very empty and you dont die if you go down there
 * Whats the real connection between godbreaker and feast
+* What would you get if you paired Garret with Karras. Carrot
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
@@ -52,6 +53,12 @@ have gained several in the chest!)
 #### Brother Devan
 * Shits into a bucket
 * Angry about brothers defacing his posters in library
+
+#### Vedast
+* Crazy mechanist, stole gear from Karras
+
+#### Karras
+* Wants to befriend Garret
 
 #### Captain Koomly
 * Doesnt want his men to be drinking
