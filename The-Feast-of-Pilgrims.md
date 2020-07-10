@@ -16,6 +16,7 @@
 * Davidson; secret stash; in contract
 * Some kid named Karras; mechanical eye
 * Brethren, coincidence?
+* Precursor Cults of Cyric & Bohn
 
 ## Storylines
 * Lunatic on the loose
@@ -73,6 +74,9 @@
 #### Hal
 * Received the delivery of freshly-laid cray eggs
 * Hint for opening the egg
+
+#### Brother Devan
+* Angry about brothers defacing his posters in library
 
 #### Kokubu
 * Might know about diamond drill
