@@ -1,10 +1,11 @@
 # Feast of Pilgrims
 
 ## Questions & Observations
+* Silversmoke is the the region or the town
 * Before T2:TMA
-* Is the town Silversmoke
 * Cell count
 * Jan, Hal
+* Streets are very empty, you dont die if you go down there
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
@@ -37,7 +38,8 @@
 
 ## Places
 * St. Ives Cathedral
-* Silversmoke
+* Silversmoke, town we are in
+* Cyric
 
 ## Characters
 
@@ -110,3 +112,4 @@
 * Cooking for one text (cooking)
 * Precursor Cults of Cyric & Bohn text (cults)
 * For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
+* (goodbye)
