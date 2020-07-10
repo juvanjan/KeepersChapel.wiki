@@ -10,6 +10,7 @@
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
 * The wood chipper incident
+* Brother Devan shits into a bucket
 
 ## References
 * Butcher Bill's Farm in Lampfire Hills
@@ -40,6 +41,10 @@
 
 #### Father Ira
 * Leader of the Hammers in St. Ives Cathedral
+
+#### Brother Devan
+* Shits into a bucket
+* Angry about brothers defacing his posters in library
 
 #### Captain Koomly
 * Doesnt want his men to be drinking
@@ -74,9 +79,6 @@
 #### Hal
 * Received the delivery of freshly-laid cray eggs
 * Hint for opening the egg
-
-#### Brother Devan
-* Angry about brothers defacing his posters in library
 
 #### Kokubu
 * Might know about diamond drill
