@@ -6,6 +6,7 @@
 * Cell count
 * Jan, Hal
 * Streets are very empty and you dont die if you go down there
+* Whats the real connection between godbreaker and feast
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
@@ -78,6 +79,9 @@ have gained several in the chest!)
 
 #### Lord Romero
 * Connected with Armory
+
+#### Jerm
+* One of the thieves 
 
 #### Lord Bindle
 * Complains about Impossible burrick
