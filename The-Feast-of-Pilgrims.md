@@ -13,6 +13,8 @@
 * The wood chipper incident
 * Brother Devan shits into a bucket
 * To all employees, need I remind you that you only work 60 hours a week? Or that most of our employees retain their limbs?
+* Impossible burrick (I haven't lost a single inch from my waist, but 
+have gained several in the chest!)
 
 ## References
 * Butcher Bill's Farm in Lampfire Hills
@@ -76,6 +78,9 @@
 
 #### Lord Romero
 * Connected with Armory
+
+#### Lord Bindle
+* Complains about Impossible burrick
 
 #### Jan
 * Received a message from Hal
