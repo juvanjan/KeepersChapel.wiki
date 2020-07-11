@@ -1,8 +1,9 @@
 # Feast of Pilgrims
 
 ## Questions & Observations
-* Silversmoke is the the region or the town
+* Silversmoke Disctrict of what town?
 * Before T2:TMA
+* This is the time when Karras splits from the Hammers
 * Cell count
 * Jan, Hal
 * Streets are very empty and you dont die if you go down there
@@ -23,8 +24,12 @@ have gained several in the chest!)
 * BROTHER DEVAN DOTH PARTAKE IN THE EATING OF UNDERGARMENTS! (Library posters)
 * BROTHER DEVAN DOTH KEEP THE COMPANY OF APEBEASTS! (Library posters)
 * BROTHER DEVAN ENJOYETH THE KEEN STING OF A PADDLE UPON HIS BACKSIDE! (Library posters)
+* 'Mechanist' order is but a passing fad, a blink in a lifetime, a drop in a river.
+* The Brown Death: The Pan Flu Pandemic
+* There's Poo Coming Out of my Loo: A Practical Guide to Sewer Maintenance
 
 ## References
+* Is this mission inspired by monkey island (Monkey blood, Tootleshank)
 * Butcher Bill's Farm in Lampfire Hills
 * Davidson; secret stash; in contract
 * Some kid named Karras; mechanical eye
@@ -32,6 +37,9 @@ have gained several in the chest!)
 * Precursor Cults of Cyric & Bohn
 * The Tale of Sir Eldin
 * Odd, cloaked men skulking about Lampfire Hills (Reference to garret, Letter form B to Devan)
+* The Rocksbourg Saga: Adventures in Never Ever
+* Shipping and Receiving
+* Midnight in Murkbell
 
 ## Storylines
 * Lunatic on the loose
@@ -47,6 +55,8 @@ have gained several in the chest!)
 
 ## Events/Quests
 * Contracts (grape seeds from a local gardener, secret stash in warehouse, mechanical eye for Karras)
+* Steal chalice from reliquary
+* Steal map from restricted section
 
 ## Places
 * St. Ives Cathedral
@@ -65,6 +75,7 @@ have gained several in the chest!)
 * Died in bell tower
 * He proforms the summoning
 * D in the letters
+* Scribe hints to his 
 
 #### Galpernian wytch
 * Provided recipe for dispersal concoctions
