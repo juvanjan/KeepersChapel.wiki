@@ -56,9 +56,11 @@ have gained several in the chest!)
 
 
 ## Storylines
+* Feast of Pilgrims
 * Lunatic on the loose
 * Hammers are avoiding crypt and graveyard due to damage done 
 * The Rich novice and Poor novice
+* Thieves in the crypts
 
 ## Criticisms
 * First AI encounter
