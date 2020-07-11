@@ -46,18 +46,18 @@ have gained several in the chest!)
 * Midnight in Murkbell
 * Scroll of Dispersal
 
+## Criticisms
+* First AI encounter
+* West and East parts of the city
+* West side blocked by Bazzar party, Gambling guards and single guard in front of storage
+* East side blocked by very crouwded house or single unavioudable patrol
+
 ## Storylines
 * Feast of Pilgrims
 * Lunatic on the loose
 * Hammers are avoiding crypt and graveyard due to damage done 
 * The Rich novice and Poor novice
 * Thieves in the crypts
-
-## Criticisms
-* First AI encounter
-* West and East parts of the city
-* West side blocked by Bazzar party, Gambling guards and single guard in front of storage
-* East side blocked by very crouwded house or single unavioudable patrol
 
 ## Events/Quests
 * Contracts (grape seeds from a local gardener, secret stash in warehouse, mechanical eye for Karras)
