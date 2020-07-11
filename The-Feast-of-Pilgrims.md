@@ -16,6 +16,7 @@
 ## Conversations/Scenes
 * Guard talking to his brother in arms
 * Pembrook lord with his guard "Goodby sleep", "I have your wife to attend to"
+* Thief attacks the couple on the strees below drunken party
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
