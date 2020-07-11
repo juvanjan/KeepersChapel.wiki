@@ -8,6 +8,8 @@
 * Streets are very empty and you dont die if you go down there
 * Whats the real connection between godbreaker and feast
 * What would you get if you paired Garret with Karras. Carrot
+* Who's Illuz? (Illuz willing, we won't need to keep this up much longer; Devans letter)
+* Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
@@ -53,6 +55,9 @@ have gained several in the chest!)
 #### Brother Devan
 * Shits into a bucket
 * Angry about brothers defacing his posters in library
+* Runs gambling ring to raise funds for his evil plan
+* Died in bell tower
+* He proforms the summoning
 
 #### Vedast
 * Crazy mechanist, stole gear from Karras
@@ -129,3 +134,4 @@ have gained several in the chest!)
 * Precursor Cults of Cyric & Bohn text (cults)
 * For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
 * (goodbye)
+* PERISCOPE CONTROL (killswitch)
