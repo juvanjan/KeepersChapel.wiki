@@ -20,6 +20,7 @@
 * Death of Lunatic
 * The foreign party, spice argument (Pukey)
 * Novice and Hammer in the garden
+* Conversation between Demon and Player (twice)
 
 ## Secrets
 * Death of Lunatic
@@ -77,6 +78,7 @@ have gained several in the chest!)
 * Contracts (grape seeds from a local gardener, secret stash in warehouse, mechanical eye for Karras)
 * Steal chalice from reliquary
 * Steal map from restricted section
+* Hellfire Ruby
 
 ## Places
 * St. Ives Cathedral
