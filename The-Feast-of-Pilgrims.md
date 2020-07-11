@@ -27,6 +27,8 @@ have gained several in the chest!)
 * 'Mechanist' order is but a passing fad, a blink in a lifetime, a drop in a river.
 * The Brown Death: The Pan Flu Pandemic
 * There's Poo Coming Out of my Loo: A Practical Guide to Sewer Maintenance
+* So You Wanna Hide Some Treasure
+* Wytch's letter is well wirtten
 
 ## References
 * Is this mission inspired by monkey island (Monkey blood, Tootleshank)
@@ -166,6 +168,15 @@ have gained several in the chest!)
 #### Los Cabrones
 * Band of traveling musicians
 
+#### brother Armyn
+* To be sent to investigate the "marsh areas from godbreaker?"
+
+#### Brother Able
+* Went away "marsh areas from godbreaker?"
+
+#### Father Xavier
+* Letter communications with Ira
+
 ### Quotes
 * Disturbing smears...
 * Unpleasantly Moist...
@@ -179,4 +190,4 @@ have gained several in the chest!)
 * Precursor Cults of Cyric & Bohn text (cults)
 * For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
 * (goodbye)
-* PERISCOPE CONTROL (killswitch)
+* (todo)
