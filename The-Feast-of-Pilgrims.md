@@ -20,6 +20,9 @@
 * To all employees, need I remind you that you only work 60 hours a week? Or that most of our employees retain their limbs?
 * Impossible burrick (I haven't lost a single inch from my waist, but 
 have gained several in the chest!)
+* BROTHER DEVAN DOTH PARTAKE IN THE EATING OF UNDERGARMENTS! (Library posters)
+* BROTHER DEVAN DOTH KEEP THE COMPANY OF APEBEASTS! (Library posters)
+* BROTHER DEVAN ENJOYETH THE KEEN STING OF A PADDLE UPON HIS BACKSIDE! (Library posters)
 
 ## References
 * Butcher Bill's Farm in Lampfire Hills
@@ -61,6 +64,9 @@ have gained several in the chest!)
 * Died in bell tower
 * He proforms the summoning
 * D in the letters
+
+#### Galpernian wytch
+* Provided recipe for dispersal concoctions
 
 #### Vedast
 * Crazy mechanist, stole gear from Karras
