@@ -13,6 +13,9 @@
 * Who's Illuz? (Illuz willing, we won't need to keep this up much longer; Devans letter)
 * Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
 
+## Conversations/Scenes
+* Guard talking to his brother in arms
+
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
