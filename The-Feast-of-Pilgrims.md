@@ -18,6 +18,10 @@
 * Pembrook lord with his guard "Goodby sleep", "I have your wife to attend to"
 * Thief attacks the couple on the strees below drunken party
 
+## Secrets
+* Death of Lunatic
+* So you wanna hide some treasure, ruby
+
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
