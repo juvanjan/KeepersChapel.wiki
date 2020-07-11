@@ -19,6 +19,7 @@
 * Thief attacks the couple on the strees below drunken party
 * Death of Lunatic
 * The foreign party, spice argument (Pukey)
+* Novice and Hammer in the garden
 
 ## Secrets
 * Death of Lunatic
