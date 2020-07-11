@@ -66,6 +66,8 @@ have gained several in the chest!)
 ## Criticisms
 * First AI encounter
 * West and East parts of the city
+* West side blocked by Bazzar party, Gambling guards and single guard in front of storage
+* East side blocked by very crouwded house or single unavioudable patrol
 
 ## Lunatic on the loose story
 * Women warn eachother about this guy in letters
