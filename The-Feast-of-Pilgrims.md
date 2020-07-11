@@ -14,20 +14,6 @@
 * Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
 * Blood dripping from Belltower
 
-## Conversations/Scenes
-* Guard talking to his brother in arms
-* Pembrook lord with his guard "Goodby sleep", "I have your wife to attend to"
-* Thief attacks the couple on the strees below drunken party
-* Death of Lunatic
-* The foreign party, spice argument (Pukey)
-* Novice and Hammer in the garden
-* Conversation between Demon and Player (twice)
-
-## Secrets
-* Death of Lunatic
-* So you wanna hide some treasure, ruby
-* Gambling room
-
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
@@ -78,6 +64,15 @@ have gained several in the chest!)
 * Steal chalice from reliquary
 * Steal map from restricted section
 * Hellfire Ruby
+
+## Conversations/Scenes
+* Guard talking to his brother in arms
+* Pembrook lord with his guard "Goodby sleep", "I have your wife to attend to"
+* Thief attacks the couple on the strees below drunken party
+* Death of Lunatic
+* The foreign party, spice argument (Pukey)
+* Novice and Hammer in the garden
+* Conversation between Demon and Player (twice)
 
 ## Places
 * St. Ives Cathedral
