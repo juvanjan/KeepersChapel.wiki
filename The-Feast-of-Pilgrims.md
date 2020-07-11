@@ -29,6 +29,7 @@ have gained several in the chest!)
 * There's Poo Coming Out of my Loo: A Practical Guide to Sewer Maintenance
 * So You Wanna Hide Some Treasure
 * Wytch's letter is well wirtten
+* Drunken party, man with bucket on his head
 
 ## References
 * Is this mission inspired by monkey island (Monkey blood, Tootleshank)
@@ -42,6 +43,7 @@ have gained several in the chest!)
 * The Rocksbourg Saga: Adventures in Never Ever
 * Shipping and Receiving
 * Midnight in Murkbell
+
 
 ## Storylines
 * Lunatic on the loose
