@@ -2,29 +2,27 @@
 
 ## Questions & Observations
 * Silversmoke Disctrict of what town?
-* Before T2:TMA
-* This is the time when Karras splits from the Hammers
-* Cell count
-* Jan, Hal
-* Streets are very empty and you dont die if you go down there
 * Whats the real connection between godbreaker and feast
-* What would you get if you paired Garret with Karras. Carrot
+* Before T2:TMA, This is the time when Karras splits from the Hammers
+* Streets are very empty and you dont die if you go down there
+* Blood dripping from Belltower (Atmosphere)
 * Who is B? (Correspondance with Devan)
 * Who's Illuz? (Illuz willing, we won't need to keep this up much longer; Devans letter)
 * Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
-* Blood dripping from Belltower
+* Cell count
+* What would you get if you paired Garret with Karras. Carrot
+* Jan, Hal
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
 * Captains Koomly Cum Tisues ("But I wouldn't do that if I were you...")
 * The wood chipper incident
 * Brother Devan shits into a bucket
-* To all employees, need I remind you that you only work 60 hours a week? Or that most of our employees retain their limbs?
-* Impossible burrick (I haven't lost a single inch from my waist, but 
-have gained several in the chest!)
 * BROTHER DEVAN DOTH PARTAKE IN THE EATING OF UNDERGARMENTS! (Library posters)
 * BROTHER DEVAN DOTH KEEP THE COMPANY OF APEBEASTS! (Library posters)
 * BROTHER DEVAN ENJOYETH THE KEEN STING OF A PADDLE UPON HIS BACKSIDE! (Library posters)
+* To all employees, need I remind you that you only work 60 hours a week? Or that most of our employees retain their limbs?
+* Impossible burrick (I haven't lost a single inch from my waist, but have gained several in the chest!)
 * 'Mechanist' order is but a passing fad, a blink in a lifetime, a drop in a river.
 * The Brown Death: The Pan Flu Pandemic
 * There's Poo Coming Out of my Loo: A Practical Guide to Sewer Maintenance
@@ -32,19 +30,21 @@ have gained several in the chest!)
 * Wytch's letter is well wirtten
 * Drunken party, man with bucket on his head, man with burrick head
 
-## References
+## References FM
 * Is this mission inspired by monkey island (Monkey blood, Tootleshank)
 * Butcher Bill's Farm in Lampfire Hills
-* Davidson; secret stash; in contract
-* Some kid named Karras; mechanical eye
+* Odd, cloaked men skulking about Lampfire Hills (Reference to garret, Letter form B to Devan)
+* Midnight in Murkbell
 * Brethren, coincidence?
 * Precursor Cults of Cyric & Bohn
-* The Tale of Sir Eldin
-* Odd, cloaked men skulking about Lampfire Hills (Reference to garret, Letter form B to Devan)
 * The Rocksbourg Saga: Adventures in Never Ever
-* Shipping and Receiving
-* Midnight in Murkbell
+* The Tale of Sir Eldin
 * Scroll of Dispersal
+
+## References OM
+* Shipping and Receiving
+* Davidson; secret stash; in contract
+* Some kid named Karras; mechanical eye
 
 ## Criticisms
 * First AI encounter
