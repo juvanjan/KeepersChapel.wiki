@@ -97,6 +97,10 @@ have gained several in the chest!)
 * Had an one night stand with Miss Balle who he now shuns
 * Owns the wood chipper
 
+#### Miss Balle
+* After Tuttleshank
+* After LosCarbones
+
 #### Brother Kevel 
 * Afraid of the Brother Burus supposed haunt
 
@@ -167,6 +171,7 @@ have gained several in the chest!)
 
 #### Los Cabrones
 * Band of traveling musicians
+* The Coals
 
 #### brother Armyn
 * To be sent to investigate the "marsh areas from godbreaker?"
