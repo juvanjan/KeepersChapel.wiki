@@ -214,8 +214,5 @@ have gained several in the chest!)
 
 ## TODO:
 * Do not feed me ale (ale)
-* Cooking for one text (cooking)
-* Precursor Cults of Cyric & Bohn text (cults)
 * For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
-* (goodbye)
 * (todo)
