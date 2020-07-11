@@ -8,6 +8,7 @@
 * Streets are very empty and you dont die if you go down there
 * Whats the real connection between godbreaker and feast
 * What would you get if you paired Garret with Karras. Carrot
+* Who is B? (Correspondance with Devan)
 * Who's Illuz? (Illuz willing, we won't need to keep this up much longer; Devans letter)
 * Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
 
@@ -27,6 +28,7 @@ have gained several in the chest!)
 * Brethren, coincidence?
 * Precursor Cults of Cyric & Bohn
 * The Tale of Sir Eldin
+* Odd, cloaked men skulking about Lampfire Hills (Reference to garret, Letter form B to Devan)
 
 ## Storylines
 * Lunatic on the loose
@@ -58,6 +60,7 @@ have gained several in the chest!)
 * Runs gambling ring to raise funds for his evil plan
 * Died in bell tower
 * He proforms the summoning
+* D in the letters
 
 #### Vedast
 * Crazy mechanist, stole gear from Karras
