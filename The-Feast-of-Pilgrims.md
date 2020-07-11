@@ -208,3 +208,6 @@
 * Do not feed me ale (ale)
 * For the love of the Builder, DO NOT PRESS!!! text (EasterEgg)
 * (todo)
+
+## MAP:
+![](https://github.com/juvanjan/KeepersChapel/blob/master/FeastOfPilgrims.png?raw=true)
