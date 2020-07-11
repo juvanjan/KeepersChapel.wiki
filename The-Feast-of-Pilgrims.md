@@ -36,6 +36,7 @@ have gained several in the chest!)
 ## Storylines
 * Lunatic on the loose
 * Hammers are avoiding crypt and graveyard due to damage done 
+* The Rich novice and Poor novice
 
 ## Criticisms
 * First AI encounter
@@ -97,6 +98,10 @@ have gained several in the chest!)
 * Heard all around the city
 * Peeping into windows late at night
 * Broke into Lady Valerius's estate
+
+#### Restor
+* The poor novice
+* Builds a shrine for the Builder's faithful
 
 #### Lord Romero
 * Connected with Armory
