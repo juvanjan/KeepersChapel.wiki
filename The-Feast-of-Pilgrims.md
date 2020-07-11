@@ -73,9 +73,6 @@ have gained several in the chest!)
 * West side blocked by Bazzar party, Gambling guards and single guard in front of storage
 * East side blocked by very crouwded house or single unavioudable patrol
 
-## Lunatic on the loose story
-* Women warn eachother about this guy in letters
-
 ## Events/Quests
 * Contracts (grape seeds from a local gardener, secret stash in warehouse, mechanical eye for Karras)
 * Steal chalice from reliquary
