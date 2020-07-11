@@ -121,6 +121,7 @@ have gained several in the chest!)
 
 #### Brother Kevel 
 * Afraid of the Brother Burus supposed haunt
+* Desecrates library posters
 
 #### Brother Burus
 * Apparently haunts his grave
