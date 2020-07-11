@@ -29,7 +29,7 @@ have gained several in the chest!)
 * There's Poo Coming Out of my Loo: A Practical Guide to Sewer Maintenance
 * So You Wanna Hide Some Treasure
 * Wytch's letter is well wirtten
-* Drunken party, man with bucket on his head
+* Drunken party, man with bucket on his head, man with burrick head
 
 ## References
 * Is this mission inspired by monkey island (Monkey blood, Tootleshank)
