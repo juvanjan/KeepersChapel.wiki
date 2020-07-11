@@ -26,6 +26,7 @@
 ## Secrets
 * Death of Lunatic
 * So you wanna hide some treasure, ruby
+* Gambling room
 
 ## Funny
 * Tuttleshank letter to Miss Balle "In the dim light I thought you were my wife"
