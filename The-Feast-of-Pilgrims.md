@@ -12,6 +12,7 @@
 * Who is B? (Correspondance with Devan)
 * Who's Illuz? (Illuz willing, we won't need to keep this up much longer; Devans letter)
 * Who is she? (We may not be the ones to put Her back together again, brother- but at least we'll begin the search.; Devans letter)
+* Blood dripping from Belltower
 
 ## Conversations/Scenes
 * Guard talking to his brother in arms
