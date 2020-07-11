@@ -104,6 +104,7 @@ have gained several in the chest!)
 
 #### Butcher Bill
 * Lives in Lampfire Hills
+* Used Tootleshanks woodchipper
 
 #### Lunatic on the loose
 * Heard all around the city
@@ -114,6 +115,10 @@ have gained several in the chest!)
 * The poor novice
 * Builds a shrine for the Builder's faithful
 
+#### Mage
+* Hints on how to defeat the demon
+* Owns corpse of a monkey named Ukiki
+
 #### Lord Romero
 * Connected with Armory
 
@@ -122,6 +127,12 @@ have gained several in the chest!)
 
 #### Lord Bindle
 * Complains about Impossible burrick
+
+#### Brother Gormley
+* Has conversation about Karras splitting with Duncan
+
+#### Brother Duncan
+* Has conversation about Karras splitting with Gormley
 
 #### Jan
 * Received a message from Hal
@@ -145,6 +156,15 @@ have gained several in the chest!)
 
 #### Ana
 * Warning Sylvia about lunatic
+
+#### Edwin
+* Visiting Rina
+
+#### Rina
+* Visited by Edwin in Bohn
+
+#### Los Cabrones
+* Band of traveling musicians
 
 ### Quotes
 * Disturbing smears...
