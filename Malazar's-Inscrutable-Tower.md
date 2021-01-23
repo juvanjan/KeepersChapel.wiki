@@ -18,6 +18,7 @@
 * Where is apprentice
 * "He says he finds it a relaxing place, but it fills me with great unease, knowing what happened here so long ago." What happened?
 * Why does Malazar want revenge on mages council
+* How can people get into scripting?
 
 ## Funny
 * Solid gold mushrooms
