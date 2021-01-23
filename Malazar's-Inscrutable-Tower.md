@@ -11,6 +11,7 @@
 * Pirate's Downfall, A
 * Island of Madness
 * Vampire Skull
+* The violent end of Duncan Malveine 
 
 ## Questions & Observations
 * Influenced by Sapiens from Yuval Noah Harari
