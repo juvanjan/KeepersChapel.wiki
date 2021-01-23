@@ -4,7 +4,8 @@
 * 
 
 ## Questions & Observations
-* 
+* Influenced by Sapiens from Yuval Noah Harari
+* Where is apprentice
 
 ## Funny
 * 
@@ -17,10 +18,16 @@
 
 
 ## Places
-* 
+* Hall of Ashen souls
+* The Fire chamber
 
 ## Characters
 
-#### Lord Eldin
-* Forges Godbreaker to defeat the Trickster
+#### Xirtan
+* Golem instruction
+
+#### Apprentice
+
+#### Malazar
+* gone into the City
 
