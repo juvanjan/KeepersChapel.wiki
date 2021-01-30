@@ -530,15 +530,16 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 ### Observations
 * Do not push button
 * Secret graveyard
-
-
 * Two hallways
 * Taking truart to the grave
+* Time to burry the differences between you and Truart
 
 ### Conversations
 * Kitchen converstaion; food fight, stealing silverware
 * First hallway convo; turn on the lights, Bennys friend
 * Benny convo; some taffer spilled mead over the rug, it makes me fearless
+* Second hallway convo; seal the are, truart has been murdered
+* Top floor convo, killer refered to as "It", couldn't have been human, supernatural speed
 
 ### Characters
 #### Sheriff Truart
