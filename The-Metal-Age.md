@@ -527,18 +527,50 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 * rb10706H - Task at hand... I shall reap not as much... Dangerous conditions... Praise Karras, farewell.
 
 ## Mission 7: Blackmail
+### Observations
+* Do not push button
+* Secret graveyard
+
+
+* Two hallways
+* Taking truart to the grave
+
+### Conversations
+* Kitchen converstaion; food fight, stealing silverware
+* First hallway convo; turn on the lights, Bennys friend
+* Benny convo
 
 ### Characters
 #### Sheriff Truart
 * murdered
 * paranoid about criminals wanting to hurt him
 * installs mechanist protection devices
+* Norman Druart fake name 
+
+#### Madem Volari
+* owner of a brother
+* protected by Truart
+
+#### Sargent Harwin
+* Teeling Officer Morgan to stop paying snitches
+
+#### Officer Morgan
+* Receives a letter from Harwin
+
+#### Iblis Truart Sr.
+* Truarts father
+
+#### Leeta Truart
+* Truatrs mother
+
+#### Iblis Truart Jr.
+* Truarts brother
 
 #### Officer Benny
 * lost silver gear while swimming
 
 #### Capezza
-* Instruction letter about mechanist doors
+* instruction letter about mechanist doors
 
 #### Ekim
 * works for Mechanists
@@ -547,5 +579,9 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 #### Stephanie
 * Ekims love
 
+#### Brother Tickspring
+* warning truart about replacing hammerite symbols with mechanist ones
+* truart family ties  
 
-
+#### Tundis
+* giving tip about crack in the wall
