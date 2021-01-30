@@ -538,7 +538,7 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 ### Conversations
 * Kitchen converstaion; food fight, stealing silverware
 * First hallway convo; turn on the lights, Bennys friend
-* Benny convo
+* Benny convo; some taffer spilled mead over the rug, it makes me fearless
 
 ### Characters
 #### Sheriff Truart
