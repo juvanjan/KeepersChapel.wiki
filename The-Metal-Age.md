@@ -525,3 +525,27 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 * rb10706F - 'Tis my assignment to attend to repairs needed... I do not now... There is a malfunction...
 * rb10706G - Down below this place...
 * rb10706H - Task at hand... I shall reap not as much... Dangerous conditions... Praise Karras, farewell.
+
+## Mission 7: Blackmail
+
+### Characters
+#### Sheriff Truart
+* murdered
+* paranoid about criminals wanting to hurt him
+* installs mechanist protection devices
+
+#### Officer Benny
+* lost silver gear while swimming
+
+#### Capezza
+* Instruction letter about mechanist doors
+
+#### Ekim
+* works for Mechanists
+* writing love letter to Stephanie
+
+#### Stephanie
+* Ekims love
+
+
+
