@@ -1,7 +1,18 @@
 Glasnosti:
-- 
+Neopazna:
+- prisoten je zvok le standardnih, neizogibnih aktivnosti življenja 
+- glasba ali zvok televizorja iz drugih prostorov v sobah sostanvalcev ni slišna
 
+Nemoteča:
+- glasba ali zvok televizorja v drugih prostorih slišna vendar vzdržna brez uporabe slušalk
+- sostanovalec lahko v mejah normale nemoteno posluša svojo glasbo, gleda film
+- bass je omejen in ne povzroča tresljajev v drugih sobah
+- glasnost aktivnosti na hodniku je minimalna
 
+Vzdržna
+- glasba ali zvok televizorja v drugih prostorih slišna vendar vzdržna z uporabo slušalk
+- bass je lahko prisoten dokler ne povzroča telesnega nelagodja sostanovalcem
+- glasnost aktivnosti na hodniku je vzdržna čeprav moteča
 
 Tihi vikend
 - glasnost neopazna
@@ -11,6 +22,10 @@ Obisk
 - trajanje ne prekorači polnoči
 - število prisotnih je največ 4 
 - glasnost ne sme biti moteča
+
+Večer z filmom
+- Večer z filmom se šteje kot obisk v kolikor razen glasnosti upošteva ostala pravila
+- Glasnost ob trajanju filma je lahko vzdržna
 
 Večji obisk
 - maximalno 1-krat mesečno
@@ -30,5 +45,3 @@ Tihi vikendi
 - V primeru izvedbe večjega obiska ali zabave mora biti naslednji vikend tihi vikend
 
 
-Izjeme:
-- filmi
