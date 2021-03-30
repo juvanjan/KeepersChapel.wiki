@@ -1,4 +1,4 @@
-Glasnosti:
+** Glasnosti:
 Neopazna:
 - prisoten je zvok le standardnih, neizogibnih aktivnosti življenja 
 - glasba ali zvok televizorja iz drugih prostorov v sobah sostanvalcev ni slišna
@@ -23,25 +23,30 @@ Obisk
 - število prisotnih je največ 4 
 - glasnost ne sme biti moteča
 
-Večer z filmom
+Večer z filmom:
 - Večer z filmom se šteje kot obisk v kolikor razen glasnosti upošteva ostala pravila
 - Glasnost ob trajanju filma je lahko vzdržna
 
-Večji obisk
+Večji obisk:
 - maximalno 1-krat mesečno
 - sostanovalec obveščen vsaj 24 ur predčasno
 - trajanje ne prekorači polnoči
 - število prisotnih je največ 6
 - glasnost ne sme biti moteča
+- naslednji vikend mora biti tihi vikend
 
-Zabava
+Zabava:
 - maksimalna frekevnca 2-krat letno v primeru prisotnosti sostanovalca
 - trajanje ne prekorači 02:00 v primeru prisotnosti sostanovalca
 - sostanovalec obveščen vsaj 6 dni predčasno
 - število prisotnih je največ 10
 - glasnost mora biti vzdržna v primeru prisotnosti sostanovalca
+- naslednji vikend mora biti tihi vikend
 
-Tihi vikendi
-- V primeru izvedbe večjega obiska ali zabave mora biti naslednji vikend tihi vikend
+Neupoštevanje pravil
 
+Materialna škoda
 
+Dodatno:
+- V število prisotnih je vštet sostanovalec/organizator
+- Parnerji družinskih članov se štejejo kot družinski člani
