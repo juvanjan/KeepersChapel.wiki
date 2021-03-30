@@ -1,5 +1,5 @@
-** Glasnosti:
-Neopazna:
+## Glasnosti:
+####Neopazna:
 - prisoten je zvok le standardnih, neizogibnih aktivnosti življenja 
 - glasba ali zvok televizorja iz drugih prostorov v sobah sostanvalcev ni slišna
 
