@@ -589,6 +589,24 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 
 ## Mission 8: Trace the Courier
 
+### Observations
+* Watching the message from the window
+* Pretending to be walking the streets
+* The short range you have to keep + her looking + patrols
+* Those moments when you take different route then her
+* And only silences behind, alone again
+* Guys afraid of the cemetary (but not if I enter)
+* Secret way into the cemetary
+* A cemetary thats original
+* Zombies in the cemetary
+
+### Conversations
+* Guards talk about boots
+* Ambushers scared of Cemetary
+
 ### Characters
-#### Basso
-* On a mission to rescue Jenivere
+#### Lieutenant Mosley
+* Drops the letter
+
+#### Pagan Co-conspirator
+* picks the letter, gets ambushed, runs
