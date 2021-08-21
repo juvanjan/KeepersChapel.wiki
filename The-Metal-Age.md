@@ -586,3 +586,9 @@ Then I'll need to find a way to get inside the vault itself, grab the recording,
 
 #### Tundis
 * giving tip about crack in the wall
+
+## Mission 8: Trace the Courier
+
+### Characters
+#### Basso
+* On a mission to rescue Jenivere
